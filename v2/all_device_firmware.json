@@ -3723,11 +3723,11 @@
         "published_at": "2026-12-01",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2124321860243898369/2127622514627358721/2127622514631553026/bin/2127622514631553027.bin",
         "Fs": 1474944,
+        "as": 1409408,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1409408,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -6637,7 +6637,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/isonimus/adversary",
-    "download": 302,
+    "download": 303,
     "versions": [
       {
         "version": "v0.2.0",
@@ -14758,7 +14758,7 @@
     ],
     "author": "derunix",
     "github": "https://github.com/derunix/m5stack-stick-s3-animation",
-    "download": 353,
+    "download": 354,
     "versions": [
       {
         "version": "1",
@@ -21341,7 +21341,7 @@
     ],
     "author": "aliense44",
     "github": "https://github.com/aliense44/firmware/tree/fix/protopirate-keeloq-dtm-neo",
-    "download": 1786,
+    "download": 1787,
     "versions": [
       {
         "version": "V2 (based on newest Bruce 1.14)",
@@ -22102,6 +22102,80 @@
       }
     ],
     "esp": "32"
+  },
+  {
+    "_id": "2127647306474631170",
+    "fid": "2127647306474631170",
+    "name": "Bruce 1.17 \u4e2d\u6587\u7248 \u00b7 M5Stack Tab5\uff08ESP32-P4\uff09",
+    "description": "Bruce 1.17 \u4e2d\u6587\u7248 \u00b7 M5Stack Tab5\uff08ESP32-P4\uff09\n\n\u8fd9\u662f\u57fa\u4e8e\u4e0a\u6e38 Bruce \u56fa\u4ef6\uff08BruceDevices/firmware v1.17\uff09\u9488\u5bf9 M5Stack Tab5 \u91cd\u65b0\u7f16\u8bd1\u7684\u793e\u533a\u7248\u672c\u3002\u5b98\u65b9\u9884\u7f16\u8bd1\u7684 Tab5 \u955c\u50cf\u5728\u65e9\u671f P4 \u82af\u7247\u4e0a\u65e0\u6cd5\u542f\u52a8\uff1b\u672c\u7248\u672c\u4fee\u590d\u4e86\u8be5\u95ee\u9898\uff0c\u5e76\u63d0\u4f9b\u5b8c\u6574\u7684\u7b80\u4f53\u4e2d\u6587\u754c\u9762\u3002\n\n\u5df2\u9002\u914d\uff1a\n- \u6309 ESP32-P4 rev1.x / rev<3\uff08esp32p4_es \u53d8\u4f53\uff09\u91cd\u7f16\uff0c\u5728 Tab5 \u7684 360MHz \u65e9\u671f\u82af\u7247\u4e0a\u53ef\u6b63\u5e38\u5f00\u673a\uff0c\u4e0d\u518d\u542f\u52a8\u65f6\u5d29\u6e83\n- \u5b8c\u6574\u7b80\u4f53\u4e2d\u6587\u754c\u9762\uff08\u83dc\u5355\u3001\u63d0\u793a\u3001\u5e2e\u52a9\u6587\u672c\uff09\n- \u5927\u5c4f\u5b57\u53f7\u9002\u914d\uff1a1280\u00d7720 \u4e0b\u4e2d\u6587\u5b57\u5f62\u6b63\u5e38\u7f29\u653e\uff0c\u5f00\u673a\u6807\u9898\u4e0e\u7248\u672c\u53f7\u4e0d\u518d\u91cd\u53e0\n- \u84dd\u7259\uff08BLE\uff09\u626b\u63cf\u5185\u5b58\u4fee\u590d\uff1a\u672c\u677f\u626b\u63cf\u4e0d\u518d\u5361\u4f4f\n- \u6269\u5bb9 app \u5206\u533a\u81f3 0x500000 \u4ee5\u5bb9\u7eb3\u4e2d\u6587\u5b57\u5e93\n\n\u70e7\u5f55\uff1a\n- \u4ec5\u9002\u7528\u4e8e M5Stack Tab5\n- \u5c06\u63d0\u4f9b\u7684 bin \u4f5c\u4e3a\u5355\u4e00\u5b8c\u6574\u955c\u50cf\u4ece 0x0 \u5199\u5165\uff0816MB Flash\uff09\uff0cM5Burner \u4f1a\u81ea\u52a8\u5904\u7406\n- \u4f1a\u6e05\u9664\u539f\u6709\u56fa\u4ef6\u4e0e\u8bbe\u7f6e\n\n\u9996\u6b21\u542f\u52a8\uff1a\n- \u9ed8\u8ba4\u4e3b\u9898\u5df2\u5185\u7f6e\uff0c\u65e0\u9700 SD \u5361\u5373\u53ef\u5f00\u673a\u5e76\u8fdb\u5165\u4e3b\u83dc\u5355\n- \u53ef\u9009 SD \u5361\u6587\u4ef6\uff08FAT32 \u6839\u76ee\u5f55\uff09\uff1aboot.jpg / boot.gif \u81ea\u5b9a\u4e49\u5f00\u673a\u56fe\uff0cboot.wav \u5f00\u673a\u97f3\uff0cThemes/ \u81ea\u5b9a\u4e49\u4e3b\u9898\uff1b\u90fd\u4e0d\u662f\u5fc5\u9700\n- \u9ed8\u8ba4 WebUI \u8d26\u53f7 admin / bruce\uff08\u516c\u5f00\u8bbf\u95ee\u524d\u8bf7\u4fee\u6539\uff09\n- \u9ed8\u8ba4\u8bed\u8a00\uff1a\u4e2d\u6587\n\n\u8bf4\u660e\uff1a\n- Bruce \u91c7\u7528 AGPL-3.0 \u8bb8\u53ef\u8bc1\uff0c\u4ec5\u7528\u4e8e\u5408\u6cd5\u3001\u5df2\u6388\u6743\u7684\u5b89\u5168\u6d4b\u8bd5\u3002\u8bf7\u52ff\u7528\u4e8e\u4f60\u672a\u62e5\u6709\u6216\u672a\u83b7\u660e\u786e\u6388\u6743\u7684\u8bbe\u5907\u4e0e\u7f51\u7edc\u3002\n- \u6e90\u7801\u4e0e\u8bb8\u53ef\u8bc1\uff1ahttps://github.com/BruceDevices/firmware\n- \u793e\u533a\u6784\u5efa\u4e0e\u6253\u5305\uff1a\u9488\u5bf9 Tab5 rev<3 \u7684\u672c\u5730\u91cd\u7f16\uff1b\u95ee\u9898\u8bf7\u5411\u53d1\u5e03\u8005\u53cd\u9988\u3002\n\n--- English ---\n\nBruce 1.17 Chinese edition for M5Stack Tab5 (ESP32-P4)\n\nThis is a community rebuild of the upstream Bruce firmware (BruceDevices/firmware v1.17), adapted specifically for the M5Stack Tab5. The official prebuilt Tab5 image does NOT boot on early P4 revisions \u2014 this build fixes that and adds a full Simplified Chinese UI.\n\nWhat's adapted:\n- Rebuilt for ESP32-P4 rev1.x / rev<3 (board variant esp32p4_es), so it boots on the Tab5's 360 MHz early-revision chip instead of crashing at startup\n- Full Simplified Chinese translation (UI menus, messages, help text)\n- Large-screen font scaling: Chinese glyphs scale properly on the 1280x720 display, with no overlap between the title and version number on the boot screen\n- Bluetooth (BLE) scan memory fix: scanning no longer stalls on this board\n- Enlarged app partition (0x500000) to fit the Chinese font tables\n\nFlashing:\n- Device: M5Stack Tab5 only\n- Flash the supplied bin as a single full image at offset 0x0 (16 MB flash); M5Burner handles this automatically\n- This erases the existing firmware and settings\n\nFirst boot:\n- Default theme is built in; no SD card is required to boot or use the main menu\n- Optional SD card files (root of a FAT32 card): boot.jpg / boot.gif for a custom boot image, boot.wav for a boot sound, Themes/ for custom themes. None are required\n- Default WebUI credentials: admin / bruce (change them before exposing it)\n- Language: Chinese by default\n\nNotes:\n- Bruce is licensed under AGPL-3.0 and is intended for lawful, authorized security testing only. Do not use it against devices or networks you do not own or have explicit permission to test.\n- Source and license: https://github.com/BruceDevices/firmware\n- Community build and packaging: local rebuild for Tab5 rev<3; report issues to the publisher.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2122929712525164545/2127647306474631170/2127647306474631171/cover/2127647306474631173.png",
+    "category": "tab5",
+    "tags": [
+      "Security Research"
+    ],
+    "author": "liukain73",
+    "github": "",
+    "download": 0,
+    "versions": [
+      {
+        "version": "1.171",
+        "version_id": "2127647306474631171",
+        "published_at": "2026-12-01",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2122929712525164545/2127647306474631170/2127647306474631171/bin/2127647306474631172.bin",
+        "Fs": 4820240,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 4754704,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "tab5",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 4754704,
+            "partition_size": 5242880,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 5242880,
+              "source_offset": 65536,
+              "copy_size": 4754704,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 11403264,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-01T06:23:53Z",
+            "etag": "\"DE2E4CE1ACD4130B635DFDB175CF4B73\"",
+            "last_modified": "Tue, 01 Dec 2026 06:13:42 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "p4"
   },
   {
     "_id": "1897200000000001138",
@@ -33531,7 +33605,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 94950,
+    "download": 94951,
     "versions": [
       {
         "version": "1.16",
@@ -33608,7 +33682,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 94950,
+    "download": 94951,
     "versions": [
       {
         "version": "1.16",
@@ -40880,7 +40954,7 @@
     ],
     "author": "rzbailin",
     "github": "",
-    "download": 111,
+    "download": 112,
     "versions": [
       {
         "version": "V6.2",
@@ -41017,7 +41091,7 @@
     ],
     "author": "rzbailin",
     "github": "",
-    "download": 111,
+    "download": 112,
     "versions": [
       {
         "version": "V6.2",
@@ -41555,7 +41629,7 @@
     ],
     "author": "mithug3",
     "github": "https://github.com/mithug3/CARDRADIO",
-    "download": 4360,
+    "download": 4361,
     "versions": [
       {
         "version": "0.1",
@@ -46439,7 +46513,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 19179,
+    "download": 19180,
     "versions": [
       {
         "version": "v0.1",
@@ -46937,7 +47011,7 @@
     ],
     "author": "h3llawts",
     "github": "https://github.com/H3llawts/Cardputer-S8N-Synth",
-    "download": 9,
+    "download": 10,
     "versions": [
       {
         "version": "V0.2",
@@ -47011,7 +47085,7 @@
     ],
     "author": "gywan94",
     "github": "https://github.com/gywan94/cardputer-nc1020emu.git",
-    "download": 86,
+    "download": 87,
     "versions": [
       {
         "version": "1.0",
@@ -68901,7 +68975,7 @@
     ],
     "author": "andjiang",
     "github": "",
-    "download": 65,
+    "download": 66,
     "versions": [
       {
         "version": "1.0.2",
@@ -70075,7 +70149,7 @@
     ],
     "author": "04HM4N",
     "github": "https://github.com/04HM4N/flipper-bruce-dualboot-cardputerADV",
-    "download": 465,
+    "download": 466,
     "versions": [
       {
         "version": "2",
@@ -70693,7 +70767,7 @@
     ],
     "author": "Richard6655",
     "github": "",
-    "download": 29,
+    "download": 30,
     "versions": [
       {
         "version": "v1.0",
@@ -70829,7 +70903,7 @@
     ],
     "author": "Richard6655",
     "github": "",
-    "download": 29,
+    "download": 30,
     "versions": [
       {
         "version": "v1.0",
@@ -76297,7 +76371,7 @@
     ],
     "author": "Spooky4576",
     "github": "https://github.com/Spooks4576/Ghost_ESP",
-    "download": 9400,
+    "download": 9401,
     "versions": [
       {
         "version": "VA1.4",
@@ -78618,7 +78692,7 @@
     ],
     "author": "REZOR",
     "github": "https://github.com/therezor/hazke",
-    "download": 335,
+    "download": 336,
     "versions": [
       {
         "version": "1.2",
@@ -78757,7 +78831,7 @@
     ],
     "author": "REZOR",
     "github": "https://github.com/therezor/hazke",
-    "download": 335,
+    "download": 336,
     "versions": [
       {
         "version": "1.2",
@@ -94476,7 +94550,7 @@
     ],
     "author": "TriuneMortal",
     "github": "",
-    "download": 126,
+    "download": 127,
     "versions": [
       {
         "version": "0.1",
@@ -96708,7 +96782,7 @@
     ],
     "author": "Aurelio",
     "github": "https://github.com/cyberwisk/M5Cardputer_WebRadio",
-    "download": 17141,
+    "download": 17142,
     "versions": [
       {
         "version": "Beta 1.0.5",
@@ -99524,7 +99598,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 106677,
+    "download": 106678,
     "versions": [
       {
         "version": "2.4.10",
@@ -99930,7 +100004,7 @@
     ],
     "author": "ljnb666",
     "github": "https://github.com/bmorcelli/Launcher/wiki/Obtaining-binaries-to-launch",
-    "download": 1235,
+    "download": 1237,
     "versions": [
       {
         "version": "2.9.1",
@@ -99993,7 +100067,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 106677,
+    "download": 106678,
     "versions": [
       {
         "version": "2.4.10",
@@ -100399,7 +100473,7 @@
     ],
     "author": "ljnb666",
     "github": "https://github.com/bmorcelli/Launcher/wiki/Obtaining-binaries-to-launch",
-    "download": 1235,
+    "download": 1237,
     "versions": [
       {
         "version": "2.9.1",
@@ -114521,7 +114595,7 @@
     ],
     "author": "sanchitminda",
     "github": "https://github.com/sanchitminda/MP3PlayerForM5Cardputer",
-    "download": 13950,
+    "download": 13951,
     "versions": [
       {
         "version": "1.1",
@@ -124314,7 +124388,7 @@
     ],
     "author": "Volos23",
     "github": "https://github.com/VolosR/M5Mp3",
-    "download": 7850,
+    "download": 7851,
     "versions": [
       {
         "version": "1.0",
@@ -132202,7 +132276,7 @@
     ],
     "author": "jcarlosgv",
     "github": "https://github.com/jcarlosgv/neon-snake-cardputer-adv",
-    "download": 9,
+    "download": 10,
     "versions": [
       {
         "version": "1.0.0",
@@ -132280,7 +132354,7 @@
     ],
     "author": "jcarlosgv",
     "github": "https://github.com/jcarlosgv/neon-snake-cardputer-adv",
-    "download": 9,
+    "download": 10,
     "versions": [
       {
         "version": "1.0.0",
@@ -157559,7 +157633,7 @@
     ],
     "author": "sanchitminda",
     "github": "https://github.com/sanchitminda/M5Cardputer_Windows",
-    "download": 894,
+    "download": 895,
     "versions": [
       {
         "version": "0.1",
@@ -171287,7 +171361,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 5254,
+    "download": 5255,
     "versions": [
       {
         "version": "V0.4",
@@ -181297,7 +181371,7 @@
     ],
     "author": "Hiroki Kawakami",
     "github": "https://github.com/Hiroki-Kawakami/Tab5-Screen-Streamer",
-    "download": 528,
+    "download": 529,
     "versions": [
       {
         "version": "v0.1",
@@ -302155,7 +302229,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 1908,
+    "download": 1909,
     "versions": [
       {
         "version": "v2.2.3",
@@ -340669,7 +340743,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 63030,
+    "download": 63031,
     "versions": [
       {
         "version": "v1.9.0-core2",
@@ -383787,7 +383861,7 @@
     ],
     "author": "Zeloksa",
     "github": "https://github.com/Zeloksa/Cardputer-ADV-CSI-Radar",
-    "download": 28388,
+    "download": 28389,
     "versions": [
       {
         "version": "1.43 (22.03.2026)",
@@ -409014,7 +409088,7 @@
     ],
     "author": "andjiang",
     "github": "https://github.com/andjiang0083/no-signal",
-    "download": 30,
+    "download": 31,
     "versions": [
       {
         "version": "0.1.0",
@@ -419916,7 +419990,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18213,
+    "download": 18214,
     "versions": [
       {
         "version": "3.0.2",
@@ -420116,7 +420190,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18213,
+    "download": 18214,
     "versions": [
       {
         "version": "3.0.2",
@@ -420316,7 +420390,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18213,
+    "download": 18214,
     "versions": [
       {
         "version": "3.0.2",
