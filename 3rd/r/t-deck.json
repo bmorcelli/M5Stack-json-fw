@@ -10736,6 +10736,62 @@
         "fid": "CFWH62M2TSEJXKFC5O5XMQANDLSYTZL2",
         "versions": [
             {
+                "version": "tdeck-v1.2.8-beta1",
+                "published_at": "2026-12-01",
+                "file": "https://github.com/BamBam1121/inw-mesh/releases/download/tdeck-v1.2.8-beta1/squatch-mesh-tdeck-1.2.8-beta1-full.bin",
+                "Fs": 4001792,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 2706960,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-deck",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 2706960,
+                        "partition_size": 3932160,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3932160,
+                            "source_offset": 65536,
+                            "copy_size": 2706960,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "squatch",
+                            "role": "spiffs",
+                            "size": 4194304,
+                            "source": "firmware",
+                            "source_offset": 3997696,
+                            "copy_size": 4096,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 4038656,
+                        "analyzed_at": "2026-12-01T06:38:54Z",
+                        "etag": "\"0x8DF4F7453E64302\"",
+                        "last_modified": "Tue, 01 Dec 2026 06:28:35 GMT"
+                    }
+                }
+            },
+            {
                 "version": "tdeck-v1.2.7",
                 "published_at": "2026-11-23",
                 "file": "https://github.com/BamBam1121/inw-mesh/releases/download/tdeck-v1.2.7/squatch-mesh-tdeck-1.2.7-full.bin",
@@ -11236,62 +11292,6 @@
                         "analyzed_at": "2026-11-02T17:00:08Z",
                         "etag": "\"0x8DF282C08A86D40\"",
                         "last_modified": "Mon, 12 Oct 2026 06:42:49 GMT"
-                    }
-                }
-            },
-            {
-                "version": "tdeck-v1.2.5-beta1",
-                "published_at": "2026-10-10",
-                "file": "https://github.com/BamBam1121/inw-mesh/releases/download/tdeck-v1.2.5-beta1/squatch-mesh-tdeck-1.2.5-beta1-full.bin",
-                "Fs": 2673392,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 2607856,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "t-deck",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 2607856,
-                        "partition_size": 3932160,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 3932160,
-                            "source_offset": 65536,
-                            "copy_size": 2607856,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "spiffs",
-                            "label": "spiffs",
-                            "role": "spiffs",
-                            "size": 8781824,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-11-02T17:00:08Z",
-                        "etag": "\"0x8DF26A23B2DF200\"",
-                        "last_modified": "Sat, 10 Oct 2026 07:43:52 GMT"
                     }
                 }
             }
