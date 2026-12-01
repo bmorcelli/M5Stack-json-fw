@@ -8,6 +8,66 @@
         "fid": "CFW3JFWRADGV6HGES4S76PPMDVTO6QMW",
         "versions": [
             {
+                "version": "v1.7.9",
+                "published_at": "2026-12-01",
+                "file": "https://github.com/dagnazty/awokxdag/releases/download/v1.7.9/awokxdag-touch-merged.bin",
+                "Fs": 8388608,
+                "s": 1,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 2334864,
+                "so": 6750208,
+                "ss": 1572864,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "marauder-v8",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 2334864,
+                        "partition_size": 3342336,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3342336,
+                            "source_offset": 65536,
+                            "copy_size": 2334864,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 1572864,
+                            "source": "firmware",
+                            "source_offset": 6750208,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [
+                            "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+                        ],
+                        "bytes_downloaded_for_analysis": 8425472,
+                        "analyzed_at": "2026-12-01T12:38:32Z",
+                        "etag": "\"0x8DF4FA64BEFF06F\"",
+                        "last_modified": "Tue, 01 Dec 2026 12:26:16 GMT"
+                    }
+                }
+            },
+            {
                 "version": "v1.7.8",
                 "published_at": "2026-10-09",
                 "file": "https://github.com/dagnazty/awokxdag/releases/download/v1.7.8/awokxdag-touch-merged.bin",
@@ -546,17 +606,29 @@
                         "last_modified": "Tue, 22 Sep 2026 18:01:15 GMT"
                     }
                 }
-            },
+            }
+        ],
+        "esp": "c5",
+        "category": "marauder-v8"
+    },
+    {
+        "name": "AxD (Bridge)",
+        "author": "dag",
+        "description": "Dual-band Wi-Fi / BLE penetration-testing toolkit for the ESP32-C5 (AWOK Dual C5, white-USB screen board with an ILI9341 touchscreen)",
+        "cover": "https://raw.githubusercontent.com/dagnazty/awokxdag/refs/heads/main/assets/boot_screen_240x320.png",
+        "github": "https://github.com/dagnazty/awokxdag",
+        "fid": "CFWHIU64I3BV7IBYY6LYVBPHAG4URIIQ",
+        "versions": [
             {
-                "version": "v1.6.5",
-                "published_at": "2026-09-22",
-                "file": "https://github.com/dagnazty/awokxdag/releases/download/v1.6.5/awokxdag-touch-merged.bin",
+                "version": "v1.7.9",
+                "published_at": "2026-12-01",
+                "file": "https://github.com/dagnazty/awokxdag/releases/download/v1.7.9/awokxdag-bridge-merged.bin",
                 "Fs": 8388608,
                 "s": 1,
                 "f": 0,
                 "f2": 0,
                 "ao": 65536,
-                "as": 2128064,
+                "as": 2135520,
                 "so": 6750208,
                 "ss": 1572864,
                 "install": {
@@ -565,7 +637,7 @@
                     "target": "marauder-v8",
                     "app": {
                         "source_offset": 65536,
-                        "image_size": 2128064,
+                        "image_size": 2135520,
                         "partition_size": 3342336,
                         "label_policy": "next_app",
                         "subtype_policy": "next_ota"
@@ -578,7 +650,7 @@
                             "role": "firmware",
                             "size": 3342336,
                             "source_offset": 65536,
-                            "copy_size": 2128064,
+                            "copy_size": 2135520,
                             "required": true,
                             "source": "firmware"
                         },
@@ -601,24 +673,12 @@
                             "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
                         ],
                         "bytes_downloaded_for_analysis": 8425472,
-                        "analyzed_at": "2026-09-29T19:21:47Z",
-                        "etag": "\"0x8DF18A409BEC105\"",
-                        "last_modified": "Tue, 22 Sep 2026 12:21:32 GMT"
+                        "analyzed_at": "2026-12-01T12:38:32Z",
+                        "etag": "\"0x8DF4FA64BF92B0E\"",
+                        "last_modified": "Tue, 01 Dec 2026 12:26:16 GMT"
                     }
                 }
-            }
-        ],
-        "esp": "c5",
-        "category": "marauder-v8"
-    },
-    {
-        "name": "AxD (Bridge)",
-        "author": "dag",
-        "description": "Dual-band Wi-Fi / BLE penetration-testing toolkit for the ESP32-C5 (AWOK Dual C5, white-USB screen board with an ILI9341 touchscreen)",
-        "cover": "https://raw.githubusercontent.com/dagnazty/awokxdag/refs/heads/main/assets/boot_screen_240x320.png",
-        "github": "https://github.com/dagnazty/awokxdag",
-        "fid": "CFWHIU64I3BV7IBYY6LYVBPHAG4URIIQ",
-        "versions": [
+            },
             {
                 "version": "v1.7.8",
                 "published_at": "2026-10-09",
@@ -1156,66 +1216,6 @@
                         "analyzed_at": "2026-09-29T19:21:48Z",
                         "etag": "\"0x8DF18D37EBE4AC2\"",
                         "last_modified": "Tue, 22 Sep 2026 18:01:15 GMT"
-                    }
-                }
-            },
-            {
-                "version": "v1.6.5",
-                "published_at": "2026-09-22",
-                "file": "https://github.com/dagnazty/awokxdag/releases/download/v1.6.5/awokxdag-bridge-merged.bin",
-                "Fs": 8388608,
-                "s": 1,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 1960480,
-                "so": 6750208,
-                "ss": 1572864,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "marauder-v8",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 1960480,
-                        "partition_size": 3342336,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 3342336,
-                            "source_offset": 65536,
-                            "copy_size": 1960480,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "spiffs",
-                            "label": "spiffs",
-                            "role": "spiffs",
-                            "size": 1572864,
-                            "source": "firmware",
-                            "source_offset": 6750208,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "warnings": [
-                            "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
-                        ],
-                        "bytes_downloaded_for_analysis": 8425472,
-                        "analyzed_at": "2026-09-29T19:21:48Z",
-                        "etag": "\"0x8DF18A409BE4C54\"",
-                        "last_modified": "Tue, 22 Sep 2026 12:21:32 GMT"
                     }
                 }
             }
