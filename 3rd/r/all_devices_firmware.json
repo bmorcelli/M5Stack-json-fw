@@ -21488,6 +21488,64 @@
     "fid": "CFWCZLKXTHUWYFF6R7LMLCOOJHJFYEP4",
     "versions": [
       {
+        "version": "v2.3.8",
+        "published_at": "2026-12-02",
+        "file": "https://github.com/ratspeak/ratspeak-handheld/releases/download/v2.3.8/cardputer-standalone-launcher.bin",
+        "Fs": 2166784,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 2089024,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 2089024,
+            "partition_size": 2097152,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 2097152,
+              "source_offset": 65536,
+              "copy_size": 2089024,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "littlefs",
+              "role": "spiffs",
+              "size": 458752,
+              "source": "firmware",
+              "source_offset": 2162688,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'littlefs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 2203648,
+            "analyzed_at": "2026-12-02T06:08:27Z",
+            "etag": "\"0x8DF50388DF054B4\"",
+            "last_modified": "Wed, 02 Dec 2026 05:53:13 GMT"
+          }
+        }
+      },
+      {
         "version": "v2.3.6",
         "published_at": "2026-12-01",
         "file": "https://github.com/ratspeak/ratspeak-handheld/releases/download/v2.3.6/cardputer-standalone-launcher.bin",
@@ -91568,6 +91626,64 @@
     "fid": "CFWJIELNMFRQOGDWM7GTTYISPV3IZYFU",
     "versions": [
       {
+        "version": "v2.3.8",
+        "published_at": "2026-12-02",
+        "file": "https://github.com/ratspeak/ratspeak-handheld/releases/download/v2.3.8/tdeck-standalone-launcher.bin",
+        "Fs": 3149824,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 3024864,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "t-deck",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 3024864,
+            "partition_size": 3080192,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3080192,
+              "source_offset": 65536,
+              "copy_size": 3024864,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "littlefs",
+              "role": "spiffs",
+              "size": 458752,
+              "source": "firmware",
+              "source_offset": 3145728,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'littlefs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 3186688,
+            "analyzed_at": "2026-12-02T06:08:27Z",
+            "etag": "\"0x8DF50389A38C442\"",
+            "last_modified": "Wed, 02 Dec 2026 05:53:34 GMT"
+          }
+        }
+      },
+      {
         "version": "v2.3.6",
         "published_at": "2026-12-01",
         "file": "https://github.com/ratspeak/ratspeak-handheld/releases/download/v2.3.6/tdeck-standalone-launcher.bin",
@@ -92040,53 +92156,6 @@
             "analyzed_at": "2026-10-20T11:51:09Z",
             "etag": "\"0x8DF1B0FB3784E5B\"",
             "last_modified": "Fri, 25 Sep 2026 14:17:15 GMT"
-          }
-        }
-      },
-      {
-        "version": "v2.2.3",
-        "published_at": "2026-09-24",
-        "file": "https://github.com/ratspeak/ratspeak-handheld/releases/download/v2.2.3/tdeck-standalone.bin",
-        "Fs": 2232016,
-        "nb": true,
-        "ao": 0,
-        "as": 2232016,
-        "s": 0,
-        "f": 0,
-        "f2": 0,
-        "install": {
-          "schema": 1,
-          "format": "app",
-          "target": "t-deck",
-          "app": {
-            "source_offset": 0,
-            "image_size": 2232016,
-            "partition_size": 2232016,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 2232016,
-              "source_offset": 0,
-              "copy_size": 2232016,
-              "required": true
-            }
-          ],
-          "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-10-20T11:51:10Z",
-            "etag": "\"0x8DF1A50D9599003\"",
-            "last_modified": "Thu, 24 Sep 2026 15:31:05 GMT"
           }
         }
       }
@@ -115372,6 +115441,64 @@
     "fid": "CFWMLE67OKKHHWBX4RZ7KPWL43OCYHZN",
     "versions": [
       {
+        "version": "v2.3.8",
+        "published_at": "2026-12-02",
+        "file": "https://github.com/ratspeak/ratspeak-handheld/releases/download/v2.3.8/pager-standalone-launcher.bin",
+        "Fs": 3084288,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 3014624,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "t-lora-pager",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 3014624,
+            "partition_size": 3014656,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3014656,
+              "source_offset": 65536,
+              "copy_size": 3014624,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "littlefs",
+              "role": "spiffs",
+              "size": 458752,
+              "source": "firmware",
+              "source_offset": 3080192,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'littlefs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 3121152,
+            "analyzed_at": "2026-12-02T06:08:27Z",
+            "etag": "\"0x8DF503894E905E7\"",
+            "last_modified": "Wed, 02 Dec 2026 05:53:25 GMT"
+          }
+        }
+      },
+      {
         "version": "v2.3.6",
         "published_at": "2026-12-01",
         "file": "https://github.com/ratspeak/ratspeak-handheld/releases/download/v2.3.6/pager-standalone-launcher.bin",
@@ -115844,53 +115971,6 @@
             "analyzed_at": "2026-10-20T11:51:11Z",
             "etag": "\"0x8DF1B0FB08D7247\"",
             "last_modified": "Fri, 25 Sep 2026 14:17:11 GMT"
-          }
-        }
-      },
-      {
-        "version": "v2.2.3",
-        "published_at": "2026-09-24",
-        "file": "https://github.com/ratspeak/ratspeak-handheld/releases/download/v2.2.3/pager-standalone.bin",
-        "Fs": 2222512,
-        "nb": true,
-        "ao": 0,
-        "as": 2222512,
-        "s": 0,
-        "f": 0,
-        "f2": 0,
-        "install": {
-          "schema": 1,
-          "format": "app",
-          "target": "t-lora-pager",
-          "app": {
-            "source_offset": 0,
-            "image_size": 2222512,
-            "partition_size": 2222512,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 2222512,
-              "source_offset": 0,
-              "copy_size": 2222512,
-              "required": true
-            }
-          ],
-          "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-10-20T11:51:11Z",
-            "etag": "\"0x8DF1A50D11C57D3\"",
-            "last_modified": "Thu, 24 Sep 2026 15:30:51 GMT"
           }
         }
       }
