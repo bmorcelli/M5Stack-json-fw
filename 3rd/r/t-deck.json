@@ -11795,6 +11795,74 @@
         "category": "t-deck"
     },
     {
+        "name": "T-Deck SondeTracker",
+        "author": "N1k0droid (IT9KVB)",
+        "description": "A GPL-3.0 radiosonde tracking firmware for the 433 MHz T-Deck Plus that also works on the standard T-Deck, supporting RS41, DFM, M10/M20 and iMet-54. Features include distance and direction tracking, landing prediction, offline maps, an audio signal-strength indicator for the final stages of recovery, and Bluetooth connectivity with popular radiosonde hunting apps.",
+        "cover": "https://raw.githubusercontent.com/N1k0droid/t-deck-sonde-tracker/main/docs/img/tdeck.png",
+        "github": "https://github.com/N1k0droid/t-deck-sonde-tracker",
+        "fid": "CFW63CCECONMCVMMSL4ZD4VQMTPC5AVT",
+        "versions": [
+            {
+                "version": "v-0.96-beta2",
+                "published_at": "2026-12-01",
+                "file": "https://github.com/N1k0droid/t-deck-sonde-tracker/releases/download/v-0.96-beta2/t-deck-sonde-tracker.bin",
+                "Fs": 1585952,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 1520416,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-deck",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 1520416,
+                        "partition_size": 6553600,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 6553600,
+                            "source_offset": 65536,
+                            "copy_size": 1520416,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 3538944,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-02T13:21:43Z",
+                        "etag": "\"0x8DF4FED75613AA1\"",
+                        "last_modified": "Tue, 01 Dec 2026 20:55:40 GMT"
+                    }
+                }
+            }
+        ],
+        "category": "t-deck",
+        "esp": "s3"
+    },
+    {
         "name": "Tactility",
         "author": "bytewelder",
         "description": "Tactility is an operating system that focuses on the ESP32 microcontroller family.\n See https://tactilityproject.org for more information.",
