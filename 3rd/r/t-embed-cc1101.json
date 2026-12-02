@@ -3670,6 +3670,62 @@
         "fid": "CFWW6PTVBN7GC52MFC2F67QVWXAVTIHK",
         "versions": [
             {
+                "version": "1.9.1",
+                "published_at": "2026-12-02",
+                "file": "https://github.com/lshaf/unigeek/releases/download/1.9.1/unigeek-t_embed_cc1101.bin",
+                "Fs": 4555024,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 4489488,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-embed-cc1101",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 4489488,
+                        "partition_size": 6291456,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 6291456,
+                            "source_offset": 65536,
+                            "copy_size": 4489488,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 10354688,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-02T11:53:54Z",
+                        "etag": "\"0x8DF506A7DDC9E6F\"",
+                        "last_modified": "Wed, 02 Dec 2026 11:50:41 GMT"
+                    }
+                }
+            },
+            {
                 "version": "1.9.0",
                 "published_at": "2026-11-01",
                 "file": "https://github.com/lshaf/unigeek/releases/download/1.9.0/unigeek-t_embed_cc1101.bin",
