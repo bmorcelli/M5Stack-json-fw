@@ -1742,13 +1742,62 @@
     {
         "name": "Factory Firmware",
         "author": "Lilygo",
+        "checkFileOnRepo": true,
         "versions": [
             {
                 "version": "CC1101",
                 "published_at": "2026-02-19",
-                "file": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/ff9b4d1357c794ba797a5ab4fc4777b8b44619b6/firmware/factory_v1.1_20250109.bin",
-                "invalid": true,
-                "analysis_error": "Failed to read firmware header: HTTPError: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/ff9b4d1357c794ba797a5ab4fc4777b8b44619b6/firmware/factory_v1.1_20250109.bin"
+                "file": "https://github.com/Xinyuan-LilyGO/T-Embed-CC1101/raw/refs/heads/master/firmware/T_Embed_CC1101_HW_V1.0_SW_V1.1.0.bin",
+                "Fs": 1740976,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 1675440,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-embed-cc1101",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 1675440,
+                        "partition_size": 6553600,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 6553600,
+                            "source_offset": 65536,
+                            "copy_size": 1675440,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 3538944,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-02T13:42:19Z",
+                        "etag": "W/\"6e69fb24ca6218476d2207e49df07a14e0db0d937582a138591b593b85c57af4\""
+                    }
+                }
             },
             {
                 "version": "Non CC1101",
@@ -1800,15 +1849,16 @@
                         "confidence": "exact",
                         "warnings": [],
                         "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-07-28T21:27:11Z",
+                        "analyzed_at": "2026-12-02T13:42:19Z",
                         "etag": "W/\"85aafd21bc46cf4d40f6fecf474c43bb518839175f49e472c24570cc799da10c\""
                     }
                 }
             }
         ],
         "fid": "CFW9D9YV77C0IR5HP7UPOC0RTJ75STNG",
-        "esp": "s3",
-        "category": "t-embed-cc1101"
+        "lastCommit": "a549d78c5f41bba357eb5720c8710887b9ce4f52",
+        "category": "t-embed-cc1101",
+        "esp": "s3"
     },
     {
         "name": "FlipperZero (need SD files)",
