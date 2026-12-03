@@ -2562,11 +2562,11 @@
         "published_at": "2026-12-03",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/504625/2119398094133698562/2128149004746010626/bin/2128149004746010627.bin",
         "Fs": 1254496,
+        "as": 1188960,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1188960,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -2621,7 +2621,7 @@
     "fid": "2124617309202890754",
     "name": "AD Arcade for M5Cardputer",
     "description": "**AD Arcade for M5Cardputer**\n\n> **Official Github Open Source**; [AD-Arcade](https://github.com/ADdevx/AD-Arcade-M5StickCPlus2)\n\n*A mini arcade console for your M5Cardputer and Cardputer-ADV with a clean 16-bit pixel-art look. It comes with 18 games, including an adventure, a tower defense and a pinball, a music player and a colourful retro menu. Flash it, press a key and start playing.*\n\n*This build has not been tested on a real Cardputer yet. The screen rotation and Enter key issues reported on the Cardputer-ADV are fixed in this version. Your feedback is welcome!*\n\n**Games** Legend of Emberwood, Pocket Siege, Ember Pinball, Chrome Dino, Flap Bird, Meteors, Maze, Breakout, Invaders, Slalom, Stack, Racing, Flight, River, Fish, Tetris, Snake and Lunar Lander.\n\n**Features**\n\nLegend of Emberwood: a top-down adventure with a village, a forest, a crypt and a 3-phase boss, with auto-save\nPocket Siege: a tower defense with 12 levels in 4 worlds, 4 towers and an upgrade shop\nEmber Pinball: a scrolling table with bumpers, targets, a multiplier and ball save\nKeyboard controls: the , / ; . keys replace tilt (the Cardputer-ADV motion sensor is used when present)\nTilt or keys in Tetris and Snake\nDaily Challenge: one game per day, 3 tries, streak and 7-day history\n2 Players mode: pass the device around\nBronze, silver and gold medals for every game\nEasy, Normal and Hard difficulty\nSkins with a live preview screen\nStats screen\nBackground music in every game, which you can turn off\nMusic player with classic tunes\nEnglish and French\nSaved high scores\nSettings for brightness, volume, controls, sleep time, date and time\n\n**Controls** Enter or Space (or the Go button) = A, Tab or Ctrl = B, Del or ` = PWR (pause). Hold Del for 1.5 seconds (or Enter and Tab together) to go back to the menu. In Ember Pinball: Tab = left flipper, Enter = right flipper.",
-    "cover": "https://m5burner-cdn.m5stack.com/community/504625/2124617309202890754/2127877403391602689/cover/2127877403391602691.png",
+    "cover": "https://m5burner-cdn.m5stack.com/community/504625/2124617309202890754/2128149129467834369/cover/2128149129467834371.png",
     "category": "cardputer",
     "tags": [
       "Tools",
@@ -2917,6 +2917,120 @@
             "last_modified": "Tue, 01 Dec 2026 21:28:02 GMT"
           }
         }
+      },
+      {
+        "version": "1.9.5",
+        "version_id": "2128082641444712449",
+        "published_at": "2026-12-03",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/504625/2124617309202890754/2128082641444712449/bin/2128082641444712450.bin",
+        "Fs": 1338832,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1273296,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1273296,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 1273296,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-03T04:08:59Z",
+            "etag": "\"7A9A26084E2FBBD4A2B540E9768A46AB\"",
+            "last_modified": "Wed, 02 Dec 2026 11:03:34 GMT"
+          }
+        }
+      },
+      {
+        "version": "1.9.6",
+        "version_id": "2128149129467834369",
+        "published_at": "2026-12-03",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/504625/2124617309202890754/2128149129467834369/bin/2128149129467834370.bin",
+        "Fs": 1343360,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1277824,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1277824,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 1277824,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-03T04:08:59Z",
+            "etag": "\"607BFE06BA231DCE96AF71B67C471745\"",
+            "last_modified": "Wed, 02 Dec 2026 15:27:46 GMT"
+          }
+        }
       }
     ],
     "esp": "s3"
@@ -2926,7 +3040,7 @@
     "fid": "2124617309202890754",
     "name": "AD Arcade for M5Cardputer",
     "description": "**AD Arcade for M5Cardputer**\n\n> **Official Github Open Source**; [AD-Arcade](https://github.com/ADdevx/AD-Arcade-M5StickCPlus2)\n\n*A mini arcade console for your M5Cardputer and Cardputer-ADV with a clean 16-bit pixel-art look. It comes with 18 games, including an adventure, a tower defense and a pinball, a music player and a colourful retro menu. Flash it, press a key and start playing.*\n\n*This build has not been tested on a real Cardputer yet. The screen rotation and Enter key issues reported on the Cardputer-ADV are fixed in this version. Your feedback is welcome!*\n\n**Games** Legend of Emberwood, Pocket Siege, Ember Pinball, Chrome Dino, Flap Bird, Meteors, Maze, Breakout, Invaders, Slalom, Stack, Racing, Flight, River, Fish, Tetris, Snake and Lunar Lander.\n\n**Features**\n\nLegend of Emberwood: a top-down adventure with a village, a forest, a crypt and a 3-phase boss, with auto-save\nPocket Siege: a tower defense with 12 levels in 4 worlds, 4 towers and an upgrade shop\nEmber Pinball: a scrolling table with bumpers, targets, a multiplier and ball save\nKeyboard controls: the , / ; . keys replace tilt (the Cardputer-ADV motion sensor is used when present)\nTilt or keys in Tetris and Snake\nDaily Challenge: one game per day, 3 tries, streak and 7-day history\n2 Players mode: pass the device around\nBronze, silver and gold medals for every game\nEasy, Normal and Hard difficulty\nSkins with a live preview screen\nStats screen\nBackground music in every game, which you can turn off\nMusic player with classic tunes\nEnglish and French\nSaved high scores\nSettings for brightness, volume, controls, sleep time, date and time\n\n**Controls** Enter or Space (or the Go button) = A, Tab or Ctrl = B, Del or ` = PWR (pause). Hold Del for 1.5 seconds (or Enter and Tab together) to go back to the menu. In Ember Pinball: Tab = left flipper, Enter = right flipper.",
-    "cover": "https://m5burner-cdn.m5stack.com/community/504625/2124617309202890754/2127877403391602689/cover/2127877403391602691.png",
+    "cover": "https://m5burner-cdn.m5stack.com/community/504625/2124617309202890754/2128149129467834369/cover/2128149129467834371.png",
     "category": "cardputer-adv",
     "tags": [
       "Tools",
@@ -3222,9 +3336,199 @@
             "last_modified": "Tue, 01 Dec 2026 21:28:02 GMT"
           }
         }
+      },
+      {
+        "version": "1.9.5",
+        "version_id": "2128082641444712449",
+        "published_at": "2026-12-03",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/504625/2124617309202890754/2128082641444712449/bin/2128082641444712450.bin",
+        "Fs": 1338832,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1273296,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1273296,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 1273296,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-03T04:08:59Z",
+            "etag": "\"7A9A26084E2FBBD4A2B540E9768A46AB\"",
+            "last_modified": "Wed, 02 Dec 2026 11:03:34 GMT"
+          }
+        }
+      },
+      {
+        "version": "1.9.6",
+        "version_id": "2128149129467834369",
+        "published_at": "2026-12-03",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/504625/2124617309202890754/2128149129467834369/bin/2128149129467834370.bin",
+        "Fs": 1343360,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1277824,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1277824,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 1277824,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-03T04:08:59Z",
+            "etag": "\"607BFE06BA231DCE96AF71B67C471745\"",
+            "last_modified": "Wed, 02 Dec 2026 15:27:46 GMT"
+          }
+        }
       }
     ],
     "esp": "s3"
+  },
+  {
+    "_id": "2128149645413363714",
+    "fid": "2128149645413363714",
+    "name": "AD Arcade for M5Stack",
+    "description": "**AD Arcade for M5Stack**\n\n> **Official Github Open Source**; [AD-Arcade](https://github.com/ADdevx/AD-Arcade-M5StickCPlus2)\n\n*A mini arcade console for your M5Stack with a clean 16-bit pixel-art look. It comes with 18 games, including an adventure, a tower defense and a pinball, a music player and a colourful retro menu. Flash it, press a button and start playing.*\n\n*Experimental build for the M5Stack Grey / Fire: not tested by the author on a real device yet, earlier versions reported working on a Grey and a Core2 by a tester. Feedback welcome on GitHub. The M5Stack Basic has no motion sensor, so the tilt games cannot be played on it.*\n\n**Games** Legend of Emberwood, Pocket Siege, Ember Pinball, Chrome Dino, Flap Bird, Meteors, Maze, Breakout, Invaders, Slalom, Stack, Racing, Flight, River, Fish, Tetris, Snake and Lunar Lander.\n\n**Features**\n\nLegend of Emberwood: a top-down adventure with a village, a forest, a crypt and a 3-phase boss, with auto-save\nPocket Siege: a tower defense with 12 levels in 4 worlds, 4 towers and an upgrade shop\nEmber Pinball: a scrolling table with bumpers, targets, a multiplier and ball save\nTilt controls using the built-in motion sensor, with a guided calibration at first boot\nTilt or buttons in Tetris and Snake\nDaily Challenge: one game per day, 3 tries, streak and 7-day history\n2 Players mode: pass the device around\nBronze, silver and gold medals for every game\nEasy, Normal and Hard difficulty\nSkins, stats, themes, background music and a music player with classic tunes\nThe 240x135 game screen is shown centred on the 320x240 display\nEnglish and French\nSettings for brightness, volume, controls, sleep time, date and time\n\n**Controls** A to select, B for the second action, C to pause. In menus B goes back and C goes forward. Hold A+B for about 1 second to go back to the menu. In Ember Pinball: A = left flipper, B = right flipper and launch.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/504625/2128149645413363714/2128149645413363715/cover/2128149645413363717.png",
+    "category": "core-series",
+    "tags": [
+      "Games",
+      "Audio & Media",
+      "Display & Art"
+    ],
+    "author": "ADdev",
+    "github": "https://github.com/ADdevx/AD-Arcade-M5StickCPlus2",
+    "download": 0,
+    "versions": [
+      {
+        "version": "1.9.6",
+        "version_id": "2128149645413363715",
+        "published_at": "2026-12-03",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/504625/2128149645413363714/2128149645413363715/bin/2128149645413363716.bin",
+        "Fs": 1254480,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1188944,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "core-series",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1188944,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 1188944,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-03T04:08:59Z",
+            "etag": "\"A2B0D3BCFE69EF91B96F975CF6EE9EBC\"",
+            "last_modified": "Wed, 02 Dec 2026 15:29:49 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "32"
   },
   {
     "_id": "2126057730358423554",
@@ -3478,11 +3782,11 @@
         "published_at": "2026-12-03",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/504625/2126057730358423554/2128149249202630658/bin/2128149249202630659.bin",
         "Fs": 1254496,
+        "as": 1188960,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1188960,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -3840,11 +4144,11 @@
         "published_at": "2026-12-03",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/504625/2124618199972397057/2128148858448687105/bin/2128148858448687106.bin",
         "Fs": 1290080,
+        "as": 1224544,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1224544,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -23364,7 +23668,7 @@
     ],
     "author": "Ghost Hunter",
     "github": "https://github.com/sunshinexk/Bruce-Cardputer-zh",
-    "download": 297,
+    "download": 298,
     "versions": [
       {
         "version": "1.17-zh",
@@ -23440,7 +23744,7 @@
     ],
     "author": "Ghost Hunter",
     "github": "https://github.com/sunshinexk/Bruce-Cardputer-zh",
-    "download": 297,
+    "download": 298,
     "versions": [
       {
         "version": "1.17-zh",
@@ -48510,10 +48814,10 @@
         "published_at": "2026-12-03",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2127902957750759426/2128236955131752449/2128236955131752450/bin/2128236955131752451.bin",
         "Fs": 1099744,
-        "nb": true,
-        "ao": 0,
         "as": 1099744,
+        "ao": 0,
         "s": 0,
+        "nb": true,
         "f": 0,
         "f2": 0,
         "install": {
@@ -66722,7 +67026,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "",
-    "download": 100,
+    "download": 101,
     "versions": [
       {
         "version": "v1.5.8",
@@ -69982,7 +70286,7 @@
     ],
     "author": "pro1boss",
     "github": "https://github.com/pro1bossssss/FlappyStick",
-    "download": 84,
+    "download": 85,
     "versions": [
       {
         "version": "0.1",
@@ -70708,7 +71012,7 @@
     ],
     "author": "Elicoft",
     "github": "https://github.com/ElicoftZ/Flipper-Zero-meets-M5Stack-Cardputer",
-    "download": 651,
+    "download": 652,
     "versions": [
       {
         "version": "1.15",
@@ -72875,7 +73179,7 @@
     ],
     "author": "viniciushnf",
     "github": "https://github.com/viniciushnf/M5StickS3-GPS-GNSS-Monitor",
-    "download": 73,
+    "download": 74,
     "versions": [
       {
         "version": "1.0",
@@ -73066,13 +73370,13 @@
         "published_at": "2026-12-03",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2105391400599560193/2105453033434783746/2127963351831851009/bin/2127963351831851010.bin",
         "Fs": 8388608,
+        "as": 696592,
+        "ao": 65536,
+        "ss": 1572864,
+        "so": 6750208,
         "s": 1,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 696592,
-        "so": 6750208,
-        "ss": 1572864,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -80658,13 +80962,13 @@
         "published_at": "2026-12-03",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2127408240508317697/2127820628239888385/2128075796873261058/bin/2128075796873261059.bin",
         "Fs": 16777216,
+        "as": 1799328,
+        "ao": 65536,
+        "ss": 3538944,
+        "so": 13172736,
         "s": 1,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1799328,
-        "so": 13172736,
-        "ss": 3538944,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -173110,7 +173414,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 5284,
+    "download": 5285,
     "versions": [
       {
         "version": "V0.4",
@@ -183513,7 +183817,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 4624,
+    "download": 4625,
     "versions": [
       {
         "version": "v0.1",
@@ -184227,7 +184531,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 1198,
+    "download": 1199,
     "versions": [
       {
         "version": "v1.8.4",
@@ -214167,7 +214471,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 10648,
+    "download": 10649,
     "versions": [
       {
         "version": "v2.0.3",
@@ -225775,7 +226079,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 6345,
+    "download": 6346,
     "versions": [
       {
         "version": "Alpha-29",
@@ -388216,11 +388520,11 @@
         "published_at": "2026-12-03",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/403237/1897200000000003127/2128154577302499330/bin/2128154577302499331.bin",
         "Fs": 5189600,
+        "as": 5124064,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 5124064,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -388409,11 +388713,11 @@
         "published_at": "2026-12-03",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/403237/1897200000000002742/2128154025411784706/bin/2128154025411784707.bin",
         "Fs": 5131616,
+        "as": 5066080,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 5066080,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -388659,11 +388963,11 @@
         "published_at": "2026-12-03",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/403237/1897200000000002279/2128154351518920706/bin/2128154351518920707.bin",
         "Fs": 5177680,
+        "as": 5112144,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 5112144,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -388849,11 +389153,11 @@
         "published_at": "2026-12-03",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/403237/2109442631461531649/2128155006237192193/bin/2128155006237192194.bin",
         "Fs": 5858544,
+        "as": 5793008,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 5793008,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -407075,7 +407379,7 @@
     ],
     "author": "andri4ik",
     "github": "",
-    "download": 345,
+    "download": 346,
     "versions": [
       {
         "version": "v1.0",
@@ -408132,11 +408436,11 @@
         "published_at": "2026-12-03",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2124832522548232193/2128173868873723906/2128173868873723907/bin/2128173868873723908.bin",
         "Fs": 1388048,
+        "as": 1322512,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1322512,
         "install": {
           "schema": 1,
           "format": "merged",
