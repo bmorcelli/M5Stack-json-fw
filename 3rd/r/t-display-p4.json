@@ -3732,6 +3732,62 @@
         "fid": "CFWXYTLZ42QBQP3UJ4JMPE7SX5B2EBH6",
         "versions": [
             {
+                "version": "beta_110",
+                "published_at": "2026-12-03",
+                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_110/wadamesh-tdisplay-p4-merged.bin",
+                "Fs": 4181232,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 131072,
+                "as": 4050160,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-display-p4",
+                    "app": {
+                        "source_offset": 131072,
+                        "image_size": 4050160,
+                        "partition_size": 4194304,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 4194304,
+                            "source_offset": 131072,
+                            "copy_size": 4050160,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "fat",
+                            "label": "storage",
+                            "role": "fat",
+                            "size": 8192000,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-03T16:54:12Z",
+                        "etag": "\"0x8DF515C68B909D8\"",
+                        "last_modified": "Thu, 03 Dec 2026 16:42:24 GMT"
+                    }
+                }
+            },
+            {
                 "version": "beta_109",
                 "published_at": "2026-11-27",
                 "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_109/wadamesh-tdisplay-p4-merged.bin",
@@ -4234,24 +4290,36 @@
                         "last_modified": "Wed, 28 Oct 2026 13:55:03 GMT"
                     }
                 }
-            },
+            }
+        ],
+        "esp": "p4",
+        "category": "t-display-p4"
+    },
+    {
+        "name": "WADAMESH BETA (TFT)",
+        "author": "ALLFATHER-BV",
+        "description": "Test builds of WADAMESH \u2014 the newest features before they reach the stable channel, less tested. For everyday use install the stable WADAMESH entry instead. MeshCore companion radio with a full touch UI for the LilyGo T-Deck.",
+        "cover": "https://raw.githubusercontent.com/ALLFATHER-BV/wadamesh/main/deploy/site/wadamesh-icon-512.png",
+        "github": "https://github.com/ALLFATHER-BV/wadamesh",
+        "fid": "CFWT3QB6FPRZEHUA64RJJEYP36RSJYXL",
+        "versions": [
             {
-                "version": "beta_100",
-                "published_at": "2026-10-26",
-                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_100/wadamesh-tdisplay-p4-merged.bin",
-                "Fs": 4142368,
+                "version": "beta_110",
+                "published_at": "2026-12-03",
+                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_110/wadamesh-tdisplay-p4-lcd-merged.bin",
+                "Fs": 4183232,
                 "s": 0,
                 "f": 0,
                 "f2": 0,
                 "ao": 131072,
-                "as": 4011296,
+                "as": 4052160,
                 "install": {
                     "schema": 1,
                     "format": "merged",
                     "target": "t-display-p4",
                     "app": {
                         "source_offset": 131072,
-                        "image_size": 4011296,
+                        "image_size": 4052160,
                         "partition_size": 4194304,
                         "label_policy": "next_app",
                         "subtype_policy": "next_ota"
@@ -4264,7 +4332,7 @@
                             "role": "firmware",
                             "size": 4194304,
                             "source_offset": 131072,
-                            "copy_size": 4011296,
+                            "copy_size": 4052160,
                             "required": true,
                             "source": "firmware"
                         },
@@ -4285,24 +4353,12 @@
                         "confidence": "exact",
                         "warnings": [],
                         "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-10-26T17:37:05Z",
-                        "etag": "\"0x8DF3370EDE3AF65\"",
-                        "last_modified": "Mon, 26 Oct 2026 14:53:43 GMT"
+                        "analyzed_at": "2026-12-03T16:54:12Z",
+                        "etag": "\"0x8DF515C5B9512D9\"",
+                        "last_modified": "Thu, 03 Dec 2026 16:42:02 GMT"
                     }
                 }
-            }
-        ],
-        "esp": "p4",
-        "category": "t-display-p4"
-    },
-    {
-        "name": "WADAMESH BETA (TFT)",
-        "author": "ALLFATHER-BV",
-        "description": "Test builds of WADAMESH \u2014 the newest features before they reach the stable channel, less tested. For everyday use install the stable WADAMESH entry instead. MeshCore companion radio with a full touch UI for the LilyGo T-Deck.",
-        "cover": "https://raw.githubusercontent.com/ALLFATHER-BV/wadamesh/main/deploy/site/wadamesh-icon-512.png",
-        "github": "https://github.com/ALLFATHER-BV/wadamesh",
-        "fid": "CFWT3QB6FPRZEHUA64RJJEYP36RSJYXL",
-        "versions": [
+            },
             {
                 "version": "beta_109",
                 "published_at": "2026-11-27",
@@ -4804,62 +4860,6 @@
                         "analyzed_at": "2026-10-28T14:09:45Z",
                         "etag": "\"0x8DF34FB02149832\"",
                         "last_modified": "Wed, 28 Oct 2026 13:54:38 GMT"
-                    }
-                }
-            },
-            {
-                "version": "beta_100",
-                "published_at": "2026-10-26",
-                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_100/wadamesh-tdisplay-p4-lcd-merged.bin",
-                "Fs": 4144368,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 131072,
-                "as": 4013296,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "t-display-p4",
-                    "app": {
-                        "source_offset": 131072,
-                        "image_size": 4013296,
-                        "partition_size": 4194304,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 4194304,
-                            "source_offset": 131072,
-                            "copy_size": 4013296,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "fat",
-                            "label": "storage",
-                            "role": "fat",
-                            "size": 8192000,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-10-26T17:37:05Z",
-                        "etag": "\"0x8DF3370DEC6A66B\"",
-                        "last_modified": "Mon, 26 Oct 2026 14:53:17 GMT"
                     }
                 }
             }
