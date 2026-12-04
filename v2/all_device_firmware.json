@@ -6419,7 +6419,7 @@
     ],
     "author": "npl.4rqn",
     "github": "",
-    "download": 3,
+    "download": 4,
     "versions": [
       {
         "version": "1.0.0-EN",
@@ -21366,7 +21366,7 @@
     ],
     "author": "wanderlima",
     "github": "https://wanderlima.github.io/bitchat-stick/",
-    "download": 25,
+    "download": 26,
     "versions": [
       {
         "version": "1.1.00",
@@ -24032,7 +24032,7 @@
     ],
     "author": "Apead",
     "github": "https://github.com/BruceDevices",
-    "download": 7685,
+    "download": 7687,
     "versions": [
       {
         "version": "1.15",
@@ -26661,7 +26661,7 @@
     ],
     "author": "GameCat7428",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 10513,
+    "download": 10514,
     "versions": [
       {
         "version": "1.0.0",
@@ -36493,7 +36493,7 @@
     ],
     "author": "snegodick",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 626,
+    "download": 627,
     "versions": [
       {
         "version": "1.17",
@@ -42344,7 +42344,7 @@
     ],
     "author": "lxz6767",
     "github": "https://github.com/shlxz/CapLab",
-    "download": 91,
+    "download": 93,
     "versions": [
       {
         "version": "1.5.1",
@@ -59880,7 +59880,7 @@
     ],
     "author": "p4ws1tr0n",
     "github": "https://github.com/hey-its-brian/tab5-cyberdeck",
-    "download": 195,
+    "download": 196,
     "versions": [
       {
         "version": "1.2",
@@ -82658,7 +82658,7 @@
     "fid": "2127820628239888385",
     "name": "HamRadio Suite Tab5",
     "description": "OLR HamSuite Tab5 \u2014 Amateur radio suite for the M5Stack Tab5 (ESP32-P4, 5\" touch display), redesigned from the ground up for a large touch screen rather than ported 1:1 from the Cardputer version.\nPorting of my Cardputer ADV project\nFeatures:\n\nQRP Log \u2014 fast touch logbook with callsign lookup (QRZ.com), automatic mode detection via CAT link to Icom IC-705, POTA/SOTA activation tracking, pile-up entry flow, dupe checking, and SD card persistence.\nCW Trainer / TX Paddle \u2014 character, group, callsign and Koch training modes plus a full paddle keyer (Iambic A/B) with Free, Exercise, Phrase and simulated QSO modes.\nDX Cluster \u2014 live spot list with band/mode filters and a dedicated POTA/SOTA-only filter.\nSatellite tracking \u2014 pass predictions with SD-cached orbital data for fast startup.\nRadio integration \u2014 WiFi/CAT control of the Icom IC-705, with QMX and RedCorner support.\nPower management \u2014 configurable auto display sleep/wake on touch or keypress to extend battery life.\nSupports the A164 physical keyboard accessory.\n\nBuilt on FreeRTOS with a dedicated touch-polling task for smooth, lag-free UI response.\n\nProject by IU1OLR \u2014 github.com/PaoloIU1OLR/OLR-hamsuite-TAB5",
-    "cover": "https://m5burner-cdn.m5stack.com/community/2127408240508317697/2127820628239888385/2128865716386705410/cover/2128865716386705412.png",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2127408240508317697/2127820628239888385/2127820628244082690/cover/2127820628244082692.png",
     "category": "tab5",
     "tags": [
       "Tools"
@@ -83091,6 +83091,67 @@
             "analyzed_at": "2026-12-04T15:09:14Z",
             "etag": "\"8FD80A8EB78C242831088556DB414FC9\"",
             "last_modified": "Fri, 04 Dec 2026 14:55:14 GMT"
+          }
+        }
+      },
+      {
+        "version": "v2.30",
+        "version_id": "2128902891035734018",
+        "published_at": "2026-12-05",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2127408240508317697/2127820628239888385/2128902891035734018/bin/2128902891035734019.bin",
+        "Fs": 16777216,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1926528,
+        "so": 13172736,
+        "ss": 3538944,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "tab5",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1926528,
+            "partition_size": 6553600,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6553600,
+              "source_offset": 65536,
+              "copy_size": 1926528,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 3538944,
+              "source": "firmware",
+              "source_offset": 13172736,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 16814080,
+            "analyzed_at": "2026-12-04T17:39:16Z",
+            "etag": "\"7121909E914946453DA32ECB14414BE4\"",
+            "last_modified": "Fri, 04 Dec 2026 17:22:57 GMT"
           }
         }
       }
@@ -106833,7 +106894,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/Launcher/",
-    "download": 3197,
+    "download": 3198,
     "versions": [
       {
         "version": "2.6.10",
@@ -108504,7 +108565,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/Launcher",
-    "download": 3129,
+    "download": 3130,
     "versions": [
       {
         "version": "2.7.1",
@@ -117946,7 +118007,7 @@
     ],
     "author": "sanchitminda",
     "github": "https://github.com/sanchitminda/MP3PlayerForM5Cardputer",
-    "download": 13956,
+    "download": 13957,
     "versions": [
       {
         "version": "1.1",
@@ -132362,7 +132423,7 @@
     ],
     "author": "4x0nn",
     "github": "https://github.com/n0xa/m5stick-nemo",
-    "download": 45493,
+    "download": 45494,
     "versions": [
       {
         "version": "2.4.1-pt_br",
@@ -134197,7 +134258,7 @@
     ],
     "author": "spanneredu",
     "github": "https://github.com/n0xa/m5stick-nemo",
-    "download": 264,
+    "download": 265,
     "versions": [
       {
         "version": "v3.2.1",
@@ -135984,7 +136045,7 @@
     ],
     "author": "dawdwadsda",
     "github": "https://github.com/n0xa/m5stick-nemo",
-    "download": 124,
+    "download": 125,
     "versions": [
       {
         "version": "Latest",
@@ -137711,7 +137772,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 50,
+    "download": 51,
     "versions": [
       {
         "version": "v0.1",
@@ -142600,7 +142661,7 @@
     ],
     "author": "hardcoreerik",
     "github": "https://github.com/hardcoreerik/OrcSDR",
-    "download": 265,
+    "download": 266,
     "versions": [
       {
         "version": "0.4.0-beta.1",
@@ -153139,7 +153200,7 @@
     ],
     "author": "Withphildev",
     "github": "https://github.com/Withphildev/PocketPal-S3",
-    "download": 107,
+    "download": 108,
     "versions": [
       {
         "version": "0.8.1",
@@ -162191,7 +162252,7 @@
     ],
     "author": "FC88A",
     "github": "",
-    "download": 36,
+    "download": 37,
     "versions": [
       {
         "version": "0.1 (worked)",
@@ -184865,7 +184926,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/espressif/esp-hosted-mcu",
-    "download": 1600,
+    "download": 1601,
     "versions": [
       {
         "version": "v1.4.1",
@@ -184974,7 +185035,7 @@
     ],
     "author": "datou",
     "github": "https://github.com/yejun/tab5-fancy-clock",
-    "download": 178,
+    "download": 179,
     "versions": [
       {
         "version": "1.0.0",
@@ -185459,7 +185520,7 @@
     ],
     "author": "UNICAT",
     "github": "https://github.com/UNIZERSION/tab5-launcher.git",
-    "download": 168,
+    "download": 169,
     "versions": [
       {
         "version": "0.1.0",
@@ -186908,7 +186969,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 4636,
+    "download": 4637,
     "versions": [
       {
         "version": "v0.1",
@@ -326994,7 +327055,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 629,
+    "download": 630,
     "versions": [
       {
         "version": "v2.4.0",
@@ -329117,7 +329178,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 6594,
+    "download": 6595,
     "versions": [
       {
         "version": "v2.2.9",
@@ -393898,7 +393959,7 @@
     ],
     "author": "Layer8",
     "github": "https://github.com/Layer812/X68KTab5",
-    "download": 19,
+    "download": 20,
     "versions": [
       {
         "version": "1.01",
@@ -406942,7 +407003,7 @@
     ],
     "author": "brucemoddev",
     "github": "https://github.com/brucemoddev/brucemod-alpha",
-    "download": 634,
+    "download": 635,
     "versions": [
       {
         "version": "1.0.4",
@@ -418692,7 +418753,7 @@
     ],
     "author": "Layer8",
     "github": "https://github.com/Layer812/simhP4",
-    "download": 24,
+    "download": 25,
     "versions": [
       {
         "version": "1.0",
@@ -420740,7 +420801,7 @@
     ],
     "author": "Layer8",
     "github": "https://github.com/Layer812/vgmM5",
-    "download": 8,
+    "download": 9,
     "versions": [
       {
         "version": "R67",
