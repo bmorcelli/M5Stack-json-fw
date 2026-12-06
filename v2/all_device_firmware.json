@@ -10468,7 +10468,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 4,
+    "download": 5,
     "versions": [
       {
         "version": "2026.3.0",
@@ -35578,7 +35578,7 @@
     ],
     "author": "retraboiii",
     "github": "",
-    "download": 86,
+    "download": 87,
     "versions": [
       {
         "version": "0.1.1",
@@ -36090,7 +36090,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95067,
+    "download": 95068,
     "versions": [
       {
         "version": "1.16",
@@ -36167,7 +36167,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95067,
+    "download": 95068,
     "versions": [
       {
         "version": "1.16",
@@ -36852,7 +36852,7 @@
     ],
     "author": "snegodick",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 662,
+    "download": 663,
     "versions": [
       {
         "version": "1.17",
@@ -41071,6 +41071,80 @@
             "analyzed_at": "2026-07-28T21:28:19Z",
             "etag": "\"B7C26D0E95B94E6ECF284D0125A7C6FA\"",
             "last_modified": "Fri, 28 Nov 2025 20:39:43 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "2129373097126309890",
+    "fid": "2129373097126309890",
+    "name": "CDU737 - Boeing 737 CDU Simulator",
+    "description": "**CDU737** turns the Cardputer ADV into a pocket **Boeing 737-800 FMC Control Display Unit**, with GPS support and flight plan import from the SD card.\n\nFull docs, screenshots and source: https://github.com/INLEI12138/Cardputer-ADV-CDU737\n\n> Demo navigation database and performance numbers are approximate. For fun and learning only \u2014 never use for real-world navigation.\n\n## Features\n- Pre-flight flow: IDENT \u2192 POS INIT \u2192 RTE \u2192 PERF INIT \u2192 N1 LIMIT \u2192 TAKEOFF REF\n- RTE / DEP ARR / LEGS (insert, delete, direct-to, speed/altitude constraints), CLB / CRZ / DES, PROG, HOLD, FIX, APPROACH REF\n- MOD / EXEC / ERASE logic and scratchpad messages like the real unit\n- **GPS** (Cap LoRa-1262 or any NMEA GPS on G15/G13): live position, UTC time, ground speed, automatic waypoint sequencing\n- **Flight plan import**: X-Plane `.fms` (SimBrief), Garmin `.fpl`, or plain text routes\n- (1)\u2013(6) markers on both screen edges show which line-select key belongs to each line\n\n## Keys\n| CDU key | Cardputer ADV |\n|---|---|\n| Left line-select keys 1\u20136 | `opt` + `1`\u2026`6` |\n| Right line-select keys 1\u20136 | `opt` + `7 8 9 0 - =` |\n| Home (INIT/REF INDEX) | `fn` + `esc` |\n| INIT REF / RTE / LEGS / DEP ARR | `fn` + `i` / `r` / `l` / `d` |\n| CLB / CRZ / DES | `fn` + `c` / `z` / `e` |\n| PROG / N1 LIMIT / HOLD / FIX | `fn` + `p` / `n` / `h` / `f` |\n| MENU | `tab` |\n| PREV / NEXT PAGE | `fn` + `,` / `fn` + `/` |\n| GPS STATUS / FPL IMPORT / KEY MAP | `fn` + `g` / `o` / `k` |\n| Brightness + / \u2212 | `fn` + `;` / `fn` + `.` |\n| EXEC | `enter` |\n| CLR (hold = clear all) / DEL | `del` / `fn` + `del` |\n\nPress **fn + k** on the device to see the key map at any time.\n\n**Entering data:** type into the scratchpad (bottom line), then press the line-select key next to the field. With an empty scratchpad, a line-select key copies that field into the scratchpad. To clear a field, press `fn` + `del` (scratchpad shows DELETE), then that field's key. When the route is modified, an EXEC tag lights up: press `enter` to commit, or `<ERASE` to undo.\n\n## Quick start\n1. IDENT \u2192 `POS INIT>` (right 6). Type `KJFK` \u2192 left 2. Right 1 copies the position, right 4 sets IRS.\n2. `ROUTE>`: `JFKBOS1` \u2192 left 2 (CO ROUTE), `31L` \u2192 left 3 (RUNWAY), `ACTIVATE>` \u2192 `enter`.\n3. PERF INIT (`fn`+`i`): ZFW `58.5` (L3), RESERVES `2.4` (L4), COST INDEX `30` (L5), CRZ ALT `FL240` (R1).\n4. TAKEOFF REF: FLAPS `5` (L1), CG `22` (L3), then R1/R2/R3 with an empty scratchpad to accept V-speeds.\n\nBuilt-in airports: KJFK, KBOS, KORD, KSFO, KLAX, EGLL, ZBAA, ZSPD. Company routes: JFKBOS1, SFOLAX1.\n\n## GPS\nOpen **GPS STATUS** (`fn` + `g`). NO DATA = nothing received; NO FIX = data but no position yet (go near a window; the first fix takes 1\u20133 min); 3D FIX = working. Baud rate and RX/TX are detected automatically. With a fix, POS INIT shows the live GPS position and time, LEGS/PROG measure from present position, and waypoints sequence automatically.\n\n## Import a flight plan\n1. Put `.fms` / `.fpl` / `.txt` files in `/cdu/` on the SD card (`.fms` and `.fpl` also work in the root). Text routes look like `KJFK/31L DCT HTO BDR HFD PUT DCT KBOS`.\n2. On RTE press `FPL IMPORT>` (right 3) or `fn` + `o`, then press the left key next to a file. You can also type the file name into CO ROUTE.\n3. `ACTIVATE>` \u2192 `enter`.\n\nWaypoints and airports with coordinates are added to the database automatically. Add your own in `/cdu/navdata.txt` (`IDENT LAT LON`, or `APT IDENT LAT LON ELEV RWY,RWY`). Example files are in the GitHub repo under `examples/cdu`.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2129005777530957825/2129373097126309890/2129373097130504193/cover/2129373097130504195.png",
+    "category": "cardputer-adv",
+    "tags": [
+      "Navigation & Tracking"
+    ],
+    "author": "INLEI",
+    "github": "https://github.com/INLEI12138/Cardputer-ADV-CDU737",
+    "download": 0,
+    "versions": [
+      {
+        "version": "v1.0.0",
+        "version_id": "2129373097130504193",
+        "published_at": "2026-12-06",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2129005777530957825/2129373097126309890/2129373097130504193/bin/2129373097130504194.bin",
+        "Fs": 771248,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 705712,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 705712,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 705712,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-06T00:38:52Z",
+            "etag": "\"5B840EAC5935DFC319F63EF3E59F35FF\"",
+            "last_modified": "Sun, 06 Dec 2026 00:31:23 GMT"
           }
         }
       }
@@ -45819,11 +45893,11 @@
         "published_at": "2026-12-06",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2129005777530957825/2129360640521580545/2129360640521580546/bin/2129360640521580547.bin",
         "Fs": 1478816,
+        "as": 1413280,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1413280,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -45882,11 +45956,11 @@
         "published_at": "2026-12-06",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2129005777530957825/2129360640521580545/2129360640521580546/bin/2129360640521580547.bin",
         "Fs": 1478816,
+        "as": 1413280,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1413280,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -60043,7 +60117,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5stick_crystal_firmware",
-    "download": 1227,
+    "download": 1228,
     "versions": [
       {
         "version": "1.0.1",
@@ -68304,7 +68378,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78496,
+    "download": 78499,
     "versions": [
       {
         "version": "v1.5.2",
@@ -68617,7 +68691,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78496,
+    "download": 78499,
     "versions": [
       {
         "version": "v1.5.2",
@@ -73225,7 +73299,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 342,
+    "download": 343,
     "versions": [
       {
         "version": "v1.16",
@@ -73433,7 +73507,7 @@
     ],
     "author": "Elicoft",
     "github": "https://github.com/ElicoftZ/Flipper-Zero-meets-M5Stack-Cardputer",
-    "download": 716,
+    "download": 717,
     "versions": [
       {
         "version": "1.15",
@@ -73724,7 +73798,7 @@
     ],
     "author": "sekibi",
     "github": "",
-    "download": 472,
+    "download": 473,
     "versions": [
       {
         "version": "1.0.0",
@@ -103833,7 +103907,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 107091,
+    "download": 107094,
     "versions": [
       {
         "version": "2.4.10",
@@ -104239,7 +104313,7 @@
     ],
     "author": "ljnb666",
     "github": "https://github.com/bmorcelli/Launcher/wiki/Obtaining-binaries-to-launch",
-    "download": 1447,
+    "download": 1450,
     "versions": [
       {
         "version": "2.9.1",
@@ -104302,7 +104376,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 107091,
+    "download": 107094,
     "versions": [
       {
         "version": "2.4.10",
@@ -104708,7 +104782,7 @@
     ],
     "author": "ljnb666",
     "github": "https://github.com/bmorcelli/Launcher/wiki/Obtaining-binaries-to-launch",
-    "download": 1447,
+    "download": 1450,
     "versions": [
       {
         "version": "2.9.1",
@@ -118718,7 +118792,7 @@
     ],
     "author": "hebian",
     "github": "",
-    "download": 12,
+    "download": 13,
     "versions": [
       {
         "version": "1.0.1",
@@ -122203,7 +122277,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/justcallmekoko/ESP32Marauder",
-    "download": 43059,
+    "download": 43060,
     "versions": [
       {
         "version": "1.7.2",
@@ -145148,7 +145222,7 @@
     ],
     "author": "0ct0x0",
     "github": "https://github.com/0ct0sec/M5PORKCHOP",
-    "download": 19612,
+    "download": 19613,
     "versions": [
       {
         "version": "0.1.6_iddqd_hotfix",
@@ -154342,7 +154416,7 @@
     ],
     "author": "Withphildev",
     "github": "https://github.com/Withphildev/PocketPal-S3",
-    "download": 110,
+    "download": 111,
     "versions": [
       {
         "version": "0.8.1",
@@ -165239,7 +165313,7 @@
     ],
     "author": "AndryTheBeast",
     "github": "https://github.com/AndryTheBeast/CARDSTICK-AI",
-    "download": 219,
+    "download": 220,
     "versions": [
       {
         "version": "4.0",
@@ -176350,7 +176424,7 @@
     ],
     "author": "NiceNico117",
     "github": "https://github.com/NicolasChicunque/StackChan",
-    "download": 60,
+    "download": 61,
     "versions": [
       {
         "version": "1.4.0",
@@ -177463,7 +177537,7 @@
     ],
     "author": "j15marti",
     "github": "https://github.com/j15marti/StackChan-GPT",
-    "download": 271,
+    "download": 272,
     "versions": [
       {
         "version": "1.8.6",
@@ -230930,7 +231004,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 6356,
+    "download": 6357,
     "versions": [
       {
         "version": "Alpha-29",
@@ -249739,7 +249813,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 520,
+    "download": 521,
     "versions": [
       {
         "version": "v2.3.5",
@@ -260350,7 +260424,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 25978,
+    "download": 25979,
     "versions": [
       {
         "version": "Alpha-29",
@@ -384893,7 +384967,7 @@
     ],
     "author": "geo_tp",
     "github": "https://github.com/geo-tp/Ultimate-Remote",
-    "download": 36886,
+    "download": 36887,
     "versions": [
       {
         "version": "1.0",
@@ -389660,7 +389734,7 @@
     ],
     "author": "4x0nn",
     "github": "https://github.com/VolosR/M5CardRemote/",
-    "download": 761,
+    "download": 762,
     "versions": [
       {
         "version": "1.0",
@@ -408783,7 +408857,7 @@
     ],
     "author": "brucemoddev",
     "github": "https://github.com/brucemoddev/brucemod-alpha",
-    "download": 637,
+    "download": 638,
     "versions": [
       {
         "version": "1.0.4",
