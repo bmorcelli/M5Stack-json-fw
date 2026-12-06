@@ -78920,6 +78920,53 @@
         }
       },
       {
+        "version": "v4.0.0",
+        "published_at": "2026-12-06",
+        "file": "https://github.com/oumike/scheff-echolink/releases/download/v4.0.0/scheff-echolink-wio-tracker-l2-v4.0.0-app.bin",
+        "Fs": 1774848,
+        "nb": true,
+        "ao": 0,
+        "as": 1774848,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "app",
+          "target": "seeedstudio-wio-tracker-l2",
+          "app": {
+            "source_offset": 0,
+            "image_size": 1774848,
+            "partition_size": 1774848,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1774848,
+              "source_offset": 0,
+              "copy_size": 1774848,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "file_size",
+            "confidence": "partial",
+            "warnings": [
+              "No partition table found; manifest generated from file size and detected app offset."
+            ],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-06T19:08:57Z",
+            "etag": "\"0x8DF53CBA51EEB23\"",
+            "last_modified": "Sun, 06 Dec 2026 19:03:42 GMT"
+          }
+        }
+      },
+      {
         "version": "v3.4.0",
         "published_at": "2026-11-30",
         "file": "https://github.com/oumike/scheff-echolink/releases/download/v3.4.0/scheff-echolink-wio-tracker-l2-v3.4.0-app.bin",
@@ -79313,6 +79360,62 @@
             "analyzed_at": "2026-12-06T01:38:27Z",
             "etag": "\"0x8DF53381DEAA5CE\"",
             "last_modified": "Sun, 06 Dec 2026 01:27:39 GMT"
+          }
+        }
+      },
+      {
+        "version": "v4.0.0",
+        "published_at": "2026-12-06",
+        "file": "https://github.com/oumike/scheff-zello/releases/download/v4.0.0/scheff-zello-wio-tracker-l2.bin",
+        "Fs": 2112480,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 131072,
+        "as": 1981408,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "seeedstudio-wio-tracker-l2",
+          "app": {
+            "source_offset": 131072,
+            "image_size": 1981408,
+            "partition_size": 6225920,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6225920,
+              "source_offset": 131072,
+              "copy_size": 1981408,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "storage",
+              "role": "fat",
+              "size": 4194304,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-06T19:08:57Z",
+            "etag": "\"0x8DF53CBA601A384\"",
+            "last_modified": "Sun, 06 Dec 2026 19:03:43 GMT"
           }
         }
       },
@@ -79761,62 +79864,6 @@
             "analyzed_at": "2026-11-27T13:43:53Z",
             "etag": "\"0x8DF475D5F67AD3D\"",
             "last_modified": "Fri, 20 Nov 2026 23:24:06 GMT"
-          }
-        }
-      },
-      {
-        "version": "v1.0.0",
-        "published_at": "2026-11-20",
-        "file": "https://github.com/oumike/scheff-zello/releases/download/v1.0.0/scheff-zello-wio-tracker-l2.bin",
-        "Fs": 1985408,
-        "s": 0,
-        "f": 0,
-        "f2": 0,
-        "ao": 65536,
-        "as": 1919872,
-        "install": {
-          "schema": 1,
-          "format": "merged",
-          "target": "seeedstudio-wio-tracker-l2",
-          "app": {
-            "source_offset": 65536,
-            "image_size": 1919872,
-            "partition_size": 6291456,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 6291456,
-              "source_offset": 65536,
-              "copy_size": 1919872,
-              "required": true,
-              "source": "firmware"
-            },
-            {
-              "type": "data",
-              "subtype": "fat",
-              "label": "storage",
-              "role": "fat",
-              "size": 4194304,
-              "source": null,
-              "source_offset": null,
-              "copy_size": 0,
-              "required": true
-            }
-          ],
-          "analysis": {
-            "method": "partition_table",
-            "confidence": "exact",
-            "warnings": [],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-11-27T13:43:53Z",
-            "etag": "\"0x8DF47439554DBAC\"",
-            "last_modified": "Fri, 20 Nov 2026 20:19:30 GMT"
           }
         }
       }
@@ -92463,6 +92510,53 @@
         }
       },
       {
+        "version": "v4.0.0",
+        "published_at": "2026-12-06",
+        "file": "https://github.com/oumike/scheff-echolink/releases/download/v4.0.0/scheff-echolink-tdeck-plus-v4.0.0-app.bin",
+        "Fs": 1774240,
+        "nb": true,
+        "ao": 0,
+        "as": 1774240,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "app",
+          "target": "t-deck",
+          "app": {
+            "source_offset": 0,
+            "image_size": 1774240,
+            "partition_size": 1774240,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1774240,
+              "source_offset": 0,
+              "copy_size": 1774240,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "file_size",
+            "confidence": "partial",
+            "warnings": [
+              "No partition table found; manifest generated from file size and detected app offset."
+            ],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-06T19:08:56Z",
+            "etag": "\"0x8DF53CBA45F31B6\"",
+            "last_modified": "Sun, 06 Dec 2026 19:03:41 GMT"
+          }
+        }
+      },
+      {
         "version": "v3.4.0",
         "published_at": "2026-11-30",
         "file": "https://github.com/oumike/scheff-echolink/releases/download/v3.4.0/scheff-echolink-tdeck-plus-v3.4.0-app.bin",
@@ -92856,6 +92950,62 @@
             "analyzed_at": "2026-12-06T01:38:27Z",
             "etag": "\"0x8DF53381DEB6842\"",
             "last_modified": "Sun, 06 Dec 2026 01:27:39 GMT"
+          }
+        }
+      },
+      {
+        "version": "v4.0.0",
+        "published_at": "2026-12-06",
+        "file": "https://github.com/oumike/scheff-zello/releases/download/v4.0.0/scheff-zello-tdeck.bin",
+        "Fs": 2119888,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 131072,
+        "as": 1988816,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "t-deck",
+          "app": {
+            "source_offset": 131072,
+            "image_size": 1988816,
+            "partition_size": 6225920,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6225920,
+              "source_offset": 131072,
+              "copy_size": 1988816,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "storage",
+              "role": "fat",
+              "size": 4194304,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-06T19:08:56Z",
+            "etag": "\"0x8DF53CBA5DBC19A\"",
+            "last_modified": "Sun, 06 Dec 2026 19:03:43 GMT"
           }
         }
       },
@@ -93304,62 +93454,6 @@
             "analyzed_at": "2026-11-27T13:43:52Z",
             "etag": "\"0x8DF475D5F686FB1\"",
             "last_modified": "Fri, 20 Nov 2026 23:24:06 GMT"
-          }
-        }
-      },
-      {
-        "version": "v1.0.0",
-        "published_at": "2026-11-20",
-        "file": "https://github.com/oumike/scheff-zello/releases/download/v1.0.0/scheff-zello-tdeck.bin",
-        "Fs": 1992752,
-        "s": 0,
-        "f": 0,
-        "f2": 0,
-        "ao": 65536,
-        "as": 1927216,
-        "install": {
-          "schema": 1,
-          "format": "merged",
-          "target": "t-deck",
-          "app": {
-            "source_offset": 65536,
-            "image_size": 1927216,
-            "partition_size": 6291456,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 6291456,
-              "source_offset": 65536,
-              "copy_size": 1927216,
-              "required": true,
-              "source": "firmware"
-            },
-            {
-              "type": "data",
-              "subtype": "fat",
-              "label": "storage",
-              "role": "fat",
-              "size": 4194304,
-              "source": null,
-              "source_offset": null,
-              "copy_size": 0,
-              "required": true
-            }
-          ],
-          "analysis": {
-            "method": "partition_table",
-            "confidence": "exact",
-            "warnings": [],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-11-27T13:43:52Z",
-            "etag": "\"0x8DF474395623A24\"",
-            "last_modified": "Fri, 20 Nov 2026 20:19:30 GMT"
           }
         }
       }
@@ -102416,6 +102510,53 @@
         }
       },
       {
+        "version": "v4.0.0",
+        "published_at": "2026-12-06",
+        "file": "https://github.com/oumike/scheff-echolink/releases/download/v4.0.0/scheff-echolink-tdisplay-p4-v4.0.0-app.bin",
+        "Fs": 1945328,
+        "nb": true,
+        "ao": 0,
+        "as": 1945328,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "app",
+          "target": "t-display-p4",
+          "app": {
+            "source_offset": 0,
+            "image_size": 1945328,
+            "partition_size": 1945328,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1945328,
+              "source_offset": 0,
+              "copy_size": 1945328,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "file_size",
+            "confidence": "partial",
+            "warnings": [
+              "No partition table found; manifest generated from file size and detected app offset."
+            ],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-06T19:08:58Z",
+            "etag": "\"0x8DF53CBA4D34300\"",
+            "last_modified": "Sun, 06 Dec 2026 19:03:41 GMT"
+          }
+        }
+      },
+      {
         "version": "v3.4.0",
         "published_at": "2026-11-30",
         "file": "https://github.com/oumike/scheff-echolink/releases/download/v3.4.0/scheff-echolink-tdisplay-p4-v3.4.0-app.bin",
@@ -102809,6 +102950,62 @@
             "analyzed_at": "2026-12-06T01:38:27Z",
             "etag": "\"0x8DF53381DEE98FF\"",
             "last_modified": "Sun, 06 Dec 2026 01:27:39 GMT"
+          }
+        }
+      },
+      {
+        "version": "v4.0.0",
+        "published_at": "2026-12-06",
+        "file": "https://github.com/oumike/scheff-zello/releases/download/v4.0.0/scheff-zello-tdisplay-p4.bin",
+        "Fs": 2439504,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 131072,
+        "as": 2308432,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "t-display-p4",
+          "app": {
+            "source_offset": 131072,
+            "image_size": 2308432,
+            "partition_size": 6225920,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6225920,
+              "source_offset": 131072,
+              "copy_size": 2308432,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "storage",
+              "role": "fat",
+              "size": 4194304,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-06T19:08:57Z",
+            "etag": "\"0x8DF53CBA610FB8E\"",
+            "last_modified": "Sun, 06 Dec 2026 19:03:43 GMT"
           }
         }
       },
@@ -103257,62 +103454,6 @@
             "analyzed_at": "2026-11-27T13:43:54Z",
             "etag": "\"0x8DF475D5F690B38\"",
             "last_modified": "Fri, 20 Nov 2026 23:24:06 GMT"
-          }
-        }
-      },
-      {
-        "version": "v1.0.0",
-        "published_at": "2026-11-20",
-        "file": "https://github.com/oumike/scheff-zello/releases/download/v1.0.0/scheff-zello-tdisplay-p4.bin",
-        "Fs": 2134048,
-        "s": 0,
-        "f": 0,
-        "f2": 0,
-        "ao": 65536,
-        "as": 2068512,
-        "install": {
-          "schema": 1,
-          "format": "merged",
-          "target": "t-display-p4",
-          "app": {
-            "source_offset": 65536,
-            "image_size": 2068512,
-            "partition_size": 6291456,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 6291456,
-              "source_offset": 65536,
-              "copy_size": 2068512,
-              "required": true,
-              "source": "firmware"
-            },
-            {
-              "type": "data",
-              "subtype": "fat",
-              "label": "storage",
-              "role": "fat",
-              "size": 4194304,
-              "source": null,
-              "source_offset": null,
-              "copy_size": 0,
-              "required": true
-            }
-          ],
-          "analysis": {
-            "method": "partition_table",
-            "confidence": "exact",
-            "warnings": [],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-11-27T13:43:54Z",
-            "etag": "\"0x8DF4743956433B9\"",
-            "last_modified": "Fri, 20 Nov 2026 20:19:30 GMT"
           }
         }
       }
@@ -125540,6 +125681,53 @@
         }
       },
       {
+        "version": "v4.0.0",
+        "published_at": "2026-12-06",
+        "file": "https://github.com/oumike/scheff-echolink/releases/download/v4.0.0/scheff-echolink-tab5-v4.0.0-app.bin",
+        "Fs": 2217984,
+        "nb": true,
+        "ao": 0,
+        "as": 2217984,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "app",
+          "target": "tab5",
+          "app": {
+            "source_offset": 0,
+            "image_size": 2217984,
+            "partition_size": 2217984,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 2217984,
+              "source_offset": 0,
+              "copy_size": 2217984,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "file_size",
+            "confidence": "partial",
+            "warnings": [
+              "No partition table found; manifest generated from file size and detected app offset."
+            ],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-06T19:08:58Z",
+            "etag": "\"0x8DF53CBA45DACC8\"",
+            "last_modified": "Sun, 06 Dec 2026 19:03:41 GMT"
+          }
+        }
+      },
+      {
         "version": "v3.4.0",
         "published_at": "2026-11-30",
         "file": "https://github.com/oumike/scheff-echolink/releases/download/v3.4.0/scheff-echolink-tab5-v3.4.0-app.bin",
@@ -125933,6 +126121,62 @@
             "analyzed_at": "2026-12-06T01:38:28Z",
             "etag": "\"0x8DF53381DF4D393\"",
             "last_modified": "Sun, 06 Dec 2026 01:27:39 GMT"
+          }
+        }
+      },
+      {
+        "version": "v4.0.0",
+        "published_at": "2026-12-06",
+        "file": "https://github.com/oumike/scheff-zello/releases/download/v4.0.0/scheff-zello-tab5.bin",
+        "Fs": 2519712,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 131072,
+        "as": 2388640,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "tab5",
+          "app": {
+            "source_offset": 131072,
+            "image_size": 2388640,
+            "partition_size": 6225920,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6225920,
+              "source_offset": 131072,
+              "copy_size": 2388640,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "storage",
+              "role": "fat",
+              "size": 4194304,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-06T19:08:58Z",
+            "etag": "\"0x8DF53CBA558CCDA\"",
+            "last_modified": "Sun, 06 Dec 2026 19:03:42 GMT"
           }
         }
       },
@@ -126381,62 +126625,6 @@
             "analyzed_at": "2026-11-27T13:43:54Z",
             "etag": "\"0x8DF475D5F653EF1\"",
             "last_modified": "Fri, 20 Nov 2026 23:24:06 GMT"
-          }
-        }
-      },
-      {
-        "version": "v1.0.0",
-        "published_at": "2026-11-20",
-        "file": "https://github.com/oumike/scheff-zello/releases/download/v1.0.0/scheff-zello-tab5.bin",
-        "Fs": 2121824,
-        "s": 0,
-        "f": 0,
-        "f2": 0,
-        "ao": 65536,
-        "as": 2056288,
-        "install": {
-          "schema": 1,
-          "format": "merged",
-          "target": "tab5",
-          "app": {
-            "source_offset": 65536,
-            "image_size": 2056288,
-            "partition_size": 6291456,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 6291456,
-              "source_offset": 65536,
-              "copy_size": 2056288,
-              "required": true,
-              "source": "firmware"
-            },
-            {
-              "type": "data",
-              "subtype": "fat",
-              "label": "storage",
-              "role": "fat",
-              "size": 4194304,
-              "source": null,
-              "source_offset": null,
-              "copy_size": 0,
-              "required": true
-            }
-          ],
-          "analysis": {
-            "method": "partition_table",
-            "confidence": "exact",
-            "warnings": [],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-11-27T13:43:54Z",
-            "etag": "\"0x8DF47439556D543\"",
-            "last_modified": "Fri, 20 Nov 2026 20:19:30 GMT"
           }
         }
       }
