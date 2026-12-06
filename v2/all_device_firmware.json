@@ -36090,7 +36090,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95069,
+    "download": 95070,
     "versions": [
       {
         "version": "1.16",
@@ -36167,7 +36167,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95069,
+    "download": 95070,
     "versions": [
       {
         "version": "1.16",
@@ -36627,7 +36627,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 146798,
+    "download": 146799,
     "versions": [
       {
         "version": "1.16",
@@ -36704,7 +36704,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 2369,
+    "download": 2370,
     "versions": [
       {
         "version": "1.16",
@@ -37738,7 +37738,7 @@
     ],
     "author": "SancakPilot",
     "github": "",
-    "download": 90,
+    "download": 91,
     "versions": [
       {
         "version": "P1.16.1.1",
@@ -43780,7 +43780,7 @@
     ],
     "author": "rzbailin",
     "github": "",
-    "download": 172,
+    "download": 173,
     "versions": [
       {
         "version": "V6.2",
@@ -43917,7 +43917,7 @@
     ],
     "author": "rzbailin",
     "github": "",
-    "download": 172,
+    "download": 173,
     "versions": [
       {
         "version": "V6.2",
@@ -44436,6 +44436,80 @@
             "analyzed_at": "2026-07-28T21:28:21Z",
             "etag": "\"D1E1A352EB2D70DDB0C849B58C81F842\"",
             "last_modified": "Sun, 25 Jan 2026 07:27:51 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "2129434627071062017",
+    "fid": "2129434627071062017",
+    "name": "CardRadar Flight Radar (EN)",
+    "description": "CardRadar turns the Cardputer ADV into a pocket flight radar (English version). The left side is a north-up radar centered on you with a dot for every aircraft nearby; the right side lists flight numbers and registrations, nearest first.\n\nFull guide, screenshots and source: https://github.com/INLEI12138/Cardputer-ADV-CardRadar\n\nFor fun and plane-spotting only. Never use it for navigation or collision avoidance.\n\n## Features\n\n- Radar with rotating sweep, range rings and heading ticks. Amber = level, cyan = climbing/descending, grey = on ground, white = selected\n- List: flight, registration, altitude, distance\n- Detail view: registration, type, operator, altitude, vertical speed, ground speed, track, distance/bearing, squawk, ICAO hex\n- Range 5 / 10 / 20 / 40 / 80 nm, airline-only filter\n- Live public ADS-B over WiFi every 5 s (adsb.fi, adsb.lol as fallback); dots move smoothly between updates\n- Radar centered by GPS (Cap LoRa-1262); falls back to the last saved position or a rough IP location\n- On-device WiFi setup: scan, password, up to 6 saved networks, hidden networks\n\n## Needs\n\n- Cardputer ADV, a **2.4 GHz** WiFi or phone hotspot (5 GHz and web-login networks will not work)\n- Cap LoRa-1262 for GPS (optional)\n- Why not LoRa? Airliners broadcast ADS-B on 1090 MHz; the Cap's LoRa (868/915 MHz) and GPS cannot receive it, so aircraft come from public ADS-B networks.\n\n## How to use\n\n1. On first start the WiFi page opens. Pick your network with ; / ., press Enter, type the password, press Enter. It is saved after it connects.\n2. Go near a window for the first GPS fix. Bottom left shows SAT 3/12 while searching and a green GPS 9 when fixed. The position is saved for indoor use (POS:MEM).\n3. Aircraft appear within seconds. The number at the top right of the list is the data age in seconds.\n\n## Keys (press H on the device)\n\n| Key | Action |\n|---|---|\n| ; . | Select previous / next aircraft |\n| , / | Page up / down |\n| - = | Range out / in |\n| Enter | Detail view |\n| ` (esc) | Back |\n| L | Callsign labels on/off |\n| F | All aircraft / airlines only |\n| G | GPS status |\n| W | WiFi setup |\n| B | Brightness |\n| H | Key help |\n\nWiFi page: ; . select, Enter connect, R rescan, H hidden network, D delete saved, ` back.\n\n\u4e2d\u6587\u7248\uff1a\u641c\u7d22\u201cCardRadar \u822a\u73ed\u96f7\u8fbe\uff08\u4e2d\u6587\uff09\u201d\u3002",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2129005777530957825/2129434627071062017/2129434627075256322/cover/2129434627075256324.png",
+    "category": "cardputer-adv",
+    "tags": [
+      "Navigation & Tracking"
+    ],
+    "author": "INLEI",
+    "github": "https://github.com/INLEI12138/Cardputer-ADV-CardRadar",
+    "download": 0,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "version_id": "2129434627075256322",
+        "published_at": "2026-12-06",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2129005777530957825/2129434627071062017/2129434627075256322/bin/2129434627075256323.bin",
+        "Fs": 1432832,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1367296,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1367296,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 1367296,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-06T04:38:55Z",
+            "etag": "\"36D696179EB60F0F5320CF90B979EB91\"",
+            "last_modified": "Sun, 06 Dec 2026 04:35:53 GMT"
           }
         }
       }
@@ -45939,11 +46013,11 @@
         "published_at": "2026-12-06",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2129005777530957825/2129360640521580545/2129423383014453249/bin/2129423383014453250.bin",
         "Fs": 1485152,
+        "as": 1419616,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1419616,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -46048,11 +46122,11 @@
         "published_at": "2026-12-06",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2129005777530957825/2129360640521580545/2129423383014453249/bin/2129423383014453250.bin",
         "Fs": 1485152,
+        "as": 1419616,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1419616,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -49701,7 +49775,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 19254,
+    "download": 19255,
     "versions": [
       {
         "version": "v0.1",
@@ -65996,7 +66070,7 @@
     ],
     "author": "tobozo",
     "github": "",
-    "download": 2408,
+    "download": 2409,
     "versions": [
       {
         "version": "v1.0",
@@ -68470,7 +68544,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78500,
+    "download": 78502,
     "versions": [
       {
         "version": "v1.5.2",
@@ -68783,7 +68857,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78500,
+    "download": 78502,
     "versions": [
       {
         "version": "v1.5.2",
@@ -103999,7 +104073,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 107105,
+    "download": 107106,
     "versions": [
       {
         "version": "2.4.10",
@@ -104405,7 +104479,7 @@
     ],
     "author": "ljnb666",
     "github": "https://github.com/bmorcelli/Launcher/wiki/Obtaining-binaries-to-launch",
-    "download": 1461,
+    "download": 1463,
     "versions": [
       {
         "version": "2.9.1",
@@ -104468,7 +104542,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 107105,
+    "download": 107106,
     "versions": [
       {
         "version": "2.4.10",
@@ -104874,7 +104948,7 @@
     ],
     "author": "ljnb666",
     "github": "https://github.com/bmorcelli/Launcher/wiki/Obtaining-binaries-to-launch",
-    "download": 1461,
+    "download": 1463,
     "versions": [
       {
         "version": "2.9.1",
@@ -107947,7 +108021,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/Launcher/",
-    "download": 3228,
+    "download": 3229,
     "versions": [
       {
         "version": "2.6.10",
@@ -117529,7 +117603,7 @@
     ],
     "author": "Metamovidas",
     "github": "https://github.com/Katiuxa/Meta-TV-IR",
-    "download": 91,
+    "download": 92,
     "versions": [
       {
         "version": "1.0.5",
@@ -121622,7 +121696,7 @@
     ],
     "author": "FoxusGaming",
     "github": "https://github.com/bmorcelli/ESP32Marauder",
-    "download": 169,
+    "download": 170,
     "versions": [
       {
         "version": "1.2.1",
@@ -122369,7 +122443,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/justcallmekoko/ESP32Marauder",
-    "download": 43060,
+    "download": 43061,
     "versions": [
       {
         "version": "1.7.2",
@@ -134848,7 +134922,7 @@
     ],
     "author": "4x0nn",
     "github": "https://github.com/n0xa/m5stick-nemo/",
-    "download": 72328,
+    "download": 72329,
     "versions": [
       {
         "version": "2.4.1-pt_br",
@@ -140677,7 +140751,7 @@
     ],
     "author": "EvilAngel91",
     "github": "https://github.com/BruceDevices/firmware/releases",
-    "download": 1404,
+    "download": 1405,
     "versions": [
       {
         "version": "1.14",
@@ -142167,7 +142241,7 @@
     ],
     "author": "geo_tp",
     "github": "https://github.com/geo-tp/Open-Wifi-Scanner",
-    "download": 1184,
+    "download": 1185,
     "versions": [
       {
         "version": "1.1",
@@ -160920,7 +160994,7 @@
     ],
     "author": "andjiang",
     "github": "",
-    "download": 99,
+    "download": 100,
     "versions": [
       {
         "version": "1.0.0",
@@ -328853,7 +328927,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 655,
+    "download": 656,
     "versions": [
       {
         "version": "v2.4.0",
@@ -391907,7 +391981,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/wifi-sapper",
-    "download": 216,
+    "download": 218,
     "versions": [
       {
         "version": "0.1.0",
@@ -392157,7 +392231,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/wifi-sapper",
-    "download": 216,
+    "download": 218,
     "versions": [
       {
         "version": "0.1.0",
@@ -419758,7 +419832,7 @@
     ],
     "author": "bruceblay",
     "github": "https://github.com/bruceblay/rill-drums",
-    "download": 34,
+    "download": 35,
     "versions": [
       {
         "version": "0.1.0",
