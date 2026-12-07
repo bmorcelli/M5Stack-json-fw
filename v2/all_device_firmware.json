@@ -25297,7 +25297,7 @@
     ],
     "author": "liukain73",
     "github": "",
-    "download": 25,
+    "download": 26,
     "versions": [
       {
         "version": "1.171",
@@ -25896,7 +25896,7 @@
     ],
     "author": "Ghost Hunter",
     "github": "https://github.com/sunshinexk/Bruce-Cardputer-zh",
-    "download": 367,
+    "download": 368,
     "versions": [
       {
         "version": "1.17-zh",
@@ -25972,7 +25972,7 @@
     ],
     "author": "Ghost Hunter",
     "github": "https://github.com/sunshinexk/Bruce-Cardputer-zh",
-    "download": 367,
+    "download": 368,
     "versions": [
       {
         "version": "1.17-zh",
@@ -43808,6 +43808,81 @@
     "esp": "s3"
   },
   {
+    "_id": "2129855354836398082",
+    "fid": "2129855354836398082",
+    "name": "Captain Spotify",
+    "description": "# Captain Spotify: a tiny Spotify player you turn in your hand\n[Github](https://github.com/New-Kringster/CaptainSpotify) - [Flashdeck](https://flashdeck.shebang.pro/captain-spotify) - [M5Burner](https://burner.m5stack.com/developers/2125797281419276290) - [My article on Chiambucket](https://www.chiambucket.com/captainspotify)\n\n![The Chain Captain showing the Bleachers cover in front of a laptop playing the same song](https://cdn.chiambucket.com/captain-spotify/thumbnail.jpg)\n\nI wanted something small on my desk that shows what Spotify is playing without my having to open the app, so I turned an M5Stack Chain Captain into a little Spotify player. The Captain is a palm-sized controller with a square screen and four buttons, and it has a motion sensor inside, so it knows which way you're holding it. Captain Spotify uses that: you turn the device to change what it shows, and the buttons control the music.\n\nIt talks to Spotify by itself over Wi-Fi, so once it's set up it doesn't need a computer or an app running anywhere. It follows whatever you're playing, whether that's on your phone, your laptop or a speaker.\n\n## Three ways to hold it\n\n### On its side: the album\n\nWhen the Captain sits on its side, the way it stands in the photo above, it shows the album cover with a record sliding out from behind it. The record turns while the song plays and slides back in when you pause, while the song title and artist sit underneath with a thin progress bar. If the title is too long to fit, it scrolls the way it does in the Spotify app.\n\n![The album view: a record slides out from behind the Bleachers cover and starts to spin](https://cdn.chiambucket.com/captain-spotify/album.gif)\n\nIn this view OK plays and pauses, NEXT skips to the next song and PREV goes back to the previous one.\n\n### Tipped to the left: the queue\n\nWhen you tip it to the left, the screen turns upright and shows your queue, with the songs coming up above, the song playing now in green in the middle and the songs you played before below. NEXT moves the highlight up to later songs and PREV moves it down to earlier ones, and pressing OK plays the highlighted song.\n\n![The queue view: rows slide in, then the highlight moves up to the next songs and back down](https://cdn.chiambucket.com/captain-spotify/queue.gif)\n\n![Choosing a song from the queue on the Captain](https://cdn.chiambucket.com/captain-spotify/queue-live.gif)\n\n### Tipped to the right: the lyrics\n\nWhen you tip it to the right, you get the lyrics, synced to the song in the style of Spotify's lyrics screen. The line being sung is white, the lines already sung fade above it, and the background takes its colour from the album cover. OK still plays and pauses here, and NEXT or PREV lets you peek ahead or back for a few seconds before it returns to the current line.\n\n![The lyrics view: lines move up as the song plays, with the current line in white](https://cdn.chiambucket.com/captain-spotify/lyrics.gif)\n\nThe clip below shows the Captain next to the Spotify desktop app, with both showing the same line at the same time.\n\n![The Captain's lyrics keeping time with the lyrics in the Spotify app](https://cdn.chiambucket.com/captain-spotify/lyrics-live.gif)\n\nThe lyrics come from [LRCLIB](https://lrclib.net), a free and open lyrics library, because Spotify doesn't share its own lyrics with other apps. When a song isn't there, the screen says so.\n\n## What you need\n\n- An M5Stack Chain Captain, a USB-C cable and a computer with Chrome or Edge to install the firmware.\n- A Spotify **Premium** account. Spotify only lets Premium accounts create the developer app this needs, and controlling playback (play, pause, skip, choosing a song) needs Premium as well.\n- A phone or computer on the same Wi-Fi network as the Captain, for the one-time setup.\n\n## Setting it up\n\nSetup takes about five minutes, and everything after the first step happens from your phone or laptop.\n\n### 1. Install the firmware\n\nPlug the Chain Captain into your computer with a USB-C cable and open [Flashdeck](https://flashdeck.shebang.pro) in Chrome or Edge, which can talk to the device straight from the browser. Choose **Captain Spotify** in the list on the left, press **Install**, pick the Captain's port when the browser asks and wait a minute while it writes the firmware. The firmware has no passwords or keys built in, so the same file works for anyone, and the source code is on [GitHub](https://github.com/New-Kringster/CaptainSpotify) if you'd rather build it yourself.\n\n### 2. Connect it to your Wi-Fi\n\nThe first time it starts, the Captain makes its own small Wi-Fi network called `Captain-Spotify-` followed by four characters, and it shows a QR code for joining it.\n\n![The Captain's setup screen with a QR code, the network name and a password](https://cdn.chiambucket.com/captain-spotify/screen-hotspot.png)\n\nScan the code with your phone's camera and it joins that network and opens the setup page, where you type your home Wi-Fi name and password and press **Save and connect**.\n\n![The setup page on a phone, asking for the Wi-Fi network and password](https://cdn.chiambucket.com/captain-spotify/setup-phone-wifi.jpg)\n\n### 3. Open the setup page\n\nOnce it's on your Wi-Fi, the Captain shows another QR code with its address on your network. Open that address on a phone or computer connected to the same Wi-Fi, and the page walks you through the rest.\n\n![The Captain showing a QR code and the address of its setup page](https://cdn.chiambucket.com/captain-spotify/photo-login-qr.jpg)\n\n![The setup page, asking for a Spotify Client ID](https://cdn.chiambucket.com/captain-spotify/setup-page.png)\n\n### 4. Make your own Spotify app\n\nSpotify asks every device like this to have its own \"app\" in Spotify's developer dashboard, which sounds like more than it is, because it's just a short form.\n\n1. Go to [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard), log in with your Spotify account and press **Create app**.\n2. Give it any name and description. I called mine Captainify.\n3. Under **Redirect URIs**, paste `http://127.0.0.1:8888/callback` exactly and press **Add**.\n4. Tick **Web API**, agree to the terms and press **Save**.\n\n![Spotify's Create app form with the redirect address added and Web API ticked](https://cdn.chiambucket.com/captain-spotify/setup-create-app.png)\n\nSpotify then shows the app's page. Copy the **Client ID** from the top of it.\n\n![The new app's page in Spotify's dashboard, with the Client ID at the top](https://cdn.chiambucket.com/captain-spotify/setup-client-id.png)\n\n### 5. Log in\n\nBack on the Captain's setup page, paste the Client ID and press **Save Client ID**, and a **Log in** section appears underneath.\n\n![The setup page after saving the Client ID, showing the Log in with Spotify button](https://cdn.chiambucket.com/captain-spotify/setup-login.png)\n\nPress **Log in with Spotify**, and Spotify asks whether to let your app see what you're playing and control playback. Press **Agree**.\n\n![Spotify asking for permission to connect to the app](https://cdn.chiambucket.com/captain-spotify/setup-agree.png)\n\nThe tab then ends on a page that doesn't load, which is expected, because the address points back at your own computer. Copy that tab's whole address from the address bar.\n\n![The browser's address bar showing the address that starts with 127.0.0.1:8888/callback](https://cdn.chiambucket.com/captain-spotify/setup-address.png)\n\nPaste it into the box on the setup page and press **Finish login**.\n\n![The setup page with the copied address pasted in, ready to finish logging in](https://cdn.chiambucket.com/captain-spotify/setup-finish.png)\n\nThat's it. Play something on Spotify anywhere and the Captain picks it up within a few seconds. It remembers your Wi-Fi and your login, so after a restart it goes straight back to the music.\n\nIf you ever need the setup page again, press the red ON/HOME button and the Captain shows its address as a QR code. The page also has a **Try the demo** button that plays made-up songs, which is handy for showing it off without a Spotify account, and a **Log out** button.\n\n\n## A few limits\n\n- Spotify has no way to jump straight to a song in the queue, so choosing the third song up skips forward three times. Choosing a song you played earlier replays it from its album or playlist.\n- Titles in scripts like Japanese or Korean don't display yet, because the fonts on the device cover Latin letters only.\n- A song that isn't in LRCLIB shows \"No lyrics for this song\" in place of the lyrics.\n\n![The Captain on a laptop in front of the Bleachers cover on the big screen](https://cdn.chiambucket.com/captain-spotify/photo-desk.jpg)\n\nProject By [Braven](https://chiambucket.com/captainspotify)",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2125797281419276290/2129855354836398082/2129855354836398083/cover/2129855354836398085.png",
+    "category": "chain-captain",
+    "tags": [
+      "Audio & Media",
+      "Display & Art"
+    ],
+    "author": "New-Kringster",
+    "github": "https://github.com/New-Kringster/CaptainSpotify",
+    "download": 0,
+    "versions": [
+      {
+        "version": "1.0",
+        "version_id": "2129855354836398083",
+        "published_at": "2026-12-07",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2125797281419276290/2129855354836398082/2129855354836398083/bin/2129855354836398084.bin",
+        "Fs": 1737664,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1672128,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "chain-captain",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1672128,
+            "partition_size": 6553600,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6553600,
+              "source_offset": 65536,
+              "copy_size": 1672128,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 3538944,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-07T08:39:40Z",
+            "etag": "\"7B6AFF71DDD446835CCE9B34E6412FCA\"",
+            "last_modified": "Mon, 07 Dec 2026 08:27:42 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
     "_id": "1897200000000000295",
     "fid": "1897200000000000295",
     "name": "Car Dashboard for Cardputer",
@@ -48816,7 +48891,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 6574,
+    "download": 6575,
     "versions": [
       {
         "version": "v2.7.22",
@@ -52387,11 +52462,11 @@
         "published_at": "2026-12-07",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/341701/2120468585455984642/2129852755076755458/bin/2129852755076755459.bin",
         "Fs": 3643680,
+        "as": 3578144,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 3578144,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -52450,7 +52525,7 @@
     "fid": "2122146817619476482",
     "name": "CardputerDict \u767e\u79d1\u8bcd\u5178 ADV",
     "description": "## CardputerDict \u767e\u79d1\u8bcd\u5178 \u2014 0.7.2\n\n\u9002\u914d M5Stack Cardputer\uff08ESP32-S3\u30018MB Flash\uff09\u3002\u540c\u4e00\u56fa\u4ef6\u81ea\u52a8\u8bc6\u522b\u666e\u901a Cardputer / Cardputer-Adv\uff0c\u4e24\u79cd\u786c\u4ef6\u7684\u57fa\u7840\u529f\u80fd\u5df2\u5b9e\u673a\u6d4b\u8bd5\uff1b0.7.2\u9009\u8bcd\u4e0e\u63d0\u793a\u4ea4\u4e92\u672c\u6b21\u5728Cardputer\u9a8c\u8bc1\u3002\u4ee5\u4e0b\u64cd\u4f5c\u5bf9\u5e940.7.2\uff0cSD\u6570\u636e\u590d\u7528GitHub Releases v0.6.4\u4e0b\u8f7d\u5305\uff0c\u6e90\u7801ZIP\u4e0d\u542b\u5b8c\u6574\u8bcd\u5e93\u3002\n\n### 0.7.2\u65b0\u589e\uff1a\u91ca\u4e49\u6846\u9009\u67e5\u8be2\n- Ctrl+F\u5f00\u542f/\u5173\u95ed\u6846\u9009\uff0c\u95ea\u70c1\u5355\u50cf\u7d20\u7ad6\u7ebf\uff1b\u65b9\u5411\u952e\u79fb\u52a8\uff0cCtrl+\u65b9\u5411\u952e\u6846\u9009\uff0c\u652f\u6301\u8de8\u884c\u548c\u76f8\u90bb\u9605\u8bfb\u9875\u3002\n- \u6709\u9009\u533a\u540e\u76f4\u63a5Enter\u67e5\u8be2\uff0c\u72b6\u6001\u680f\u7acb\u5373\u663e\u793a\u201c\u67e5\u8be2\u4e2d\u2026\u201d\u3002\u4f18\u5148\u5f53\u524d\u8bcd\u5e93/\u767e\u79d1\uff0c\u672a\u627e\u5230\u65f6\u5c1d\u8bd5\u82f1\u6c49/\u6c49\u82f1\uff0c\u4ecd\u672a\u547d\u4e2d\u4fdd\u7559\u9875\u9762\u548c\u9009\u533a\u3002\u53cd\u5f15\u53f7/\u9000\u683c\u9000\u51fa\u6846\u9009\u3002\n- \u65b9\u5411\u952e\u548cCtrl+\u65b9\u5411\u952e\u957f\u6309450ms\u540e\u6bcf125ms\u8fde\u53d1\uff1b\u6309\u952e\u540d\u9752\u8272\u3001\u529f\u80fd\u8bf4\u660e\u7070\u8272\uff0c\u201cCtrl+\u65b9\u5411\u201d\u63d0\u793a\u4e3a\u201c\u6846\u9009\u201d\u3002\n\n### \u529f\u80fd\n- \u82f1\u6c49770,611\u8bcd\u5934\u3001\u6c49\u82f1198,650\u7b80\u7e41\u8bcd\u5934\uff0c85,610\u79cd\u6574\u8bcd\u62fc\u97f3\u4ee3\u7801\uff1b\u4e2d\u6587/IPA\u97f3\u6807\u3001\u7e41\u4f53\u8865\u5b57\u3001\u5355\u884c\u7d27\u51d1\u5019\u9009\u3002\n- \u5b8c\u6574\u4e2d\u6587\u7ef4\u57fa\u7eaf\u6587\u5b57\uff1a2026-11-01\u5feb\u7167\uff0c1,563,854\u7bc7\u6b63\u6587\u30014,863,298\u4e2a\u6807\u9898/\u7b80\u7e41\u522b\u540d/\u6709\u6548\u91cd\u5b9a\u5411\u3002\u6309\u6807\u9898\u524d\u7f00\u67e5\u627e\uff0c\u5c0f\u5185\u5b58\u9010\u9875\u8bfb\u53d6\uff0c\u4e0d\u53d7\u539f\u8bcd\u517812KB\u4e0a\u9650\u622a\u65ad\uff1b\u652f\u6301\u8d85\u8fc74GB\u6570\u636e\u4f4d\u7f6e\u4e0e\u5206\u7247\u3002\n- Tab/Shift+Tab\u6309SD\u5df2\u5b89\u88c5\u8bcd\u5e93\u6b63/\u53cd\u5411\u5faa\u73af\uff1b\u6807\u51c6\u5305\u4e3a\u82f1\u6c49\u2192\u6c49\u82f1\u2192\u767e\u79d1\u3002pinyin\u662f\u8f93\u5165\u8f85\u52a9\uff0c\u4e0d\u4f5c\u4e3a\u72ec\u7acb\u8bcd\u5e93\u3002\n- Ctrl+Space\u5728\u62fc\u97f3/\u76f4\u63a5\u8f93\u5165\u4e4b\u95f4\u5207\u6362\uff1bpingguo\u2192\u82f9\u679c\uff0c\u7a7a\u683c\u62161\u20139\u9009\u8bcd\uff0cEnter\u6253\u5f00\u3002v\u8868\u793a\u00fc\u3002\n- \u65b9\u5411\u952e\u76f4\u63a5\u5bfc\u822a\u3001\u524d\u540e\u7ffb\u9875\uff0c\u65e0\u9700Fn\uff1b\u5de6\u53f3\u53ef\u7ffb\u62fc\u97f3\u5019\u9009\u3002[ / ]\u4ecd\u7ffb\u5019\u9009\u3002Fn+\u65b9\u5411\u952e\u8f93\u5165; . , /\uff0c\u52a0Shift\u8f93\u5165: > < ?\u3002\n- \u666e\u901a\u9605\u8bfb\u65f6Space/Enter\u4e0b\u4e00\u9875\uff08\u6846\u9009\u65f6Enter\u67e5\u8be2\uff09\uff0c\u9996\u5c3e\u5faa\u73af\uff1b\u9000\u683c\u5220\u9664/\u8fd4\u56de\uff0c\u957f\u6309450ms\u540e\u6bcf125ms\u8fde\u7eed\u5220\u9664\uff0cFn+Backspace\u6e05\u7a7a\u3002Fn+H/G0\u5e2e\u52a9\uff0cFn+R\u91cd\u8f7d\u3002\n- \u5de6\u4e0a\u89d2\u59cb\u7ec8CARDPUTER DICT\u3002\u5c01\u9762\u6309\u82f1\u6587\u8f93\u5165\u2192\u91ca\u4e49\u2192Tab\u6c49\u82f1\u2192\u62fc\u97f3\u9009\u82f9\u679c\u2192\u91ca\u4e49\u2192Tab\u767e\u79d1\u2192\u62fc\u97f3\u9009\u82f9\u679c\u2192\u767e\u79d1\u9605\u8bfb\u7684\u771f\u5b9e\u64cd\u4f5c\u987a\u5e8f\u64ad\u653e\uff0c\u6bcf\u5e27\u4e00\u4e2aUI\u3002\n\n### SD\u5361\u8981\u6c42\u4e0e\u4e0b\u8f7d\uff08\u5fc5\u987b\u51c6\u5907\uff09\n\u56fa\u4ef6\u4ec5\u5185\u7f6e29\u8bcd\u6f14\u793a\u3002\u4f7f\u7528FAT32\uff0c\u4e0d\u80fdexFAT\u3002\u4ec5\u82f1\u6c49/\u6c49\u82f1/\u62fc\u97f3\u7ea662MB\uff1b\u5b8c\u6574\u767e\u79d1\u52a0\u8bcd\u5e93\u7ea65.21GB\uff0c\u81f3\u5c118GB\u5361\u3001\u5efa\u8bae16GB\u621632GB\uff0c\u5e76\u9884\u7559\u81f3\u5c115.3GB\u7a7a\u95f2\u3002\n\n**[\u517c\u5bb9SD\u8bcd\u5e93\u53ca\u767e\u79d1\u6570\u636e\u4e0b\u8f7d\uff1aGitHub Releases v0.6.4](https://github.com/RadioDisney/CardputerDict/releases/tag/v0.6.4)**\n\n1. \u4e0b\u8f7dCardputerDict-0.6.4-SD-dictionaries.zip\uff0c\u89e3\u538b\u5f97\u5230dictionaries/\u3001licenses/\u3001audio/\u3002\n2. \u9700\u8981\u767e\u79d1\u65f6\uff0c\u518d\u4e0b\u8f7dCardputerDict-Wikipedia-zh-20261101-part-1-of-5.zip\u81f3part-5-of-5.zip\u5168\u90e85\u4e2aZIP\uff08\u5408\u8ba1\u7ea61.94GB\uff09\u3002\u5b83\u4eec\u662f\u72ec\u7acbZIP\uff0c\u5168\u90e8\u89e3\u538b\u5230\u540c\u4e00\u51c6\u5907\u76ee\u5f55\uff0c\u4e0d\u8981\u62fc\u63a5\uff0c\u4e5f\u4e0d\u80fd\u5c11\u4efb\u4f55\u4e00\u90e8\u5206\u3002\n3. \u628adictionaries/\u3001licenses/\u3001audio/\u3001wikipedia/\u76f4\u63a5\u590d\u5236\u5230SD\u6839\u76ee\u5f55\uff0c\u4e0d\u8981\u518d\u5957\u4e00\u5c42\u51c6\u5907\u76ee\u5f55\u3002\u65e7\u767e\u79d1\u76ee\u5f55\u5148\u6574\u4f53\u6539\u540d\u5907\u4efd\uff0c\u4e0d\u8981\u6df7\u88c5\u6d4b\u8bd5\u5305\u3002\n4. \u5b89\u5168\u63a8\u51fa\u5361\uff0c\u5c06\u8bbe\u5907\u5b8c\u5168\u5173\u673a\u518d\u63d2\u5361\u5f00\u673a\u3002\u9996\u6b21\u539f\u8bcd\u5e93\u7d22\u5f15\u7ea61\u5206\u949f\uff0c\u968f\u540e\u8d70\u7f13\u5b58\uff1b\u7ef4\u57fa\u7d22\u5f15\u5df2\u5728\u7535\u8111\u9884\u5148\u751f\u6210\u3002\n\n[\u56fe\u6587/\u547d\u4ee4\u884c\u5b89\u88c5\u8bf4\u660e](https://github.com/RadioDisney/CardputerDict/blob/v0.6.4/docs/SD_INSTALL.md) \u00b7 [\u9879\u76ee\u4e0e\u64cd\u4f5c\u8bf4\u660e](https://github.com/RadioDisney/CardputerDict/tree/v0.6.4)\n\nPython\u7528\u6237\u53ef\u8fd0\u884ctools/download_release_data.py --release v0.6.4 --wikipedia --output ../Cardputer-SD\uff0c\u652f\u6301\u65ad\u70b9\u4e0b\u8f7d\u3001SHA-256\u6821\u9a8c\u548c\u89e3\u538b\u3002Release\u7684data-assets.json\u4e0eSHA256SUMS.txt\u63d0\u4f9b\u6587\u4ef6\u6e05\u5355\u548c\u6821\u9a8c\u503c\u3002\n\n### \u82f1\u8bed\u6717\u8bfb\nFn+P\u6717\u8bfb/\u505c\u6b62\uff0cFn+= / Fn+-\u8c03\u97f3\u91cf\uff1b\u4f18\u5148\u64ad\u653eaudio/en\u4e2a\u4ebaMP3/WAV\uff0c\u5176\u6b21audio/cache/en\u3002Fn+W\u5728\u8bbe\u5907\u8bbe\u7f6e2.4GHz WiFi\uff0c\u7f3a\u5c11\u97f3\u9891\u65f6\u901a\u8fc7\u9a8c\u8bc1HTTPS\u5411dict.youdao.com\u53d1\u9001\u6240\u9009\u82f1\u6587\u8bcd\uff0c\u83b7\u53d6\u5e76\u7f13\u5b58\uff0c\u5b8c\u6210\u540e\u5173\u95edWiFi\uff1b\u7b2c\u4e09\u65b9\u63a5\u53e3\u53ef\u7528\u6027\u53ef\u80fd\u53d8\u5316\u3002\u56fa\u4ef6\u4e0d\u9644\u7b2c\u4e09\u65b9\u5f55\u97f3\u5305\uff0c\u4e0d\u6717\u8bfb\u4e2d\u6587\u767e\u79d1\u5168\u6587\u3002\n\n### \u70e7\u5f55\u4e0e\u9650\u5236\n\u6b64\u5904\u4e0a\u4f20\u7684\u662f\u5b8c\u6574\u5408\u5e76.bin\uff0cESP32-S3/8MB\uff0c\u70e7\u5f55\u5730\u57400x0\u3002\u5168\u91cf\u70e7\u5f55\u4f1a\u91cd\u7f6e\u7247\u5185WiFi\u4e0e\u97f3\u91cf\u8bbe\u7f6e\uff0cSD\u6570\u636e\u4fdd\u7559\u3002\u5e94\u7528\u5206\u533a\u66f4\u65b0\u7684\u70e7\u5f55\u5730\u5740\u4e3a0x10000\uff0c\u53ef\u4fdd\u7559\u8bbe\u7f6e\uff1b\u6b64\u5904\u4e3a\u5b8c\u6574\u955c\u50cf\u3002\n\n\u767e\u79d1\u4e3a\u65e0\u56fe\u7eaf\u6587\u5b57\u6574\u7406\u3001\u6b63\u6587\u8f6c\u6362\u7b80\u4f53\uff1b\u590d\u6742\u6a21\u677f/Lua\u3001\u8868\u683c\u548c\u516c\u5f0f\u4e0d\u5b8c\u5168\u7b49\u540c\u7f51\u9875\uff0c\u4e2a\u522b\u683c\u5f0f\u53c2\u6570\u53ef\u80fd\u6b8b\u7559\uff0c\u751f\u50fb\u5b57\u53d7\u5b57\u4f53\u8986\u76d6\u9650\u5236\u3002\u68c0\u7d22\u662f\u6807\u9898\u524d\u7f00\uff0c\u4e0d\u662f\u6b63\u6587\u5168\u6587\u641c\u7d22\u3002\n\n### \u6765\u6e90\u4e0e\u8bb8\u53ef\n\u4ee3\u7801MIT\uff0cECDICT MIT\uff0cCC-CEDICT\u6d3e\u751f\u6c49\u82f1/\u8bcd\u7ec4\u62fc\u97f3\u4e0e\u4e2d\u6587\u7ef4\u57fa\u6b63\u6587CC BY-SA4.0\u3002\u767e\u79d1\u6bcf\u7bc7\u4fdd\u7559\u6765\u6e90\u7248\u672c\u53ca\u5386\u53f2/\u4f5c\u8005\u94fe\u63a5\uff1b\u5176\u4ed6\u5b57\u4f53/\u4f9d\u8d56\u8bb8\u53ef\u968f\u9879\u76ee\u4e0e\u6570\u636e\u5305\u4fdd\u7559\u3002\u5b8c\u6574\u6765\u6e90\u89c1Release\u7684licenses/\u548cwikipedia/LICENSE.txt\u3002",
-    "cover": "https://m5burner-cdn.m5stack.com/community/341701/2122146817619476482/2125911183951966210/cover/2125911183951966212.gif",
+    "cover": "https://m5burner-cdn.m5stack.com/community/341701/2122146817619476482/2129853750125047810/cover/2129853750125047812.gif",
     "category": "cardputer-adv",
     "tags": [
       "E-books & Reading"
@@ -52627,6 +52702,63 @@
             "analyzed_at": "2026-11-27T05:53:35Z",
             "etag": "\"4E6EF1AF8082C67274270AAC84409E0A\"",
             "last_modified": "Thu, 26 Nov 2026 11:14:58 GMT"
+          }
+        }
+      },
+      {
+        "version": "0.8.2",
+        "version_id": "2129853750125047810",
+        "published_at": "2026-12-07",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/341701/2122146817619476482/2129853750125047810/bin/2129853750125047811.bin",
+        "Fs": 3643680,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 3578144,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 3578144,
+            "partition_size": 6291456,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6291456,
+              "source_offset": 65536,
+              "copy_size": 3578144,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "storage",
+              "role": "spiffs",
+              "size": 2031616,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-07T08:39:40Z",
+            "etag": "\"8F330BDED55E5C9FB487522855B04B98\"",
+            "last_modified": "Mon, 07 Dec 2026 08:21:19 GMT"
           }
         }
       }
@@ -58202,7 +58334,7 @@
     ],
     "author": "New-Kringster",
     "github": "https://github.com/New-Kringster/CoreP4X-Demo",
-    "download": 3,
+    "download": 4,
     "versions": [
       {
         "version": "Left",
@@ -64272,7 +64404,7 @@
     ],
     "author": "ewik_228",
     "github": "",
-    "download": 369,
+    "download": 370,
     "versions": [
       {
         "version": "1.0",
@@ -73121,7 +73253,7 @@
     ],
     "author": "fatallon",
     "github": "",
-    "download": 189,
+    "download": 190,
     "versions": [
       {
         "version": "R1",
@@ -73252,7 +73384,7 @@
     ],
     "author": "fatallon",
     "github": "",
-    "download": 189,
+    "download": 190,
     "versions": [
       {
         "version": "R1",
@@ -75485,7 +75617,7 @@
     ],
     "author": "\u94f2\u5c4e\u5927\u5b98\u4eba",
     "github": "https://github.com/nongxl/FloatingBottle_PC_monitor",
-    "download": 976,
+    "download": 977,
     "versions": [
       {
         "version": "v0.2",
@@ -82442,7 +82574,7 @@
     ],
     "author": "andjiang",
     "github": "",
-    "download": 41,
+    "download": 42,
     "versions": [
       {
         "version": "1.0",
@@ -97209,7 +97341,7 @@
     ],
     "author": "Lobojpm",
     "github": "",
-    "download": 288,
+    "download": 289,
     "versions": [
       {
         "version": "1.8",
@@ -106058,7 +106190,7 @@
     ],
     "author": "ljnb666",
     "github": "https://github.com/bmorcelli/Launcher/wiki/Obtaining-binaries-to-launch",
-    "download": 1496,
+    "download": 1497,
     "versions": [
       {
         "version": "2.9.1",
@@ -106527,7 +106659,7 @@
     ],
     "author": "ljnb666",
     "github": "https://github.com/bmorcelli/Launcher/wiki/Obtaining-binaries-to-launch",
-    "download": 1496,
+    "download": 1497,
     "versions": [
       {
         "version": "2.9.1",
@@ -117009,7 +117141,7 @@
     ],
     "author": "RiviaRammer",
     "github": "https://github.com/RiviaRammer/M5Term",
-    "download": 187,
+    "download": 188,
     "versions": [
       {
         "version": "v1.0.0",
@@ -180395,7 +180527,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 5369,
+    "download": 5370,
     "versions": [
       {
         "version": "V0.4",
@@ -255608,7 +255740,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 36750,
+    "download": 36751,
     "versions": [
       {
         "version": "Alpha-29-4MB",
@@ -430707,7 +430839,7 @@
     ],
     "author": "huangyuyue",
     "github": "",
-    "download": 58,
+    "download": 59,
     "versions": [
       {
         "version": "v56",
@@ -431093,7 +431225,7 @@
     ],
     "author": "Bianlius",
     "github": "",
-    "download": 142,
+    "download": 143,
     "versions": [
       {
         "version": "1.0.0",
@@ -431925,7 +432057,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18405,
+    "download": 18406,
     "versions": [
       {
         "version": "3.0.2",
@@ -432184,7 +432316,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18405,
+    "download": 18406,
     "versions": [
       {
         "version": "3.0.2",
@@ -432443,7 +432575,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18405,
+    "download": 18406,
     "versions": [
       {
         "version": "3.0.2",
