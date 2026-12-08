@@ -1096,8 +1096,8 @@
             }
         ],
         "fid": "CFWVFN5OQ0EGG7IAY4RE5IB3OT6BTX3H",
-        "category": "marauder-v7",
-        "esp": "32"
+        "esp": "32",
+        "category": "marauder-v7"
     },
     {
         "name": "Launcher",
@@ -1107,6 +1107,51 @@
         "github": "https://github.com/bmorcelli/Launcher",
         "fid": "CFWJCZOEPSBSAQ3IXYU2C4H3ZHABS5N3",
         "versions": [
+            {
+                "version": "3.1.0",
+                "published_at": "2026-12-08",
+                "file": "https://github.com/bmorcelli/Launcher/releases/download/3.1.0/Launcher-Marauder-v7.bin",
+                "Fs": 1346368,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 1280832,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "marauder-v7",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 1280832,
+                        "partition_size": 1376256,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 1376256,
+                            "source_offset": 65536,
+                            "copy_size": 1280832,
+                            "required": true,
+                            "source": "firmware"
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-08T18:24:04Z",
+                        "etag": "\"0x8DF5557889BC1DA\"",
+                        "last_modified": "Tue, 08 Dec 2026 18:17:35 GMT"
+                    }
+                }
+            },
             {
                 "version": "3.0.0",
                 "published_at": "2026-11-06",
@@ -1531,62 +1576,6 @@
                         "analyzed_at": "2026-07-30T19:08:32Z",
                         "etag": "\"0x8DEAF7DD6F3E7B2\"",
                         "last_modified": "Mon, 11 May 2026 16:53:34 GMT"
-                    }
-                }
-            },
-            {
-                "version": "2.6.8",
-                "published_at": "2026-04-07",
-                "file": "https://github.com/bmorcelli/Launcher/releases/download/2.6.8/Launcher-Marauder-v7.bin",
-                "Fs": 1471488,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 1405952,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "marauder-v7",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 1405952,
-                        "partition_size": 1441792,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 1441792,
-                            "source_offset": 65536,
-                            "copy_size": 1405952,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "spiffs",
-                            "label": "spiffs",
-                            "role": "spiffs",
-                            "size": 131072,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-07-30T19:08:32Z",
-                        "etag": "\"0x8DE948BF20D32E3\"",
-                        "last_modified": "Tue, 07 Apr 2026 09:56:31 GMT"
                     }
                 }
             }

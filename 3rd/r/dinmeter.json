@@ -8,6 +8,51 @@
         "fid": "CFW6QYNIIP7HUU4XSAUYYR6OEAZKLWC3",
         "versions": [
             {
+                "version": "3.1.0",
+                "published_at": "2026-12-08",
+                "file": "https://github.com/bmorcelli/Launcher/releases/download/3.1.0/Launcher-m5stack-dinmeter.bin",
+                "Fs": 1365440,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 1299904,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "dinmeter",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 1299904,
+                        "partition_size": 1376256,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 1376256,
+                            "source_offset": 65536,
+                            "copy_size": 1299904,
+                            "required": true,
+                            "source": "firmware"
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-08T18:23:56Z",
+                        "etag": "\"0x8DF5557889366C8\"",
+                        "last_modified": "Tue, 08 Dec 2026 18:17:35 GMT"
+                    }
+                }
+            },
+            {
                 "version": "3.0.0",
                 "published_at": "2026-11-06",
                 "file": "https://github.com/bmorcelli/Launcher/releases/download/3.0.0/Launcher-m5stack-dinmeter.bin",
@@ -453,73 +498,6 @@
                         "analyzed_at": "2026-11-06T13:27:24Z",
                         "etag": "\"0x8DEAF7DD6DF6561\"",
                         "last_modified": "Mon, 11 May 2026 16:53:34 GMT"
-                    }
-                }
-            },
-            {
-                "version": "2.6.8",
-                "published_at": "2026-04-07",
-                "file": "https://github.com/bmorcelli/Launcher/releases/download/2.6.8/Launcher-m5stack-dinmeter.bin",
-                "Fs": 1600592,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 1535056,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "dinmeter",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 1535056,
-                        "partition_size": 1572864,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 1572864,
-                            "source_offset": 65536,
-                            "copy_size": 1535056,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "fat",
-                            "label": "vfs",
-                            "role": "fat",
-                            "size": 524288,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "spiffs",
-                            "label": "spiffs",
-                            "role": "spiffs",
-                            "size": 1048576,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-11-06T13:27:24Z",
-                        "etag": "\"0x8DE948BF208A41F\"",
-                        "last_modified": "Tue, 07 Apr 2026 09:56:31 GMT"
                     }
                 }
             }

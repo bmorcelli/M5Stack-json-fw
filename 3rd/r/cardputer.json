@@ -502,8 +502,8 @@
             }
         ],
         "fid": "CFW134BRLCTDS8LA4X6SDWQ3XGF15CXL",
-        "category": "cardputer",
-        "esp": "s3"
+        "esp": "s3",
+        "category": "cardputer"
     },
     {
         "name": "GLIDE-Synth",
@@ -996,6 +996,51 @@
         "fid": "CFW2VEGQD4V27CZ6VC26DRTQC6MIW4GG",
         "versions": [
             {
+                "version": "3.1.0",
+                "published_at": "2026-12-08",
+                "file": "https://github.com/bmorcelli/Launcher/releases/download/3.1.0/Launcher-m5stack-cardputer.bin",
+                "Fs": 1386928,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 1321392,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "cardputer",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 1321392,
+                        "partition_size": 1376256,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 1376256,
+                            "source_offset": 65536,
+                            "copy_size": 1321392,
+                            "required": true,
+                            "source": "firmware"
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-08T18:23:53Z",
+                        "etag": "\"0x8DF5557889E0934\"",
+                        "last_modified": "Tue, 08 Dec 2026 18:17:35 GMT"
+                    }
+                }
+            },
+            {
                 "version": "3.0.0",
                 "published_at": "2026-11-06",
                 "file": "https://github.com/bmorcelli/Launcher/releases/download/3.0.0/Launcher-m5stack-cardputer.bin",
@@ -1441,73 +1486,6 @@
                         "analyzed_at": "2026-11-06T13:27:25Z",
                         "etag": "\"0x8DEAF7DD6FEFEC5\"",
                         "last_modified": "Mon, 11 May 2026 16:53:34 GMT"
-                    }
-                }
-            },
-            {
-                "version": "2.6.8",
-                "published_at": "2026-04-07",
-                "file": "https://github.com/bmorcelli/Launcher/releases/download/2.6.8/Launcher-m5stack-cardputer.bin",
-                "Fs": 1502432,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 1436896,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "cardputer",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 1436896,
-                        "partition_size": 1441792,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 1441792,
-                            "source_offset": 65536,
-                            "copy_size": 1436896,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "fat",
-                            "label": "vfs",
-                            "role": "fat",
-                            "size": 524288,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "spiffs",
-                            "label": "spiffs",
-                            "role": "spiffs",
-                            "size": 1048576,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-11-06T13:27:25Z",
-                        "etag": "\"0x8DE948BF2043C98\"",
-                        "last_modified": "Tue, 07 Apr 2026 09:56:31 GMT"
                     }
                 }
             }

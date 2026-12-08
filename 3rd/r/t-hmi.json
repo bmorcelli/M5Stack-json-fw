@@ -580,8 +580,8 @@
             }
         ],
         "fid": "CFW7B2TIST1N5CMKWQYAWJM51S9COHLT",
-        "category": "t-hmi",
-        "esp": "s3"
+        "esp": "s3",
+        "category": "t-hmi"
     },
     {
         "name": "Factory Firmware",
@@ -608,6 +608,51 @@
         "github": "https://github.com/bmorcelli/Launcher",
         "fid": "CFWYY5I6EBX5YCOTZH3IIJQEPCMKPFB6",
         "versions": [
+            {
+                "version": "3.1.0",
+                "published_at": "2026-12-08",
+                "file": "https://github.com/bmorcelli/Launcher/releases/download/3.1.0/Launcher-lilygo-t-hmi.bin",
+                "Fs": 1427392,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 1361856,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-hmi",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 1361856,
+                        "partition_size": 1572864,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 1572864,
+                            "source_offset": 65536,
+                            "copy_size": 1361856,
+                            "required": true,
+                            "source": "firmware"
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-08T18:24:14Z",
+                        "etag": "\"0x8DF5557889649C4\"",
+                        "last_modified": "Tue, 08 Dec 2026 18:17:35 GMT"
+                    }
+                }
+            },
             {
                 "version": "3.0.0",
                 "published_at": "2026-11-06",
@@ -1007,84 +1052,6 @@
                 "file": "https://github.com/bmorcelli/Launcher/releases/download/2.6.9b/Launcher-lilygo-t-hmi.bin",
                 "invalid": true,
                 "analysis_error": "Failed to read firmware header: HTTPError: 404 Client Error: Not Found for url: https://github.com/bmorcelli/Launcher/releases/download/2.6.9b/Launcher-lilygo-t-hmi.bin"
-            },
-            {
-                "version": "2.6.10",
-                "published_at": "2026-05-11",
-                "file": "https://github.com/bmorcelli/Launcher/releases/download/2.6.10/Launcher-lilygo-t-hmi.bin",
-                "Fs": 1535008,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 1469472,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "t-hmi",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 1469472,
-                        "partition_size": 2031616,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 2031616,
-                            "source_offset": 65536,
-                            "copy_size": 1469472,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "fat",
-                            "label": "sys",
-                            "role": "fat",
-                            "size": 1048576,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "fat",
-                            "label": "vfs",
-                            "role": "fat",
-                            "size": 2097152,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "spiffs",
-                            "label": "spiffs",
-                            "role": "spiffs",
-                            "size": 2949120,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-07-30T19:08:11Z",
-                        "etag": "\"0x8DEAFA65976C71C\"",
-                        "last_modified": "Mon, 11 May 2026 21:43:33 GMT"
-                    }
-                }
             }
         ],
         "esp": "s3",

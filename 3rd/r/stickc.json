@@ -65,8 +65,8 @@
             }
         ],
         "fid": "CFW2EWO7Y6H00KVS5JD01LJ9LHXJXD65",
-        "category": "stickc",
-        "esp": "32"
+        "esp": "32",
+        "category": "stickc"
     },
     {
         "name": "Bruce StickS3 (BETA)",
@@ -134,8 +134,8 @@
             }
         ],
         "fid": "CFWPIDASD4N9WUNV8NTVGP67RBECIDOU",
-        "category": "stickc",
-        "esp": "s3"
+        "esp": "s3",
+        "category": "stickc"
     },
     {
         "name": "Launcher (Hub)",
@@ -145,6 +145,51 @@
         "github": "https://github.com/bmorcelli/Launcher",
         "fid": "CFW5STJILQTJ2LAEGHU2X2YKCS6M72XS",
         "versions": [
+            {
+                "version": "3.1.0",
+                "published_at": "2026-12-08",
+                "file": "https://github.com/bmorcelli/Launcher/releases/download/3.1.0/Launcher-m5stack-plus.bin",
+                "Fs": 1337456,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 1271920,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "stickc",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 1271920,
+                        "partition_size": 1376256,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 1376256,
+                            "source_offset": 65536,
+                            "copy_size": 1271920,
+                            "required": true,
+                            "source": "firmware"
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-08T18:24:03Z",
+                        "etag": "\"0x8DF5557889E7DDE\"",
+                        "last_modified": "Tue, 08 Dec 2026 18:17:35 GMT"
+                    }
+                }
+            },
             {
                 "version": "3.0.0",
                 "published_at": "2026-11-06",
