@@ -966,7 +966,8 @@ def analyze_remote_firmware_batch(
                 done += 1
                 if not version.get("invalid"):
                     files_added += 1
-            method = version.get("install", {}).get("analysis", {}).get("method", "?") if "install" in version else "invalid"
+            install = version.get("install") or {}
+            method = install.get("analysis", {}).get("method", "?") if isinstance(install, dict) else "invalid"
             print(f"[{done}/{total}] {name} - {ver} - {method}", flush=True)
         except Exception as exc:
             with counter_lock:

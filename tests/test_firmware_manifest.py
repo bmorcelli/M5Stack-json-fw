@@ -1,8 +1,10 @@
 import struct
 import unittest
+from unittest.mock import patch
 
 from script.firmware_manifest import (
     analyze_remote_firmware,
+    analyze_remote_firmware_batch,
     build_install_from_legacy,
     parse_esp_image_size,
     parse_partition_table,
@@ -208,6 +210,15 @@ class FirmwareManifestTests(unittest.TestCase):
         self.assertTrue(version["invalid"])
         self.assertIn("analysis_error", version)
         self.assertNotIn("install", version)
+
+    def test_analyze_remote_batch_handles_null_install(self):
+        version = {"version": "1", "file": "firmware.bin", "install": None}
+        item = {"name": "edge-case", "category": "cardputer"}
+
+        with patch("script.firmware_manifest.analyze_remote_firmware", return_value=version):
+            result = analyze_remote_firmware_batch([(item, version)], max_workers=1)
+
+        self.assertEqual(result["errors"], [])
 
 
 if __name__ == "__main__":
