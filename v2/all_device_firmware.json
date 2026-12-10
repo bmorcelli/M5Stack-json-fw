@@ -49550,7 +49550,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 6610,
+    "download": 6611,
     "versions": [
       {
         "version": "v2.7.22",
@@ -54616,7 +54616,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 35,
+    "download": 36,
     "versions": [
       {
         "version": "V0.2",
@@ -54690,7 +54690,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/M5DualKey-UserDemo",
-    "download": 314,
+    "download": 315,
     "versions": [
       {
         "version": "v0.4",
@@ -71006,7 +71006,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78618,
+    "download": 78619,
     "versions": [
       {
         "version": "v1.5.2",
@@ -71319,7 +71319,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78618,
+    "download": 78619,
     "versions": [
       {
         "version": "v1.5.2",
@@ -74907,11 +74907,11 @@
         "published_at": "2026-11-16",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2118623364061503490/2118634085981790209/2122136971566333954/bin/2122136971566333955.bin",
         "Fs": 3582736,
+        "as": 3517200,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 3517200,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -76063,7 +76063,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 492,
+    "download": 493,
     "versions": [
       {
         "version": "v1.16",
@@ -132479,7 +132479,7 @@
     ],
     "author": "Gt4kill3r",
     "github": "",
-    "download": 11672,
+    "download": 11674,
     "versions": [
       {
         "version": "2.7.20 (16/02/2026)",
@@ -136259,7 +136259,7 @@
     ],
     "author": "KisKisBarisKis",
     "github": "",
-    "download": 183,
+    "download": 184,
     "versions": [
       {
         "version": "1.4.3",
@@ -160312,7 +160312,7 @@
     ],
     "author": "REZOR",
     "github": "https://github.com/therezor/pocket-notes",
-    "download": 41,
+    "download": 42,
     "versions": [
       {
         "version": "1.0",
@@ -160422,7 +160422,7 @@
     ],
     "author": "REZOR",
     "github": "https://github.com/therezor/pocket-notes",
-    "download": 41,
+    "download": 42,
     "versions": [
       {
         "version": "1.0",
@@ -190353,7 +190353,7 @@
     ],
     "author": "fdantasb",
     "github": "https://github.com/fdantasb/sticker-level",
-    "download": 51,
+    "download": 52,
     "versions": [
       {
         "version": "v1.0.0",
@@ -319805,6 +319805,95 @@
     "esp": "c5"
   },
   {
+    "_id": "2130965447423459330",
+    "fid": "2130965447423459330",
+    "name": "UIFlow2.0 Stamp-C6",
+    "description": "UIFlow2.0 (Stamp-C6)",
+    "cover": "https://m5burner-cdn.m5stack.com/community/1/2130965447423459330/2130965447427653634/cover/2130965447427653636.png",
+    "category": "stamp-c6",
+    "tags": [
+      "Development & Learning"
+    ],
+    "author": "m5stack",
+    "github": "https://github.com/m5stack/uiflow-micropython",
+    "download": 1,
+    "versions": [
+      {
+        "version": "v2.5.5",
+        "version_id": "2130965447427653634",
+        "published_at": "2026-12-10",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/1/2130965447423459330/2130965447427653634/bin/2130965447427653635.bin",
+        "Fs": 8384512,
+        "s": 0,
+        "f": 1,
+        "f2": 1,
+        "ao": 65536,
+        "as": 4274272,
+        "fo": 5574656,
+        "fs": 1048576,
+        "fo2": 6623232,
+        "fs2": 1761280,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "stamp-c6",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 4274272,
+            "partition_size": 5509120,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 5509120,
+              "source_offset": 65536,
+              "copy_size": 4274272,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "sys",
+              "role": "fat",
+              "size": 1048576,
+              "source": "firmware",
+              "source_offset": 5574656,
+              "copy_size": 1048576,
+              "required": true
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "vfs",
+              "role": "fat",
+              "size": 1761280,
+              "source": "firmware",
+              "source_offset": 6623232,
+              "copy_size": 1761280,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 8421376,
+            "analyzed_at": "2026-12-10T10:09:27Z",
+            "etag": "\"505F20BC35BD0917AF17D6889209588B\"",
+            "last_modified": "Thu, 10 Dec 2026 09:58:49 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "c6"
+  },
+  {
     "_id": "1897200000000001079",
     "fid": "1897200000000001079",
     "name": "UIFlow2.0 Stamp-P4",
@@ -430749,7 +430838,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 58,
+    "download": 59,
     "versions": [
       {
         "version": "v0.4.0",
