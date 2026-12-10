@@ -580,6 +580,53 @@
         "fid": "CFWLKXHEFFWMF54RVNRQOTKFW4NDJRLZ",
         "versions": [
             {
+                "version": "v7.0.0",
+                "published_at": "2026-12-10",
+                "file": "https://github.com/oumike/camillia-mt/releases/download/v7.0.0/camillia-mt-wio-tracker-l2-v7.0.0-ota.bin",
+                "Fs": 4672256,
+                "nb": true,
+                "ao": 0,
+                "as": 4672256,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "seeedstudio-wio-tracker-l2",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 4672256,
+                        "partition_size": 4672256,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 4672256,
+                            "source_offset": 0,
+                            "copy_size": 4672256,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-10T02:08:44Z",
+                        "etag": "\"0x8DF56616699D6F9\"",
+                        "last_modified": "Thu, 10 Dec 2026 02:00:44 GMT"
+                    }
+                }
+            },
+            {
                 "version": "v6.16.0",
                 "published_at": "2026-12-06",
                 "file": "https://github.com/oumike/camillia-mt/releases/download/v6.16.0/camillia-mt-wio-tracker-l2-v6.16.0-ota.bin",
@@ -999,53 +1046,6 @@
                         "analyzed_at": "2026-11-27T03:38:26Z",
                         "etag": "\"0x8DF4C361D7CF741\"",
                         "last_modified": "Fri, 27 Nov 2026 03:25:41 GMT"
-                    }
-                }
-            },
-            {
-                "version": "v6.10.1",
-                "published_at": "2026-11-23",
-                "file": "https://github.com/oumike/camillia-mt/releases/download/v6.10.1/camillia-mt-wio-tracker-l2-v6.10.1-ota.bin",
-                "Fs": 4660640,
-                "nb": true,
-                "ao": 0,
-                "as": 4660640,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "install": {
-                    "schema": 1,
-                    "format": "app",
-                    "target": "seeedstudio-wio-tracker-l2",
-                    "app": {
-                        "source_offset": 0,
-                        "image_size": 4660640,
-                        "partition_size": 4660640,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 4660640,
-                            "source_offset": 0,
-                            "copy_size": 4660640,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "file_size",
-                        "confidence": "partial",
-                        "warnings": [
-                            "No partition table found; manifest generated from file size and detected app offset."
-                        ],
-                        "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-11-23T02:53:20Z",
-                        "etag": "\"0x8DF490AFCFF7775\"",
-                        "last_modified": "Mon, 23 Nov 2026 02:39:25 GMT"
                     }
                 }
             }
