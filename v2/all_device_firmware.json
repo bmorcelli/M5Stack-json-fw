@@ -27083,7 +27083,7 @@
     ],
     "author": "ananas8867",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 448,
+    "download": 449,
     "versions": [
       {
         "version": "1.15",
@@ -38831,7 +38831,7 @@
     ],
     "author": "SancakPilot",
     "github": "",
-    "download": 209,
+    "download": 210,
     "versions": [
       {
         "version": "SANCAKP1.16.1.1",
@@ -59089,13 +59089,13 @@
         "published_at": "2026-12-12",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/287422/2131547560839663617/2131547560839663618/bin/2131547560839663619.bin",
         "Fs": 16777216,
+        "as": 543280,
+        "ao": 65536,
+        "ss": 3538944,
+        "so": 13172736,
         "s": 1,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 543280,
-        "so": 13172736,
-        "ss": 3538944,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -77383,7 +77383,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 561,
+    "download": 562,
     "versions": [
       {
         "version": "v1.16",
@@ -102168,6 +102168,70 @@
     "esp": "32"
   },
   {
+    "_id": "2131550029380505601",
+    "fid": "2131550029380505601",
+    "name": "M5 Guardian",
+    "description": "**M5 Guardian** turns an **M5StickS3** into a pocket guard for **your own Wi-Fi**. It listens to the 2.4 GHz air around one network you pick and shows on its screen how that network advertises itself, and whether something looks wrong.\n\n| Very good | Good | Medium | Bad | Horrible |\n|:---:|:---:|:---:|:---:|:---:|\n| ![Very good](https://m5-guardian.vercel.app/images/very-good.png) | ![Good](https://m5-guardian.vercel.app/images/good.png) | ![Medium](https://m5-guardian.vercel.app/images/medium.png) | ![Bad](https://m5-guardian.vercel.app/images/bad.png) | ![Horrible](https://m5-guardian.vercel.app/images/horrible.png) |\n\n- **Five rated faces** for the settings your network advertises: only WPA3-Personal alone with protected management frames required is *Very good*; an open network or WEP is *Horrible*.\n- **Red ALERT** marks an incident on your network, such as a disconnect burst (20 in 10 s by default).\n- **Amber** marks activity nearby, such as probe floods, beacon floods or disconnect bursts aimed elsewhere. It never changes the rating.\n- **Counts, not guesses:** an alert states the count, the window and the scope. It never names a tool or a person.\n- **Receive-only:** the guarding never joins a network and the firmware has no raw-frame transmit call.\n- **No cloud, no account, no companion computer** for normal monitoring. Native ESP-IDF, open source (MIT).\n\n**What it cannot see:** 5 GHz and 6 GHz, other channels than your network's, a listener that never transmits, and traffic inside your network. Full list and evidence: [what it detects](https://m5-guardian.vercel.app/what-it-detects).\n\n> \u26a0\ufe0f **This is a clean install.** It writes the whole 8 MB flash: settings, the picked network and the stored Wi-Fi password are erased. Already running M5 Guardian? Don't burn this: use **Update** on [m5-guardian.vercel.app/install](https://m5-guardian.vercel.app/install), which keeps your settings.\n\n**Links**\n- Website and browser installer: [m5-guardian.vercel.app](https://m5-guardian.vercel.app)\n- What it detects, and its limits: [m5-guardian.vercel.app/what-it-detects](https://m5-guardian.vercel.app/what-it-detects)\n- Source code and signed releases: [github.com/fcavalcantirj/m5-guardian](https://github.com/fcavalcantirj/m5-guardian)\n\nUse it on networks you own or are allowed to monitor. Code MIT; the Guardian artwork is all rights reserved.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2107295898330865666/2131550029380505601/2131550029384699905/cover/2131550029384699907.png",
+    "category": "sticks3",
+    "tags": [
+      "Tools",
+      "Security Research"
+    ],
+    "author": "fcavalcantirj",
+    "github": "https://m5-guardian.vercel.app",
+    "download": 1,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "version_id": "2131550029384699905",
+        "published_at": "2026-12-12",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2107295898330865666/2131550029380505601/2131550029384699905/bin/2131550029384699906.bin",
+        "Fs": 8388608,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 131072,
+        "as": 2883584,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "sticks3",
+          "app": {
+            "source_offset": 131072,
+            "image_size": 2883584,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 131072,
+              "copy_size": 2883584,
+              "required": true,
+              "source": "firmware"
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 8425472,
+            "analyzed_at": "2026-12-12T00:53:50Z",
+            "etag": "\"7E602A84EF4F36827A270B7F6FDEC4A4\"",
+            "last_modified": "Sat, 12 Dec 2026 00:41:44 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
     "_id": "1897200000000002837",
     "fid": "1897200000000002837",
     "name": "M5 INTEL",
@@ -109084,7 +109148,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 107855,
+    "download": 107856,
     "versions": [
       {
         "version": "2.4.10",
@@ -109599,7 +109663,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 107855,
+    "download": 107856,
     "versions": [
       {
         "version": "2.4.10",
@@ -159126,7 +159190,7 @@
     ],
     "author": "RogueOps",
     "github": "https://github.com/M5RogueOps/Periscope-OS",
-    "download": 425,
+    "download": 426,
     "versions": [
       {
         "version": "V1.2",
@@ -192164,7 +192228,7 @@
     ],
     "author": "ADdev",
     "github": "",
-    "download": 11,
+    "download": 12,
     "versions": [
       {
         "version": "v.1.10",
@@ -220411,7 +220475,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 42521,
+    "download": 42522,
     "versions": [
       {
         "version": "v2.0.3",
@@ -230470,7 +230534,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 10667,
+    "download": 10668,
     "versions": [
       {
         "version": "v2.0.3",
@@ -411348,7 +411412,7 @@
     ],
     "author": "Pressxtogo",
     "github": "",
-    "download": 6,
+    "download": 7,
     "versions": [
       {
         "version": "1.0.0",
