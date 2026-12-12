@@ -47801,11 +47801,11 @@
         "published_at": "2026-12-12",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2129005777530957825/2129501348133908482/2131544438771732482/bin/2131544438771732483.bin",
         "Fs": 1503024,
+        "as": 1437488,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1437488,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -47910,11 +47910,11 @@
         "published_at": "2026-12-12",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2129005777530957825/2129501348133908482/2131544438771732482/bin/2131544438771732483.bin",
         "Fs": 1503024,
+        "as": 1437488,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1437488,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -59062,6 +59062,85 @@
             "analyzed_at": "2026-07-28T21:28:35Z",
             "etag": "\"2ADD46B2CEFCC898E873C7C623504807\"",
             "last_modified": "Fri, 03 Apr 2026 03:35:55 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "32"
+  },
+  {
+    "_id": "2131547560839663617",
+    "fid": "2131547560839663617",
+    "name": "Core2 StepMotor Control",
+    "description": "Touch-screen joystick control for **three stepper motors** (X / Y / Z) using an **M5Stack Core2** and the **M5Stack StepMotor Driver Module 13.2 V1.1** (HR8825).\n## Features\n\n- Three vertical touch sliders (X / Y / Z), operable simultaneously with multiple fingers.\n- Rubber-band behaviour: release a slider and it snaps back to the centre, the motor decelerates to a stop.\n- Speed proportional to slider deflection, with a \u00b15 % dead zone and a 4000 Hz/s acceleration ramp (no lost steps).\n- Maximum step rate per motor (10 \u2026 5000 Hz) adjustable in the setup menu.\n- Direction reversal per motor.\n- Four limit-switch inputs (L0 \u2026 L3): L0 / L1 / L2 stop X / Y / Z, L3 stops all three motors (emergency-stop-like). Only the direction of travel towards the switch is blocked, so the motor can always drive away from it.\n- Limit-switch states are shown live as LEDs on the main screen.\n- All settings are stored in flash (NVS) and restored at power-on.\n- The I2C connection to the driver module is monitored and re-established automatically.\n\n## Hardware\n\n| Part | Notes |\n| --- | --- |\n| [M5Stack Core2](https://docs.m5stack.com/) | ESP32, 320 \u00d7 240 capacitive touch display |\n| StepMotor Driver Module 13.2 V1.1 | HR8825 drivers, I2C address `0x27`, resolution jumper set to **half-step** |\n| 1 \u2013 3 bipolar stepper motors | e.g. NEMA11, 1.8\u00b0 (400 steps/rev in half-step mode), max. 1.5 A per channel |\n| 9 \u2026 24 V DC supply | DC jack or PWR485 connector of the module |\n| Limit switches (optional) | between input L0 \u2026 L3 and GND (inputs have a pull-up; closed = active) |\n\nPin mapping used by the sketch (Core2 GPIOs on the M-Bus):\n\n| Motor | STEP | DIR |\n| --- | --- | --- |\n| X | GPIO 13 | GPIO 14 |\n| Y | GPIO 27 | GPIO 19 |\n| Z | GPIO 2 | GPIO 0 |\n\nThe Core2's speaker and microphone are disabled in the sketch because they share GPIO 0 and 2 with DIR_Z and STEP_Z.\n\n> **Warning:** Only plug or unplug motors with the power off. The limit-switch stop is a software feature for demo and lab setups; it does not replace mechanical end stops or a real emergency stop.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/287422/2131547560839663617/2131547560839663618/cover/2131547560839663620.png",
+    "category": "core2",
+    "tags": [
+      "Tools",
+      "IoT & Automation"
+    ],
+    "author": "joern",
+    "github": "https://github.com/sigmaeo/Core2StepMotorDriverModule#core2-stepmotor-control",
+    "download": 0,
+    "versions": [
+      {
+        "version": "V1.0",
+        "version_id": "2131547560839663618",
+        "published_at": "2026-12-12",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/287422/2131547560839663617/2131547560839663618/bin/2131547560839663619.bin",
+        "Fs": 16777216,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 543280,
+        "so": 13172736,
+        "ss": 3538944,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "core2",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 543280,
+            "partition_size": 6553600,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6553600,
+              "source_offset": 65536,
+              "copy_size": 543280,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 3538944,
+              "source": "firmware",
+              "source_offset": 13172736,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 16814080,
+            "analyzed_at": "2026-12-12T00:38:53Z",
+            "etag": "\"6F865F4B82D5BC303E664D479C1EAB55\"",
+            "last_modified": "Sat, 12 Dec 2026 00:31:55 GMT"
           }
         }
       }
@@ -128421,7 +128500,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/justcallmekoko/ESP32Marauder",
-    "download": 43083,
+    "download": 43084,
     "versions": [
       {
         "version": "1.7.2",
@@ -149732,7 +149811,7 @@
     ],
     "author": "nszy007",
     "github": "",
-    "download": 29,
+    "download": 30,
     "versions": [
       {
         "version": "1.0",
@@ -199066,7 +199145,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 4694,
+    "download": 4695,
     "versions": [
       {
         "version": "v0.1",
@@ -202586,11 +202665,11 @@
         "published_at": "2026-12-12",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2107295898330865666/2107298440167170049/2131543490770948097/bin/2131543490770948098.bin",
         "Fs": 665376,
+        "as": 599840,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 599840,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -339934,7 +340013,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 778,
+    "download": 779,
     "versions": [
       {
         "version": "v2.4.0",
@@ -398224,7 +398303,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 5,
+    "download": 6,
     "versions": [
       {
         "version": "2026.3.0",
@@ -400625,7 +400704,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 15,
+    "download": 16,
     "versions": [
       {
         "version": "2026.10.0",
@@ -400690,7 +400769,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 34,
+    "download": 35,
     "versions": [
       {
         "version": "2026.10.0",
@@ -426563,7 +426642,7 @@
     ],
     "author": "shizz828",
     "github": "https://github.com/Shizz828/idkOS",
-    "download": 135,
+    "download": 136,
     "versions": [
       {
         "version": "v1.1.1",
@@ -443986,7 +444065,7 @@
     ],
     "author": "D3CRYPT.",
     "github": "https://github.com/D3CRYPT-1/Infiltra-Firmware/releases",
-    "download": 486,
+    "download": 487,
     "versions": [
       {
         "version": "0.9.5",
