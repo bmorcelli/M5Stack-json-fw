@@ -11708,7 +11708,7 @@
     ],
     "author": "LukeeSnow",
     "github": "https://github.com/lukasdurjan/AirPuter-For-Cardputer-ADV-CAP-LoRa-1262-",
-    "download": 236,
+    "download": 237,
     "versions": [
       {
         "version": "1.0.21",
@@ -12323,6 +12323,71 @@
     "esp": "s3",
     "description_en": "<p><strong>\u26a0\ufe0f Important: The Type-C port of StickS3 does not provide external power supply (VBUS only goes in but not out), and there is no power when plugged directly into the target board in USB Host mode! Please use an OTG adapter cable with 5V injection (or power supply USB Hub), or an independent power supply for the target board; there is no such restriction if you use UART bottom wiring (Hat2 pin header). </strong></p><p><strong><br></strong></p><p><strong>AirSerial turns StickS3 into a WiFi wireless serial port bridge, remote burning/debugging ESP32/ESP8266: </strong></p><p><strong><br></strong></p><p><strong>\u25cf Dual route: USB Host directly plugs into the target board USB Serial port (CH34x/CP210x/FTDI/CDC-ACM, except clone CH340), or UART Dupont line back-up</strong></p><p><strong>\u25cf esptool standard handshake: rfc2217://<device IP>:3334, automatically reset to download mode without pressing keys</strong></p><p><strong>\u25cf Web Portal: distribution network, USB Host Switch, status monitoring, WebSocket terminal</strong></p><p><strong>\u25cf Transparent TCP (3333) + RFC2217 (3334) dual port, pyserial can be used directly as a local serial port</strong></p><p><strong>\u25cf LCD status screen + unexpected restart reason reporting (WDT/panic Category)</strong></p><p><strong><br></strong></p><p><strong>First use: After burning, open http://192.168.4.1/ for network configuration, and the device will switch to STA mode and go online. </strong></p><p><strong>Documentation and source code: https://github.com/zyntraio/AirSerial</strong></p>",
     "description_src": "<p><strong>\u26a0\ufe0f \u91cd\u8981\uff1aStickS3 \u7684 Type-C \u53e3\u4e0d\u5bf9\u5916\u4f9b\u7535\uff08VBUS \u53ea\u8fdb\u4e0d\u51fa\uff09\uff0cUSB Host \u6a21\u5f0f\u76f4\u63d2\u76ee\u6807\u677f\u662f\u6ca1\u6709\u7535\u7684\uff01\u8bf7\u4f7f\u7528\u5e26 5V \u6ce8\u5165\u7684 OTG \u8f6c\u63a5\u7ebf\uff08\u6216\u4f9b\u7535 USB Hub\uff09\uff0c\u6216\u76ee\u6807\u677f\u72ec\u7acb\u4f9b\u7535\uff1b\u8d70 UART \u515c\u5e95\u63a5\u7ebf\uff08Hat2 \u6392\u9488\uff09\u5219\u65e0\u6b64\u9650\u5236\u3002</strong></p><p><strong><br></strong></p><p><strong>AirSerial \u628a StickS3 \u53d8\u6210 WiFi \u65e0\u7ebf\u4e32\u53e3\u6865\uff0c\u8fdc\u7a0b\u70e7\u5f55/\u8c03\u8bd5 ESP32/ESP8266\uff1a</strong></p><p><strong><br></strong></p><p><strong>\u25cf \u53cc\u8def\u7ebf\uff1aUSB Host \u76f4\u63d2\u76ee\u6807\u677f USB \u4e32\u53e3\uff08CH34x/CP210x/FTDI/CDC-ACM\uff0c\u514b\u9686 CH340 \u9664\u5916\uff09\uff0c\u6216 UART \u675c\u90a6\u7ebf\u515c\u5e95</strong></p><p><strong>\u25cf esptool \u6807\u51c6\u63e1\u624b\uff1arfc2217://&lt;\u8bbe\u5907IP&gt;:3334\uff0c\u81ea\u52a8\u590d\u4f4d\u8fdb\u4e0b\u8f7d\u6a21\u5f0f\u514d\u6309\u952e</strong></p><p><strong>\u25cf Web Portal\uff1a\u914d\u7f51\u3001USB Host \u5f00\u5173\u3001\u72b6\u6001\u76d1\u63a7\u3001WebSocket \u7ec8\u7aef</strong></p><p><strong>\u25cf \u900f\u660e TCP\uff083333\uff09+ RFC2217\uff083334\uff09\u53cc\u7aef\u53e3\uff0cpyserial \u76f4\u63a5\u5f53\u672c\u5730\u4e32\u53e3\u7528</strong></p><p><strong>\u25cf LCD \u72b6\u6001\u5c4f + \u610f\u5916\u91cd\u542f\u539f\u56e0\u4e0a\u62a5\uff08WDT/panic \u5206\u7c7b\uff09</strong></p><p><strong><br></strong></p><p><strong>\u9996\u6b21\u4f7f\u7528\uff1a\u70e7\u5f55\u540e\u5f00 http://192.168.4.1/ \u914d\u7f51\uff0c\u8bbe\u5907\u5373\u5207\u5230 STA \u6a21\u5f0f\u4e0a\u7ebf\u3002</strong></p><p><strong>\u6587\u6863\u4e0e\u6e90\u7801\uff1ahttps://github.com/zyntraio/AirSerial</strong></p>"
+  },
+  {
+    "_id": "2132174047579336706",
+    "fid": "2132174047579336706",
+    "name": "Alien Tarcker (ultrasound radar)",
+    "description": "Ultrasonic radar inspired by *Alien*.\nIt displays the distance and also provides acoustic feedback.\nUltrasound modul needed.\n| Key | Function |\n| --- | --- |\n| `S` or `M` | Toggle audio on/off; if enabled from a zero-volume state, sets volume to 80 |\n| `T` | A test click (regardless of the sensor) unmutes the device |\n| `+` / `=` and `-` | Sensitivity 1\u201310 |\n| `[` / `]`, or `,` / `.` | Volume down/up, 0\u2013160; unmutes when increasing volume |\n| `H` | Open/close help |\n| Enter / Del / Esc | Close help |\n| Tab | Switch between the two pages of the help screen |\n| `D` | Rotate image 180 degrees |\n| `R` | Reset measurement history |\n| Three Esc presses within 1.5 seconds | Attempt to return to the Launcher (searching for the original v1.2 partition) |",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2130461273527058433/2132174047579336706/2132174047583531009/cover/2132174047583531011.png",
+    "category": "cardputer-adv",
+    "tags": [
+      "Tools"
+    ],
+    "author": "Adi-Hun",
+    "github": "",
+    "download": 0,
+    "versions": [
+      {
+        "version": "1.3",
+        "version_id": "2132174047583531009",
+        "published_at": "2026-12-14",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2130461273527058433/2132174047579336706/2132174047583531009/bin/2132174047583531010.bin",
+        "Fs": 538784,
+        "nb": true,
+        "ao": 0,
+        "as": 538784,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "app",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 0,
+            "image_size": 538784,
+            "partition_size": 538784,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 538784,
+              "source_offset": 0,
+              "copy_size": 538784,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "file_size",
+            "confidence": "partial",
+            "warnings": [
+              "No partition table found; manifest generated from file size and detected app offset."
+            ],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-13T18:08:51Z",
+            "etag": "\"61CDC9A90FC7A5BEA6C31C22AD4838D2\"",
+            "last_modified": "Sun, 13 Dec 2026 18:01:21 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "32"
   },
   {
     "_id": "2120900810675781633",
@@ -25864,7 +25929,7 @@
     ],
     "author": "Apead",
     "github": "https://github.com/BruceDevices",
-    "download": 7883,
+    "download": 7884,
     "versions": [
       {
         "version": "1.15",
@@ -25995,7 +26060,7 @@
     ],
     "author": "mihalich",
     "github": "https://github.com/BruceDevices/firmware/releases/tag/1.17",
-    "download": 108,
+    "download": 109,
     "versions": [
       {
         "version": "1.17",
@@ -37125,7 +37190,7 @@
     ],
     "author": "streemline",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 249,
+    "download": 250,
     "versions": [
       {
         "version": "1.14",
@@ -37563,7 +37628,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95245,
+    "download": 95246,
     "versions": [
       {
         "version": "1.16",
@@ -37640,7 +37705,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95245,
+    "download": 95246,
     "versions": [
       {
         "version": "1.16",
@@ -38100,7 +38165,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 146839,
+    "download": 146840,
     "versions": [
       {
         "version": "1.16",
@@ -47865,7 +47930,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-CardUI",
-    "download": 190,
+    "download": 192,
     "versions": [
       {
         "version": "v2.2",
@@ -47974,7 +48039,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-CardUI",
-    "download": 190,
+    "download": 192,
     "versions": [
       {
         "version": "v2.2",
@@ -49151,7 +49216,7 @@
     ],
     "author": "TurbulentGoat",
     "github": "https://github.com/TurbulentGoat/cardputer-adv-mp3-player",
-    "download": 81,
+    "download": 82,
     "versions": [
       {
         "version": "v1.0.0",
@@ -49225,7 +49290,7 @@
     ],
     "author": "TurbulentGoat",
     "github": "https://github.com/TurbulentGoat/cardputer-adv-mp3-player",
-    "download": 81,
+    "download": 82,
     "versions": [
       {
         "version": "v1.0.0",
@@ -58262,7 +58327,7 @@
     ],
     "author": "IAMLIUBO",
     "github": "https://github.com/anthropics/claude-desktop-buddy",
-    "download": 264,
+    "download": 265,
     "versions": [
       {
         "version": "V0.1",
@@ -58778,7 +58843,7 @@
     ],
     "author": "lordlexat",
     "github": "",
-    "download": 3654,
+    "download": 3655,
     "versions": [
       {
         "version": "v1.0",
@@ -72822,7 +72887,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78683,
+    "download": 78684,
     "versions": [
       {
         "version": "v1.5.2",
@@ -73135,7 +73200,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78683,
+    "download": 78684,
     "versions": [
       {
         "version": "v1.5.2",
@@ -78546,7 +78611,7 @@
     ],
     "author": "sekibi",
     "github": "",
-    "download": 679,
+    "download": 680,
     "versions": [
       {
         "version": "1.0.0",
@@ -91794,7 +91859,7 @@
     ],
     "author": "Fr4nx40",
     "github": "https://github.com/fr4nx40/IRCloner-Cardputer-ADV/",
-    "download": 129,
+    "download": 130,
     "versions": [
       {
         "version": "1.0.1",
@@ -92270,7 +92335,7 @@
     ],
     "author": "Whippedflunky",
     "github": "https://github.com/WhippedFlunky/IRcito",
-    "download": 176,
+    "download": 177,
     "versions": [
       {
         "version": "1.5",
@@ -103072,7 +103137,7 @@
     ],
     "author": "fcavalcantirj",
     "github": "https://m5-guardian.vercel.app",
-    "download": 8,
+    "download": 9,
     "versions": [
       {
         "version": "1.0.0",
@@ -104428,7 +104493,7 @@
     ],
     "author": "huangyuyue",
     "github": "",
-    "download": 15,
+    "download": 16,
     "versions": [
       {
         "version": "v15",
@@ -110114,7 +110179,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 108090,
+    "download": 108091,
     "versions": [
       {
         "version": "2.4.10",
@@ -110566,7 +110631,7 @@
     ],
     "author": "ljnb666",
     "github": "https://github.com/bmorcelli/Launcher/wiki/Obtaining-binaries-to-launch",
-    "download": 1576,
+    "download": 1577,
     "versions": [
       {
         "version": "2.9.1",
@@ -110629,7 +110694,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 108090,
+    "download": 108091,
     "versions": [
       {
         "version": "2.4.10",
@@ -111081,7 +111146,7 @@
     ],
     "author": "ljnb666",
     "github": "https://github.com/bmorcelli/Launcher/wiki/Obtaining-binaries-to-launch",
-    "download": 1576,
+    "download": 1577,
     "versions": [
       {
         "version": "2.9.1",
@@ -114476,7 +114541,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/Launcher/",
-    "download": 3354,
+    "download": 3356,
     "versions": [
       {
         "version": "2.6.10",
@@ -120426,7 +120491,7 @@
     ],
     "author": "OniKingFukai",
     "github": "https://github.com/DemonKingFukai/M5StickC-Plus-Mouse-Jiggler",
-    "download": 190,
+    "download": 191,
     "versions": [
       {
         "version": "0.01a",
@@ -121591,7 +121656,7 @@
     ],
     "author": "linclip",
     "github": "https://github.com/linclip/M5StickC_TVremote",
-    "download": 5540,
+    "download": 5541,
     "versions": [
       {
         "version": "v1.0.1",
@@ -123877,7 +123942,7 @@
     ],
     "author": "vasbous",
     "github": "https://github.com/Stachugit/CatHack",
-    "download": 2474,
+    "download": 2475,
     "versions": [
       {
         "version": "latest version",
@@ -124570,7 +124635,7 @@
     ],
     "author": "Metamovidas",
     "github": "https://github.com/Katiuxa/Meta-Radar-Presence",
-    "download": 29,
+    "download": 30,
     "versions": [
       {
         "version": "1.5",
@@ -139820,7 +139885,7 @@
     ],
     "author": "Adi-Hun",
     "github": "",
-    "download": 0,
+    "download": 1,
     "versions": [
       {
         "version": "1.2",
@@ -139828,10 +139893,10 @@
         "published_at": "2026-12-14",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2130461273527058433/2132166637930278913/2132166637938667521/bin/2132166637938667522.bin",
         "Fs": 616192,
-        "nb": true,
-        "ao": 0,
         "as": 616192,
+        "ao": 0,
         "s": 0,
+        "nb": true,
         "f": 0,
         "f2": 0,
         "install": {
@@ -141162,7 +141227,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 238,
+    "download": 239,
     "versions": [
       {
         "version": "v999.0.0",
@@ -143519,7 +143584,7 @@
     ],
     "author": "4x0nn",
     "github": "https://github.com/n0xa/m5stick-nemo",
-    "download": 988,
+    "download": 990,
     "versions": [
       {
         "version": "3.2.1-en_US",
@@ -147899,7 +147964,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 838,
+    "download": 839,
     "versions": [
       {
         "version": "v0.7.3",
@@ -148145,7 +148210,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 838,
+    "download": 839,
     "versions": [
       {
         "version": "v0.7.3",
@@ -149337,7 +149402,7 @@
     ],
     "author": "EvilAngel91",
     "github": "https://github.com/BruceDevices/firmware/releases",
-    "download": 1446,
+    "download": 1447,
     "versions": [
       {
         "version": "1.14",
@@ -150015,7 +150080,7 @@
     ],
     "author": "EvilAngel91",
     "github": "https://github.com/jaylikesbunda/Ghost_ESP",
-    "download": 657,
+    "download": 658,
     "versions": [
       {
         "version": "1.9.3",
@@ -150826,7 +150891,7 @@
     ],
     "author": "nszy007",
     "github": "",
-    "download": 47,
+    "download": 48,
     "versions": [
       {
         "version": "1.0",
@@ -164273,7 +164338,7 @@
     ],
     "author": "Withphildev",
     "github": "https://github.com/Withphildev/PocketPal-S3",
-    "download": 127,
+    "download": 128,
     "versions": [
       {
         "version": "0.8.1",
@@ -169501,7 +169566,7 @@
     ],
     "author": "edulk2",
     "github": "",
-    "download": 1217,
+    "download": 1218,
     "versions": [
       {
         "version": "1.0.1",
@@ -174118,7 +174183,7 @@
     ],
     "author": "FC88A",
     "github": "",
-    "download": 53,
+    "download": 54,
     "versions": [
       {
         "version": "0.1 (worked)",
@@ -182721,7 +182786,7 @@
     ],
     "author": "\u94f2\u5c4e\u5927\u5b98\u4eba",
     "github": "https://github.com/nongxl/SkyCompass_CardputerADV",
-    "download": 865,
+    "download": 866,
     "versions": [
       {
         "version": "V0.7",
@@ -186625,7 +186690,7 @@
     ],
     "author": "ijontichy",
     "github": "https://github.com/aparatowo/Squirrel",
-    "download": 27,
+    "download": 28,
     "versions": [
       {
         "version": "v2.2-dev",
@@ -193533,7 +193598,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 126,
+    "download": 127,
     "versions": [
       {
         "version": "v0.2",
@@ -194864,7 +194929,7 @@
     ],
     "author": "Alternatiivimees",
     "github": "https://github.com/AllanBernard/m5stick-ticker",
-    "download": 46,
+    "download": 47,
     "versions": [
       {
         "version": "1.0.0",
@@ -208643,7 +208708,7 @@
     ],
     "author": "halasun",
     "github": "https://github.com/MinoruInachi/tulipcc",
-    "download": 99,
+    "download": 100,
     "versions": [
       {
         "version": "20261012",
@@ -310502,7 +310567,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 537,
+    "download": 538,
     "versions": [
       {
         "version": "v2.3.9",
@@ -334290,7 +334355,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 24401,
+    "download": 24402,
     "versions": [
       {
         "version": "Alpha-29",
@@ -341640,7 +341705,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 817,
+    "download": 818,
     "versions": [
       {
         "version": "v2.4.0",
@@ -399186,7 +399251,7 @@
     ],
     "author": "lshaf",
     "github": "https://github.com/lshaf/unigeek",
-    "download": 141,
+    "download": 142,
     "versions": [
       {
         "version": "1.8.0",
@@ -404286,7 +404351,7 @@
     ],
     "author": "Zeloksa",
     "github": "https://github.com/Zeloksa/Cardputer-ADV-WiFi-BLE-Radar",
-    "download": 10527,
+    "download": 10528,
     "versions": [
       {
         "version": "3.1 (22.04.2026)",
@@ -412240,7 +412305,7 @@
     ],
     "author": "Stormyfront",
     "github": "",
-    "download": 51,
+    "download": 52,
     "versions": [
       {
         "version": "1.0",
@@ -422695,7 +422760,7 @@
     ],
     "author": "halasun",
     "github": "https://github.com/MinoruInachi/card-gcalc",
-    "download": 28,
+    "download": 29,
     "versions": [
       {
         "version": "0.2",
@@ -429208,7 +429273,7 @@
     ],
     "author": "maxmaxmax",
     "github": "https://Github.com",
-    "download": 20,
+    "download": 21,
     "versions": [
       {
         "version": "1.0",
