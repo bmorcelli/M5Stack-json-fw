@@ -1,5 +1,7 @@
 import unittest
 from copy import deepcopy
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import Mock, patch
 
 import requests
@@ -75,6 +77,55 @@ class CatalogTests(unittest.TestCase):
 
 
 class ApiTests(unittest.TestCase):
+    @patch.object(updater.time, "sleep")
+    @patch.object(updater, "session")
+    def test_api_forbidden_is_distinguished_from_other_http_errors(self, session, sleep):
+        response = Mock(status_code=403)
+        response.raise_for_status.side_effect = requests.HTTPError(response=response)
+        session.return_value.get.return_value = response
+        with self.assertRaises(updater.ApiForbidden):
+            updater.api_get("/devices")
+        self.assertEqual(session.return_value.get.call_count, 4)
+
+        response.status_code = 500
+        with self.assertRaises(updater.ApiError) as error:
+            updater.api_get("/devices")
+        self.assertNotIsInstance(error.exception, updater.ApiForbidden)
+
+    def test_allowed_forbidden_preserves_catalogs_and_change_flag(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "v3").mkdir()
+            (root / "v2").mkdir()
+            raw = root / "v3/all_device_firmware.json"
+            v2 = root / "v2/all_device_firmware.json"
+            env = root / "github_env"
+            raw.write_text('{"firmwares": []}', encoding="utf-8")
+            v2.write_text('[{"existing": true}]', encoding="utf-8")
+            env.write_text("FILES_ADDED=true\n", encoding="utf-8")
+            with patch.object(updater, "ROOT", root), \
+                 patch.object(updater.sys, "argv", ["update_json.py", "--allow-api-forbidden"]), \
+                 patch.dict(updater.os.environ, {"GITHUB_ENV": str(env)}), \
+                 patch.object(updater, "fetch_catalog", side_effect=updater.ApiForbidden("403")), \
+                 patch.object(updater, "atomic_json") as write:
+                updater.main()
+            write.assert_not_called()
+            self.assertEqual(raw.read_text(encoding="utf-8"), '{"firmwares": []}')
+            self.assertEqual(v2.read_text(encoding="utf-8"), '[{"existing": true}]')
+            self.assertEqual(env.read_text(encoding="utf-8"), "FILES_ADDED=true\n")
+
+    @patch.object(updater, "fetch_catalog", side_effect=updater.ApiForbidden("403"))
+    @patch.object(updater.sys, "argv", ["update_json.py"])
+    def test_forbidden_fails_without_opt_in(self, fetch):
+        with self.assertRaises(updater.ApiForbidden):
+            updater.main()
+
+    @patch.object(updater, "fetch_catalog", side_effect=updater.ApiError("HTTP 500"))
+    @patch.object(updater.sys, "argv", ["update_json.py", "--allow-api-forbidden"])
+    def test_other_api_errors_fail_with_opt_in(self, fetch):
+        with self.assertRaises(updater.ApiError):
+            updater.main()
+
     def test_listing_identity_ignores_counters_and_permissions(self):
         row = firmware()
         changed = deepcopy(row)

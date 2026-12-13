@@ -32,6 +32,10 @@ class ApiError(RuntimeError):
     pass
 
 
+class ApiForbidden(ApiError):
+    pass
+
+
 def session():
     if not hasattr(LOCAL, "session"):
         LOCAL.session = requests.Session()
@@ -49,6 +53,8 @@ def api_get(path, **params):
             return payload
         except (requests.RequestException, ValueError, ApiError) as exc:
             if attempt == 3:
+                if isinstance(exc, requests.HTTPError) and exc.response is not None and exc.response.status_code == 403:
+                    raise ApiForbidden(f"Cannot read {path}: {exc}") from exc
                 raise ApiError(f"Cannot read {path}: {exc}") from exc
             time.sleep(2 ** attempt)
 
@@ -295,13 +301,20 @@ def main():
     parser.add_argument("--force-download-all", action="store_true")
     parser.add_argument("--from-snapshot", action="store_true", help="Rebuild v2 from the saved v3 snapshot without crawling")
     parser.add_argument("--skip-analysis", action="store_true", help="Preserve existing analysis and defer analysis of new binaries")
+    parser.add_argument("--allow-api-forbidden", action="store_true", help="Leave catalogs unchanged if the API returns HTTP 403")
     args = parser.parse_args()
     if args.max_workers < 1:
         parser.error("--max-workers must be positive")
     raw_path = ROOT / "v3/all_device_firmware.json"
     v2_path = ROOT / "v2/all_device_firmware.json"
     previous_raw = read_json(raw_path, None)
-    raw = previous_raw if args.from_snapshot else fetch_catalog(args.max_workers, args.force_download_all)
+    try:
+        raw = previous_raw if args.from_snapshot else fetch_catalog(args.max_workers, args.force_download_all)
+    except ApiForbidden:
+        if not args.allow_api_forbidden:
+            raise
+        print("::warning::M5Burner API returned HTTP 403; existing catalogs were left unchanged.", file=sys.stderr)
+        return
     if raw is None:
         parser.error("No v3 snapshot exists")
     items, unresolved = build_catalog(raw["firmwares"])
