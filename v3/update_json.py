@@ -1,16 +1,21 @@
 """Export the public M5Burner v1 API and generate the compatible v2 catalog."""
 
 import argparse
+import base64
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from copy import deepcopy
 from datetime import datetime, timezone
+import hashlib
+import hmac
 import json
 import os
 from pathlib import Path
+import struct
 import sys
 import threading
 import time
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
+import uuid
 
 import requests
 
@@ -26,6 +31,8 @@ OSS = "https://m5burner.oss-cn-shenzhen.aliyuncs.com"
 LOCAL = threading.local()
 REASON_NO_PUBLIC_FILE = "no_public_binary"
 REASON_UNSUPPORTED_FILE = "unsupported_file"
+SIGNING_PROTOCOL = "webburner"
+EMPTY_SHA256 = hashlib.sha256(b"").hexdigest()
 
 
 class ApiError(RuntimeError):
@@ -42,18 +49,101 @@ def session():
     return LOCAL.session
 
 
+def signing_session(force=False):
+    cached = getattr(LOCAL, "signing_session", None)
+    if not force and cached and signing_time(cached) < cached["expiresAt"] - 30_000:
+        return cached
+    try:
+        response = session().post(
+            API + "/auth/request-security/session",
+            headers={"Accept": "application/json"},
+            timeout=15,
+        )
+        response.raise_for_status()
+        payload = response.json()
+        if payload.get("code") != 200:
+            raise ApiError(f"/auth/request-security/session: {payload}")
+        data = payload["data"]
+        if (
+            data.get("protocolVersion") != "1"
+            or not isinstance(data.get("sessionId"), str)
+            or not isinstance(data.get("sessionKey"), str)
+            or not isinstance(data.get("expiresAt"), int)
+            or not isinstance(data.get("serverTime"), int)
+        ):
+            raise ApiError(f"Invalid signing session: {data}")
+        key = base64.urlsafe_b64decode(data["sessionKey"] + "=")
+        if len(key) != 32:
+            raise ApiError("Invalid signing session key length")
+    except (requests.RequestException, ValueError, KeyError, ApiError) as exc:
+        raise ApiError(f"Cannot initialize API signing session: {exc}") from exc
+    LOCAL.signing_session = {
+        **data,
+        "key": key,
+        "receivedAt": time.monotonic(),
+    }
+    return LOCAL.signing_session
+
+
+def signing_time(value):
+    return value["serverTime"] + int((time.monotonic() - value["receivedAt"]) * 1000)
+
+
+def signing_headers(url, body=b""):
+    current = signing_session()
+    parsed = urlsplit(url)
+    body_hash = hashlib.sha256(body).hexdigest()
+    timestamp = str(signing_time(current))
+    nonce = base64.urlsafe_b64encode(os.urandom(16)).rstrip(b"=").decode("ascii")
+    fields = (
+        "1",
+        SIGNING_PROTOCOL,
+        current["sessionId"],
+        "GET",
+        parsed.path,
+        parsed.query,
+        "",
+        body_hash,
+        EMPTY_SHA256,
+        "CN",
+        "",
+        timestamp,
+        nonce,
+    )
+    message = b"".join(struct.pack(">I", len(field)) + field.encode("utf-8") for field in fields)
+    signature = base64.urlsafe_b64encode(
+        hmac.new(current["key"], message, hashlib.sha256).digest()
+    ).rstrip(b"=").decode("ascii")
+    return {
+        "Accept": "*/*",
+        "language": "CN",
+        "X-Request-Id": str(uuid.uuid4()),
+        "X-WB-Version": "1",
+        "X-WB-Session": current["sessionId"],
+        "X-WB-Time": timestamp,
+        "X-WB-Nonce": nonce,
+        "X-WB-Body": body_hash,
+        "X-WB-Signature": signature,
+    }
+
+
 def api_get(path, **params):
     for attempt in range(4):
         try:
-            response = session().get(API + path, params=params, timeout=40)
+            url = requests.Request("GET", API + path, params=params).prepare().url
+            response = session().get(url, headers=signing_headers(url), timeout=40)
             response.raise_for_status()
             payload = response.json()
             if payload.get("code") != 200:
                 raise ApiError(f"{path}: {payload}")
             return payload
         except (requests.RequestException, ValueError, ApiError) as exc:
+            response = getattr(exc, "response", None)
+            forbidden = isinstance(exc, requests.HTTPError) and response is not None and response.status_code == 403
+            if forbidden:
+                LOCAL.signing_session = None
             if attempt == 3:
-                if isinstance(exc, requests.HTTPError) and exc.response is not None and exc.response.status_code == 403:
+                if forbidden:
                     raise ApiForbidden(f"Cannot read {path}: {exc}") from exc
                 raise ApiError(f"Cannot read {path}: {exc}") from exc
             time.sleep(2 ** attempt)

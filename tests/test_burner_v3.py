@@ -3,6 +3,10 @@ from copy import deepcopy
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import Mock, patch
+import base64
+import hashlib
+import hmac
+import struct
 
 import requests
 
@@ -77,9 +81,39 @@ class CatalogTests(unittest.TestCase):
 
 
 class ApiTests(unittest.TestCase):
+    def setUp(self):
+        updater.LOCAL.__dict__.clear()
+
+    def test_signing_headers_match_webburner_protocol(self):
+        key = bytes(range(32))
+        current = {
+            "sessionId": "abcdefghijklmnopqrstuvwxyz",
+            "key": key,
+            "serverTime": 123456,
+            "receivedAt": 10,
+            "expiresAt": 999999,
+        }
+        nonce_bytes = b"x" * 16
+        nonce = base64.urlsafe_b64encode(nonce_bytes).rstrip(b"=").decode()
+        fields = (
+            "1", "webburner", current["sessionId"], "GET", "/api/v1/devices",
+            "", "", updater.EMPTY_SHA256, updater.EMPTY_SHA256, "CN", "",
+            "124456", nonce,
+        )
+        message = b"".join(struct.pack(">I", len(value)) + value.encode() for value in fields)
+        expected = base64.urlsafe_b64encode(
+            hmac.new(key, message, hashlib.sha256).digest()
+        ).rstrip(b"=").decode()
+        with patch.object(updater, "signing_session", return_value=current), \
+             patch.object(updater.time, "monotonic", return_value=11), \
+             patch.object(updater.os, "urandom", return_value=nonce_bytes):
+            headers = updater.signing_headers(updater.API + "/devices")
+        self.assertEqual(headers["X-WB-Signature"], expected)
+
     @patch.object(updater.time, "sleep")
     @patch.object(updater, "session")
-    def test_api_forbidden_is_distinguished_from_other_http_errors(self, session, sleep):
+    @patch.object(updater, "signing_headers", return_value={})
+    def test_api_forbidden_is_distinguished_from_other_http_errors(self, sign, session, sleep):
         response = Mock(status_code=403)
         response.raise_for_status.side_effect = requests.HTTPError(response=response)
         session.return_value.get.return_value = response
