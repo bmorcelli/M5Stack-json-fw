@@ -47,6 +47,7 @@ Opções:
 - `--force-download-all`: ignora checkpoints e análises anteriores; não apaga os catálogos antes da coleta.
 - `--from-snapshot`: regenera v2 usando o snapshot v3 salvo, sem consultar a API de catálogo.
 - `--skip-analysis`: preserva análises anteriores e adia a análise dos binários novos.
+- `--allow-api-forbidden`: se a API retornar HTTP 403, mantém os catálogos existentes e continua sem atualizar o M5Burner. Usado pelo workflow para permitir as outras atualizações.
 - `--max-workers N`: concorrência da coleta e da análise (padrão 8).
 
 Checkpoints em `.cache/` são ignorados pelo Git e permitem retomar uma coleta
