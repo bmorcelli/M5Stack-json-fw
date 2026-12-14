@@ -12953,6 +12953,62 @@
         "fid": "CFWUIJNJ47ME6CHPUAEMDCJIA5HLOG4L",
         "versions": [
             {
+                "version": "beta_113",
+                "published_at": "2026-12-14",
+                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_113/wadamesh-tdeck-merged.bin",
+                "Fs": 3949296,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 3883760,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-deck",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 3883760,
+                        "partition_size": 4063232,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 4063232,
+                            "source_offset": 65536,
+                            "copy_size": 3883760,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 3538944,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-14T18:23:47Z",
+                        "etag": "\"0x8DF5A0DCBEC410D\"",
+                        "last_modified": "Mon, 14 Dec 2026 18:12:21 GMT"
+                    }
+                }
+            },
+            {
                 "version": "beta_112",
                 "published_at": "2026-12-07",
                 "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_112/wadamesh-tdeck-merged.bin",
@@ -13453,62 +13509,6 @@
                         "analyzed_at": "2026-11-14T16:08:07Z",
                         "etag": "\"0x8DF426950F4A606\"",
                         "last_modified": "Sat, 14 Nov 2026 16:07:00 GMT"
-                    }
-                }
-            },
-            {
-                "version": "beta_103",
-                "published_at": "2026-11-11",
-                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_103/wadamesh-tdeck-merged.bin",
-                "Fs": 3843040,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 3777504,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "t-deck",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 3777504,
-                        "partition_size": 4063232,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 4063232,
-                            "source_offset": 65536,
-                            "copy_size": 3777504,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "spiffs",
-                            "label": "spiffs",
-                            "role": "spiffs",
-                            "size": 3538944,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-11-11T18:23:27Z",
-                        "etag": "\"0x8DF402027D00CF1\"",
-                        "last_modified": "Wed, 11 Nov 2026 18:18:16 GMT"
                     }
                 }
             }
