@@ -9760,7 +9760,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/isonimus/adversary",
-    "download": 388,
+    "download": 389,
     "versions": [
       {
         "version": "v0.2.0",
@@ -12005,7 +12005,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 634,
+    "download": 635,
     "versions": [
       {
         "version": "v0.1.1",
@@ -12846,7 +12846,7 @@
     ],
     "author": "TriuneMortal",
     "github": "",
-    "download": 242,
+    "download": 243,
     "versions": [
       {
         "version": "1.1",
@@ -13618,6 +13618,154 @@
             "analyzed_at": "2026-12-04T07:01:35Z",
             "etag": "\"F4390464A3213FE926442D0508B0866A\"",
             "last_modified": "Thu, 03 Dec 2026 13:04:25 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "1897200000000003028:cardputer",
+    "fid": "1897200000000003028",
+    "name": "Ardugurl: an Arduboy Emulator",
+    "description": "**Ardugurl: an Arduboy emulator**\n\nPlay Arduboy and Arduboy FX games on your Cardputer or T-Deck. Load a game from the SD card, pick it from the menu, play.\n\n**Getting started**\n1. Put your games on the SD card: `.hex` files, or an FX flash image (`.bin`).\n2. Launch Ardugurl and press Enter to load a game.\n3. The first time you open an FX `.bin` it scans the file (about 40 seconds) and saves an index (`.fxi`) next to it. After that it opens instantly.\nNote: `.arduboy` files are not supported.\n\n**What's new:** a completely rewritten, exact engine. About 96% of the catalog runs at full speed, timing is accurate (no more fast or stretched games), sound is much improved, FX games stream smoothly from the SD card, and tilt control is available.\n\n**Controls**\n- D-pad: E (up), A (left), S (down), D (right), or the arrow keys\n- Button A: M. Button B: N or Space\n- L: back to the menu. P: pause. H: help. 0: screenshot to SD\n- 1: cycle scale (fit to width, integer, stretch, original)\n- 2 to 6: slow the virtual CPU if a game misbehaves\n- 7: tilt control on/off\n- 8: grayscale mode (none, undithered, true grayscale: use it if a grayscale game flickers)\n- O: sound on/off. V: audio source (try it if a game sounds off)\n\n**External controls:** open the system dialog with fn+space for GPIO buttons or m5 joystick. Type mappings like `g1:m, g2:n` (GPIO 1 = A, GPIO 2 = B) or `Up:e, Down:s, Click:m`.\n\n**Not supported yet:** saving and multiplayer.\n\nPlaying on a small keyboard is hard work. If you like a game, support the original Arduboy and get one!\n\nContact: databoz@proton.me",
+    "cover": "https://m5burner-cdn.m5stack.com/cover/2c7e1e47fffb8243e5fb009e8aedddd3.jpg",
+    "category": "cardputer",
+    "tags": [
+      "Games"
+    ],
+    "author": "pyreht",
+    "github": "https://github.com/tabozen/UcPlayground/tree/main/Cardputer%20test%20firmwares",
+    "download": 207,
+    "versions": [
+      {
+        "version": "0.6",
+        "version_id": "2133319265632514050",
+        "published_at": "2026-12-17",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/419391/1897200000000003028/2133319265632514050/bin/2133319265632514051.bin",
+        "Fs": 1587008,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1521472,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1521472,
+            "partition_size": 6684672,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6684672,
+              "source_offset": 65536,
+              "copy_size": 1521472,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1638400,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-16T22:09:35Z",
+            "etag": "\"BE9B6C8D7F00B044D6B552D4FEF2D752\"",
+            "last_modified": "Wed, 16 Dec 2026 21:52:03 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "1897200000000003028:cardputer-adv",
+    "fid": "1897200000000003028",
+    "name": "Ardugurl: an Arduboy Emulator",
+    "description": "**Ardugurl: an Arduboy emulator**\n\nPlay Arduboy and Arduboy FX games on your Cardputer or T-Deck. Load a game from the SD card, pick it from the menu, play.\n\n**Getting started**\n1. Put your games on the SD card: `.hex` files, or an FX flash image (`.bin`).\n2. Launch Ardugurl and press Enter to load a game.\n3. The first time you open an FX `.bin` it scans the file (about 40 seconds) and saves an index (`.fxi`) next to it. After that it opens instantly.\nNote: `.arduboy` files are not supported.\n\n**What's new:** a completely rewritten, exact engine. About 96% of the catalog runs at full speed, timing is accurate (no more fast or stretched games), sound is much improved, FX games stream smoothly from the SD card, and tilt control is available.\n\n**Controls**\n- D-pad: E (up), A (left), S (down), D (right), or the arrow keys\n- Button A: M. Button B: N or Space\n- L: back to the menu. P: pause. H: help. 0: screenshot to SD\n- 1: cycle scale (fit to width, integer, stretch, original)\n- 2 to 6: slow the virtual CPU if a game misbehaves\n- 7: tilt control on/off\n- 8: grayscale mode (none, undithered, true grayscale: use it if a grayscale game flickers)\n- O: sound on/off. V: audio source (try it if a game sounds off)\n\n**External controls:** open the system dialog with fn+space for GPIO buttons or m5 joystick. Type mappings like `g1:m, g2:n` (GPIO 1 = A, GPIO 2 = B) or `Up:e, Down:s, Click:m`.\n\n**Not supported yet:** saving and multiplayer.\n\nPlaying on a small keyboard is hard work. If you like a game, support the original Arduboy and get one!\n\nContact: databoz@proton.me",
+    "cover": "https://m5burner-cdn.m5stack.com/cover/2c7e1e47fffb8243e5fb009e8aedddd3.jpg",
+    "category": "cardputer-adv",
+    "tags": [
+      "Games"
+    ],
+    "author": "pyreht",
+    "github": "https://github.com/tabozen/UcPlayground/tree/main/Cardputer%20test%20firmwares",
+    "download": 207,
+    "versions": [
+      {
+        "version": "0.6",
+        "version_id": "2133319265632514050",
+        "published_at": "2026-12-17",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/419391/1897200000000003028/2133319265632514050/bin/2133319265632514051.bin",
+        "Fs": 1587008,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1521472,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1521472,
+            "partition_size": 6684672,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6684672,
+              "source_offset": 65536,
+              "copy_size": 1521472,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1638400,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-16T22:09:35Z",
+            "etag": "\"BE9B6C8D7F00B044D6B552D4FEF2D752\"",
+            "last_modified": "Wed, 16 Dec 2026 21:52:03 GMT"
           }
         }
       }
@@ -25521,7 +25669,7 @@
     ],
     "author": "aliense44",
     "github": "https://github.com/aliense44/firmware/tree/fix/protopirate-keeloq-dtm-neo",
-    "download": 1923,
+    "download": 1924,
     "versions": [
       {
         "version": "V2 (based on newest Bruce 1.14)",
@@ -27423,7 +27571,7 @@
     ],
     "author": "ananas8867",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 472,
+    "download": 473,
     "versions": [
       {
         "version": "1.15",
@@ -37846,7 +37994,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95299,
+    "download": 95300,
     "versions": [
       {
         "version": "1.16",
@@ -37923,7 +38071,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95299,
+    "download": 95300,
     "versions": [
       {
         "version": "1.16",
@@ -49078,7 +49226,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardpunk-Launcher",
-    "download": 89,
+    "download": 90,
     "versions": [
       {
         "version": "v1.0.0",
@@ -49187,7 +49335,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardpunk-Launcher",
-    "download": 89,
+    "download": 90,
     "versions": [
       {
         "version": "v1.0.0",
@@ -53766,7 +53914,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 19429,
+    "download": 19430,
     "versions": [
       {
         "version": "v0.1",
@@ -57560,7 +57708,7 @@
     ],
     "author": "V3r0xX",
     "github": "https://github.com/V3r0xXxl/S3Notes",
-    "download": 59,
+    "download": 60,
     "versions": [
       {
         "version": "3.1.0",
@@ -64728,7 +64876,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1397,
+    "download": 1399,
     "versions": [
       {
         "version": "1.0.1",
@@ -65032,7 +65180,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1397,
+    "download": 1399,
     "versions": [
       {
         "version": "1.0.1",
@@ -65336,7 +65484,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 543,
+    "download": 545,
     "versions": [
       {
         "version": "1.0.1",
@@ -66286,7 +66434,7 @@
     ],
     "author": "p4ws1tr0n",
     "github": "https://github.com/hey-its-brian/tab5-cyberdeck",
-    "download": 224,
+    "download": 225,
     "versions": [
       {
         "version": "1.2",
@@ -68290,6 +68438,63 @@
             "analyzed_at": "2026-07-28T21:28:42Z",
             "etag": "\"CC0E004FA4E0AF31CCEA7A5623927119\"",
             "last_modified": "Wed, 14 Jan 2026 00:18:00 GMT"
+          }
+        }
+      },
+      {
+        "version": "0.02-0.6",
+        "version_id": "2133319880819470337",
+        "published_at": "2026-12-17",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/419391/1897200000000002022/2133319880819470337/bin/2133319880819470338.bin",
+        "Fs": 1171728,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1106192,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1106192,
+            "partition_size": 6684672,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6684672,
+              "source_offset": 65536,
+              "copy_size": 1106192,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1638400,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-16T22:09:35Z",
+            "etag": "\"5D5AA9899EC2C2E26410D8C0CF3C77D4\"",
+            "last_modified": "Wed, 16 Dec 2026 21:54:29 GMT"
           }
         }
       }
@@ -73443,6 +73648,63 @@
             "last_modified": "Tue, 20 Oct 2026 08:49:28 GMT"
           }
         }
+      },
+      {
+        "version": "0.6",
+        "version_id": "2133319128659128322",
+        "published_at": "2026-12-17",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/419391/1897200000000000075/2133319128659128322/bin/2133319128659128323.bin",
+        "Fs": 1986304,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1920768,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1920768,
+            "partition_size": 6684672,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6684672,
+              "source_offset": 65536,
+              "copy_size": 1920768,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1638400,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-16T22:09:35Z",
+            "etag": "\"F3E8AA216A4B2522675E6FEFBE869A28\"",
+            "last_modified": "Wed, 16 Dec 2026 21:51:30 GMT"
+          }
+        }
       }
     ],
     "esp": "s3"
@@ -75933,7 +76195,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project",
-    "download": 2705,
+    "download": 2706,
     "versions": [
       {
         "version": "v1.5.1-beta",
@@ -77540,7 +77802,7 @@
     ],
     "author": "jeddo21699",
     "github": "",
-    "download": 6964,
+    "download": 6965,
     "versions": [
       {
         "version": "1.0",
@@ -79246,7 +79508,7 @@
     ],
     "author": "Zeloksa",
     "github": "https://github.com/Zeloksa/Cardputer-Flashlight-ADV",
-    "download": 699,
+    "download": 700,
     "versions": [
       {
         "version": "V1.1 (16.04.2026)",
@@ -79608,7 +79870,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 718,
+    "download": 719,
     "versions": [
       {
         "version": "v1.16",
@@ -80245,7 +80507,7 @@
     ],
     "author": "sekibi",
     "github": "",
-    "download": 787,
+    "download": 789,
     "versions": [
       {
         "version": "1.0.0",
@@ -103509,7 +103771,7 @@
     ],
     "author": "fbiego",
     "github": "https://github.com/fbiego/lumi5",
-    "download": 85,
+    "download": 86,
     "versions": [
       {
         "version": "1.1.1",
@@ -112107,7 +112369,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 108457,
+    "download": 108466,
     "versions": [
       {
         "version": "2.4.10",
@@ -112622,7 +112884,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 108457,
+    "download": 108466,
     "versions": [
       {
         "version": "2.4.10",
@@ -116830,7 +117092,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/Launcher",
-    "download": 56,
+    "download": 57,
     "versions": [
       {
         "version": "2.9.1",
@@ -118508,7 +118770,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/Launcher",
-    "download": 3299,
+    "download": 3300,
     "versions": [
       {
         "version": "2.7.1",
@@ -132110,7 +132372,7 @@
     ],
     "author": "James Martini",
     "github": "https://github.com/TheJamesMartini/Martini-Wardrive-ESP",
-    "download": 5,
+    "download": 6,
     "versions": [
       {
         "version": "1.7.12-martini",
@@ -132173,7 +132435,7 @@
     ],
     "author": "James Martini",
     "github": "https://github.com/TheJamesMartini/Martini-Wardrive-ESP",
-    "download": 5,
+    "download": 6,
     "versions": [
       {
         "version": "1.7.12-martini",
@@ -135613,7 +135875,7 @@
     ],
     "author": "korrie",
     "github": "https://github.com/Korrie71/meshwatch",
-    "download": 153,
+    "download": 154,
     "versions": [
       {
         "version": "2.0",
@@ -139684,7 +139946,7 @@
     ],
     "author": "shimaper",
     "github": "https://github.com/sourcels/Mini-Mp3Player_Cardputer-Adv",
-    "download": 2204,
+    "download": 2205,
     "versions": [
       {
         "version": "1.0.0",
@@ -142576,7 +142838,7 @@
     ],
     "author": "Xaine",
     "github": "",
-    "download": 37,
+    "download": 38,
     "versions": [
       {
         "version": "0.1",
@@ -143193,7 +143455,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 165,
+    "download": 166,
     "versions": [
       {
         "version": "v999.0.0",
@@ -143419,7 +143681,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 251,
+    "download": 252,
     "versions": [
       {
         "version": "v999.0.0",
@@ -146625,7 +146887,7 @@
     "fid": "1897200000000001348",
     "name": "NNOs - NoName Operating System",
     "description": "**Updated**\nAdded usb audio support (fn + o modal) / Barely tested, needs a powered hub afaik.\n\nSignificant rework:\n- Runs on hybrid arduino3/espidf\n- New logging system wired to fn + d, configured via fn+g\n- SndRec32 can open pls file exclusively containing web radios links (mp3, 128kbps only), display a menu and hopefully play them correctly\n- ImageViewer received png and jpg performance enhancement and bugfix\n- DosEdit is more stable and capable\n- Added Micropython (with capability to run .py files you would have created with DosEdit for example) and a REPL. Super experimental though.\n- Added a MicroCLI to run some orphaned commands not found in apps\n- Greatly enhanced IRCamera app for Thermal module (mlx90640)\n- CardKB2 and ble keyboard support via dedicated apps\n- STOrk app (mimic a stork toy that distord voice) buggy app nonetheless\n- Latest Ardugurl BUT without IRAM_ATTR so lower performance than standalone (by design)\n- few more modals, driver improvements etc... \n\nA snappy, all-in-one OS suite packing 20+ apps for your Cardputer!\nPlay Ardugurl and Chip8, or use DosEdit, SndRec32, Canary, and a REPL Calc.\nFeatures advanced keyboard modes and global Fn-shortcuts.\nFull disclosure: rushed release! Expect bugs, crashes, and weird UI quirks :) (use Esc, left arrow, del or reset if stuck !)\nSD card heavily required. Download it, break it, and kindly report the bugs!\n\nAcknowledgments:\nMassive thanks to the developers of the libraries that make this possible (among others): M5Unified & M5Cardputer, ggwave (for data over sound), minimp3 (by lieff), JPEGDEC/PNGdec (by bitbank2), FastLED, and NimBLE-Arduino.\n\nTL;DR:\nNNOs (NoName Operating System) is a fast, all-in-one suite that turns your Cardputer into a proper pocket Swiss Army knife. I got tired of flashing different apps every time I needed a specific tool, so I packed over 20 of them into one highly responsive build.\n\nI rushed this release (feel free to ask why). The experience isn't fully unified yet, the UI might jump around a bit depending on the app, and there are absolutely some crashes hiding in there. I still have to debug and polish things, but it's surprisingly usable. Don't depend on it for life-support, and kindly report bugs!\n\u2328\ufe0f Advanced Keyboard Modes & Global Shortcuts\n\nBecause diving into menus is slow, I've hardcoded global shortcuts and custom keyboard layers directly into the driver. You can use these anywhere in the OS.\n\nGlobal Fn-Shortcuts (Hold Fn + Key):\n\n    w: WiFi Modal\n\n    z: BLE Modal\n\n    y: Battery Modal\n\n    k: Clock Modal\n\n    l: LED Modal\n\n    u: USB Modal\n\n    j: Joystick Modal\n\n    b: GPIO Button Modal\n\n    d: Diagnostic Modal\n\n    c: Cycle Display\n\n    s: Silent Screenshot (Saves directly to SD)\n\n    - / =: Volume Down / Volume Up\n\nHardware Sleep:\n\n    G0 Button (Side): Press at any time to drop into instant light-sleep and save battery. Press any key to wake back up instantly.\n\nKeyboard Modes (Tap modifiers to lock layers):\n\n    Caps Lock: Double-tap Shift\n\n    Fn Lock: Double-tap Fn\n\n    Sticky Fn: Single-tap Opt. The very next key you press will use the Fn layer, then it auto-reverts to normal.\n\n    Strict Navigation: Double-tap Alt. Maps the right-side symbol keys (;, ., ,, /) into a one-handed directional pad.\n\n\n\ud83d\udee0\ufe0f App Survival Guide\n\nSince some of these apps have custom controls, here is a quick guide on how to actually use them:\n\nCardputer Canary (Network Monitor)\nA powerful uptime and status monitor. It loads a CSV file from your SD card. Your CSV needs at least an Alias and a Target, but can also specify Type (PING, HTTP, HTTPS, DNS), Payload, Headers, and Interval.\n\n    Press m to toggle between the dense Matrix view and the detailed List view.\n\n    Shows active UP/DOWN/WARN status and ping response times.\nExample file:\nAlias,Target,Type,Payload,Headers,Interval\nROUTER,192.168.1.1,PING,,,60\nGOOGLE,google.com,PING,,,300\nMY-SITE,example.com,HTTP,Example Domain,User-Agent:Cardputer/1.0,300\nDNS-TEST,one.one.one.one,DNS,1.0.0.1,,60\nBAD-URL,nonexistent.test,HTTP,,,60\nHIGH-LAT,8.8.8.8,PING,,,5\n\nSndRec32 (WinAudio)\nA classic sound recorder.\n\n    Use keys 3, 4, 5, 6, 7 to activate the top UI buttons (Seek Back, Seek Fwd, Play/Pause, Stop, Record).\n\n    Press l to load a new file.\n\n    It records 16-bit 8000Hz WAVs to a folder called sd:/Esprec32/. Stop playback to be able to record. It also plays MP3s.\n\nREPL Calculator\nA Read-Eval-Print-Loop calculator. Type an expression and press Enter.\n\n    Supports variables (x = 5 + pi), hex conversions (toHex(255)), and math functions (sin(), sqrt(), f2c()).\n\n    Holds your last result in the variable ans.\n\n    Type help to see all available commands.\n\nDosEdit\nA text editor paying tribute to the MS-DOS days. Type your text normally.\n\n    Press the MENU (or ESC) key to jump focus to the top menu bar where you can Save, Open, or Copy/Paste lines.\n\n    Use arrow keys to navigate the dropdowns.\n\nIcon Editor\nPixel art on the go.\n\n    Use the arrow keys to move the cursor, and Enter to toggle pixels.\n\n    Hit the MENU key to open the options to Save/Load BMPs, or export your drawing directly into a C++ byte array in sd:/icons/icon_code.txt.\n\nCarlendar\nAn offline calendar viewer. Put a calendar.ics file on your SD root and let it parse the events.\n\n    Use [ and ] to navigate backward and forward between months or days.\n\n    Press t to jump back to today.\n\n    Press j to jump to a specific date (YYYY-MM-DD), or s to text-search your events.\n\nImage Viewer\nOpen a .jpg, .png, or .bmp via the file selector.\n\n    Once the image is open, use the Left and Right arrow keys to instantly cycle through all other images in that same folder.\n\n    Press Up to open the file selector again.\n\nIR Camera\n(Requires the MLX90640 unit).\n\n    Press Enter to cycle through the temperature scales (Human, Fridge, Full range).\n\n    Press Right (Forward) to toggle fullscreen mode.\n\nContact: databoz@proton.me (feedback, hate mail, and bug reports welcome!)",
-    "cover": "https://m5burner-cdn.m5stack.com/cover/01cad3e2903e07d6c4299e9ab50a6915.png",
+    "cover": "https://m5burner-cdn.m5stack.com/community/419391/1897200000000001348/2133318908672077825/cover/2133318908672077827.png",
     "category": "cardputer",
     "tags": [
       "UI & Launcher",
@@ -146691,6 +146953,63 @@
             "analyzed_at": "2026-08-01T00:14:56Z",
             "etag": "\"13FA5C03288099219824C4880A4C168F\"",
             "last_modified": "Fri, 31 Jul 2026 23:59:39 GMT"
+          }
+        }
+      },
+      {
+        "version": "0.6",
+        "version_id": "2133318908672077825",
+        "published_at": "2026-12-17",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/419391/1897200000000001348/2133318908672077825/bin/2133318908672077826.bin",
+        "Fs": 4311152,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 4245616,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 4245616,
+            "partition_size": 6684672,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6684672,
+              "source_offset": 65536,
+              "copy_size": 4245616,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1638400,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-16T22:09:35Z",
+            "etag": "\"EB95E2F3398A48F524BC58B5D7F35E0A\"",
+            "last_modified": "Wed, 16 Dec 2026 21:50:38 GMT"
           }
         }
       }
@@ -148361,7 +148680,7 @@
     ],
     "author": "Profynn58",
     "github": "",
-    "download": 868,
+    "download": 869,
     "versions": [
       {
         "version": "The Latest",
@@ -150247,7 +150566,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 875,
+    "download": 877,
     "versions": [
       {
         "version": "v0.7.3",
@@ -150493,7 +150812,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 875,
+    "download": 877,
     "versions": [
       {
         "version": "v0.7.3",
@@ -151685,7 +152004,7 @@
     ],
     "author": "EvilAngel91",
     "github": "https://github.com/BruceDevices/firmware/releases",
-    "download": 1458,
+    "download": 1459,
     "versions": [
       {
         "version": "1.14",
@@ -159165,7 +159484,7 @@
     ],
     "author": "kawacci",
     "github": "",
-    "download": 79,
+    "download": 80,
     "versions": [
       {
         "version": "Factory_Code",
@@ -160948,7 +161267,7 @@
     ],
     "author": "fbiego",
     "github": "https://github.com/fbiego/paper-s3-epub",
-    "download": 13,
+    "download": 14,
     "versions": [
       {
         "version": "v1.0.0",
@@ -162744,7 +163063,7 @@
     ],
     "author": "RogueOps",
     "github": "https://github.com/M5RogueOps/Periscope-OS",
-    "download": 432,
+    "download": 433,
     "versions": [
       {
         "version": "V1.2",
@@ -169245,7 +169564,7 @@
     ],
     "author": "EnemyofGLaDOS",
     "github": "https://github.com/EnemyofGLaDOS/PulseOS.git",
-    "download": 1642,
+    "download": 1643,
     "versions": [
       {
         "version": "1.4",
@@ -169323,7 +169642,7 @@
     ],
     "author": "pitkadev",
     "github": "https://github.com/pitkadev/pult",
-    "download": 17,
+    "download": 18,
     "versions": [
       {
         "version": "1.0.0",
@@ -169386,7 +169705,7 @@
     ],
     "author": "pitkadev",
     "github": "https://github.com/pitkadev/pult",
-    "download": 17,
+    "download": 18,
     "versions": [
       {
         "version": "1.0.0",
@@ -169834,7 +170153,7 @@
     ],
     "author": "pitkadev",
     "github": "https://github.com/pitkadev/pusk",
-    "download": 23,
+    "download": 25,
     "versions": [
       {
         "version": "1.0.0",
@@ -169908,7 +170227,7 @@
     ],
     "author": "pitkadev",
     "github": "https://github.com/pitkadev/pusk",
-    "download": 23,
+    "download": 25,
     "versions": [
       {
         "version": "1.0.0",
@@ -171579,6 +171898,63 @@
             "analyzed_at": "2026-07-28T21:30:29Z",
             "etag": "\"553CB1C0CBFA100381586B4AEDB1285C\"",
             "last_modified": "Wed, 28 Jan 2026 22:24:31 GMT"
+          }
+        }
+      },
+      {
+        "version": "1.5-0.6",
+        "version_id": "2133319587499208706",
+        "published_at": "2026-12-17",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/419391/1897200000000000690/2133319587499208706/bin/2133319587499208707.bin",
+        "Fs": 1187040,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1121504,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1121504,
+            "partition_size": 6684672,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6684672,
+              "source_offset": 65536,
+              "copy_size": 1121504,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1638400,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-16T22:09:35Z",
+            "etag": "\"ADCBCAEDC8E09B4A48F3836392C774B1\"",
+            "last_modified": "Wed, 16 Dec 2026 21:53:19 GMT"
           }
         }
       }
@@ -175314,7 +175690,7 @@
     ],
     "author": "leonidtsk",
     "github": "",
-    "download": 235,
+    "download": 236,
     "versions": [
       {
         "version": "0.5.0 (Beta)",
@@ -176839,7 +177215,7 @@
     ],
     "author": "FC88A",
     "github": "",
-    "download": 56,
+    "download": 57,
     "versions": [
       {
         "version": "0.1 (worked)",
@@ -177087,7 +177463,7 @@
     ],
     "author": "h3llawts",
     "github": "https://github.com/H3llawts/S8N-Synth-CoreS3",
-    "download": 21,
+    "download": 22,
     "versions": [
       {
         "version": "1.0.0",
@@ -191274,7 +191650,7 @@
     ],
     "author": "hebian",
     "github": "",
-    "download": 5,
+    "download": 6,
     "versions": [
       {
         "version": "1.1.0",
@@ -196883,7 +197259,7 @@
     ],
     "author": "ADdev",
     "github": "",
-    "download": 26,
+    "download": 27,
     "versions": [
       {
         "version": "v.1.10",
@@ -197761,7 +198137,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 3790,
+    "download": 3791,
     "versions": [
       {
         "version": "v2.1.0",
@@ -201837,7 +202213,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/espressif/esp-hosted-mcu",
-    "download": 1626,
+    "download": 1627,
     "versions": [
       {
         "version": "v1.4.1",
@@ -203944,7 +204320,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 4730,
+    "download": 4731,
     "versions": [
       {
         "version": "v0.1",
@@ -205438,7 +205814,7 @@
     ],
     "author": "Belekos",
     "github": "https://github.com/Belekos/Tab5OS",
-    "download": 142,
+    "download": 143,
     "versions": [
       {
         "version": "0.8.53",
@@ -205519,7 +205895,7 @@
     ],
     "author": "zhaoker",
     "github": "https://github.com/zhaoker/M5stack_Tab5_AIO_box",
-    "download": 534,
+    "download": 535,
     "versions": [
       {
         "version": "2026.0623",
@@ -207038,7 +207414,7 @@
     ],
     "author": "sheepxu",
     "github": "https://github.com/sheepxux/Taskhub-for-StickS3",
-    "download": 277,
+    "download": 278,
     "versions": [
       {
         "version": "v2.0.2",
@@ -269490,7 +269866,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 36813,
+    "download": 36814,
     "versions": [
       {
         "version": "Alpha-29-4MB",
@@ -276882,7 +277258,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 26071,
+    "download": 26072,
     "versions": [
       {
         "version": "Alpha-29",
@@ -314259,7 +314635,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 540,
+    "download": 542,
     "versions": [
       {
         "version": "v2.3.9",
@@ -318893,7 +319269,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 351,
+    "download": 352,
     "versions": [
       {
         "version": "v2.4.5",
@@ -341132,7 +341508,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 66680,
+    "download": 66681,
     "versions": [
       {
         "version": "Alpha-29",
@@ -401603,7 +401979,7 @@
     ],
     "author": "geo_tp",
     "github": "https://github.com/geo-tp/Ultimate-Remote",
-    "download": 36910,
+    "download": 36911,
     "versions": [
       {
         "version": "1.0",
@@ -404554,7 +404930,7 @@
     ],
     "author": "sekibi",
     "github": "https://github.com/DarkFlippers/unleashed-firmware",
-    "download": 332,
+    "download": 333,
     "versions": [
       {
         "version": "1.0.0",
@@ -406714,7 +407090,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 196,
+    "download": 198,
     "versions": [
       {
         "version": "v1.0",
@@ -406790,7 +407166,7 @@
     ],
     "author": "Gunanake",
     "github": "",
-    "download": 100,
+    "download": 101,
     "versions": [
       {
         "version": "1.0",
@@ -407081,7 +407457,7 @@
     ],
     "author": "rafael5050",
     "github": "",
-    "download": 415,
+    "download": 416,
     "versions": [
       {
         "version": "1.2.0",
@@ -407228,7 +407604,7 @@
     ],
     "author": "pinoyunknown",
     "github": "https://github.com/PinoyUnknown/WebRadio-Firmware",
-    "download": 118,
+    "download": 119,
     "versions": [
       {
         "version": "1.0.2",
@@ -407305,7 +407681,7 @@
     ],
     "author": "pinoyunknown",
     "github": "https://github.com/PinoyUnknown/WebRadio-Firmware",
-    "download": 118,
+    "download": 119,
     "versions": [
       {
         "version": "1.0.2",
@@ -407382,7 +407758,7 @@
     ],
     "author": "pinoyunknown",
     "github": "https://github.com/PinoyUnknown/WebRadio-Firmware",
-    "download": 118,
+    "download": 119,
     "versions": [
       {
         "version": "1.0.2",
@@ -407459,7 +407835,7 @@
     ],
     "author": "pinoyunknown",
     "github": "https://github.com/PinoyUnknown/WebRadio-Firmware",
-    "download": 118,
+    "download": 119,
     "versions": [
       {
         "version": "1.0.2",
@@ -407536,7 +407912,7 @@
     ],
     "author": "pinoyunknown",
     "github": "https://github.com/PinoyUnknown/WebRadio-Firmware",
-    "download": 118,
+    "download": 119,
     "versions": [
       {
         "version": "1.0.2",
@@ -408943,7 +409319,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/wifi-sapper",
-    "download": 259,
+    "download": 260,
     "versions": [
       {
         "version": "0.1.0",
@@ -409193,7 +409569,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/wifi-sapper",
-    "download": 259,
+    "download": 260,
     "versions": [
       {
         "version": "0.1.0",
@@ -415187,7 +415563,7 @@
     ],
     "author": "Coreymillia",
     "github": "https://github.com/Coreymillia/M5Cardputer-MP3-Audio-Visual-Portal-Hater",
-    "download": 1335,
+    "download": 1336,
     "versions": [
       {
         "version": "v6.0",
@@ -415809,7 +416185,7 @@
     ],
     "author": "hackazillarex",
     "github": "https://github.com/Hackazillarex/zillastick-s3",
-    "download": 310,
+    "download": 311,
     "versions": [
       {
         "version": "v1.0.0-beta",
@@ -427826,7 +428202,7 @@
     ],
     "author": "\u94f2\u5c4e\u5927\u5b98\u4eba",
     "github": "",
-    "download": 126,
+    "download": 127,
     "versions": [
       {
         "version": "v1.0",
@@ -436060,7 +436436,7 @@
     ],
     "author": "Arthubhub",
     "github": "https://github.com/arthubhub/meshcore-cardputer",
-    "download": 227,
+    "download": 228,
     "versions": [
       {
         "version": "cardputer-v0.8.",
@@ -436193,7 +436569,7 @@
     ],
     "author": "Arthubhub",
     "github": "https://github.com/arthubhub/meshcore-cardputer",
-    "download": 227,
+    "download": 228,
     "versions": [
       {
         "version": "cardputer-v0.8.",
@@ -440166,7 +440542,7 @@
     ],
     "author": "sl1ght",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 19,
+    "download": 20,
     "versions": [
       {
         "version": "v1",
@@ -448911,7 +449287,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18638,
+    "download": 18639,
     "versions": [
       {
         "version": "3.0.2",
@@ -449111,7 +449487,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18638,
+    "download": 18639,
     "versions": [
       {
         "version": "3.0.2",
@@ -449311,7 +449687,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18638,
+    "download": 18639,
     "versions": [
       {
         "version": "3.0.2",
@@ -449870,7 +450246,7 @@
     ],
     "author": "Hobby Support",
     "github": "https://github.com/ArtuRockPK/imuFishingGame",
-    "download": 101,
+    "download": 102,
     "versions": [
       {
         "version": "1.0.0",
