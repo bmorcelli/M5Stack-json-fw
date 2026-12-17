@@ -1512,6 +1512,73 @@
     "category": "CYD"
   },
   {
+    "name": "Cosmic Portal",
+    "author": "Coreymillia",
+    "description": "Captive art portal combined with a WiFi scanner. Has SD file transfer and a set-image or shuffle picture frame for your desktop. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/Cosmic-AP-CYD-WiFi-Scanner-Picture-Frame-SD-Transfer",
+    "versions": [
+      {
+        "version": "2USB",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-Cosmic.bin",
+        "Fs": 1399920,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1334384,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1334384,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1334384,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:48Z",
+            "etag": "\"0x8DF5C2D5DDAC834\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:22 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFWNY2NGQWDYPLQHJM4RZRMGUBWSCIIR",
+    "category": "CYD",
+    "esp": "32"
+  },
+  {
     "name": "ESP32 MFA Authenticator",
     "author": "AllanOricil",
     "versions": [
@@ -1575,6 +1642,196 @@
     "fid": "CFWW34YSQJ9P4JGPP2KKMAN34RYLOXHO",
     "esp": "32",
     "category": "CYD"
+  },
+  {
+    "name": "ESP32-CAM Viewer",
+    "author": "Coreymillia",
+    "description": "Live stream (10 second photo poll) from your ESP32-CAM to a Cheap Yellow Display. Requires separate ESP32-CAM hardware running its own firmware. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/CYD-ESP32-CAM",
+    "versions": [
+      {
+        "version": "2USB",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-ESP32CAM.bin",
+        "Fs": 1110160,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1044624,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1044624,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1044624,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:48Z",
+            "etag": "\"0x8DF5C2D5DC67F6D\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:22 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFWZINPQGNLZ27S2IEV77XSLA5GVOFAZ",
+    "category": "CYD",
+    "esp": "32"
+  },
+  {
+    "name": "Earthquake Detector",
+    "author": "Coreymillia",
+    "description": "Live USGS earthquake tracker for the Cheap Yellow Display. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/CYD-Live-USGS-Earthquake-Tracker",
+    "versions": [
+      {
+        "version": "2USB",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-Earthquake.bin",
+        "Fs": 1139296,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1073760,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1073760,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 1073760,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:48Z",
+            "etag": "\"0x8DF5C2D5DD23219\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:22 GMT"
+          }
+        }
+      },
+      {
+        "version": "2USB Inverted",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-Earthquake-inverted.bin",
+        "Fs": 1139296,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1073760,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1073760,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 1073760,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:48Z",
+            "etag": "\"0x8DF5C2D5E505E67\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:23 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFWAJXIM452NPLQQNJDA33WMFKKX7YN2",
+    "category": "CYD",
+    "esp": "32"
   },
   {
     "name": "Eiswolfs Flightradar",
@@ -2161,6 +2418,263 @@
     "lastCommit": "69ca700f9126111f0d60ab9e226540d0d3c60fe9",
     "esp": "32",
     "category": "CYD"
+  },
+  {
+    "name": "Flight Radar",
+    "author": "Coreymillia",
+    "description": "Flight data radar for the Cheap Yellow Display. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/Flight-CYD-ESP32-Radar",
+    "versions": [
+      {
+        "version": "2USB",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-Flight.bin",
+        "Fs": 1095600,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1030064,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1030064,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 1030064,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:48Z",
+            "etag": "\"0x8DF5C2D5E47DC69\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:23 GMT"
+          }
+        }
+      },
+      {
+        "version": "2USB Inverted",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-Flight-inverted.bin",
+        "Fs": 1095600,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1030064,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1030064,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 1030064,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:48Z",
+            "etag": "\"0x8DF5C2D5E4DA250\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:23 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFW473KVNLF4MQTK52V6O6LN4MWG34FT",
+    "category": "CYD",
+    "esp": "32"
+  },
+  {
+    "name": "Hacker News",
+    "author": "Coreymillia",
+    "description": "Hacker News top stories displayed on your Cheap Yellow Display. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/Hacker-News-Top-Stories-CYD",
+    "versions": [
+      {
+        "version": "2USB Inverted",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-HNTopStories-inverted.bin",
+        "Fs": 1088032,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1022496,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1022496,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 1022496,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:48Z",
+            "etag": "\"0x8DF5C2D5E712EEF\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:23 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFW6T5FPAG6THUEAFVDUCTCG5RMZY5ST",
+    "category": "CYD",
+    "esp": "32"
+  },
+  {
+    "name": "Joke Display",
+    "author": "Coreymillia",
+    "description": "Over 5,000 jokes/insults for your desktop. Hold BOOT to toggle auto scroll. JokeNet password is funny123, then open 192.168.4.1. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/esp32-2432s028-Joke-Insult-Desktop-Scroller",
+    "versions": [
+      {
+        "version": "2USB",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-Jokes.bin",
+        "Fs": 1198672,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1133136,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1133136,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1133136,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:48Z",
+            "etag": "\"0x8DF5C2D5E760B80\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:23 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFW6LPMIBCQGSWOYU5VP3UUMIZIL7U2Y",
+    "category": "CYD",
+    "esp": "32"
   },
   {
     "name": "Launcher",
@@ -5001,6 +5515,73 @@
     "category": "CYD"
   },
   {
+    "name": "Matrix Code Rain",
+    "author": "Coreymillia",
+    "description": "Matrix code rain engine with 113 effect variations for the Cheap Yellow Display. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/Matrix-Engine-101-Code-Rain-Effects-ESP32-2432S028",
+    "versions": [
+      {
+        "version": "2USB",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-Matrix.bin",
+        "Fs": 991248,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 925712,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 925712,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 925712,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:49Z",
+            "etag": "\"0x8DF5C2D5EC1EDD2\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:24 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFWEDBKIVL6QXTUZ57KAELJ3MK6ZVGJN",
+    "category": "CYD",
+    "esp": "32"
+  },
+  {
     "name": "NerdMiner",
     "author": "fr4nkfletcher",
     "versions": [
@@ -5102,6 +5683,319 @@
     "fid": "CFWDH90D7LSJB1WNZJTT95P5ZTM895D4",
     "esp": "32",
     "category": "CYD"
+  },
+  {
+    "name": "Pi-hole Monitor",
+    "author": "Coreymillia",
+    "description": "Cheap Yellow Display monitor for your Pi-hole with 5 modes: last 10 queries, stats, top blocked, top clients and 24h graph. Updated every 5 seconds. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/CYD-ESP32-Pi-hole-Monitor",
+    "versions": [
+      {
+        "version": "2USB",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-PiHole.bin",
+        "Fs": 1107888,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1042352,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1042352,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 1042352,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:49Z",
+            "etag": "\"0x8DF5C2D5F0513F7\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:24 GMT"
+          }
+        }
+      },
+      {
+        "version": "2USB Inverted",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-PiHole-inverted.bin",
+        "Fs": 960288,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 894752,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 894752,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 894752,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:49Z",
+            "etag": "\"0x8DF5C2D5F1B1B3A\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:24 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFWAPQDL36UOSLPMF5YMJPVCHVKEMY3T",
+    "category": "CYD",
+    "esp": "32"
+  },
+  {
+    "name": "PiAlert Monitor",
+    "author": "Coreymillia",
+    "description": "Receive data from your Pi Alert on the Cheap Yellow Display, with ESP32 self identify, ARP anomaly watch, WiFi/BLE scanner and Pi-hole data integration. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/CYD-ESP32-Pi-Alert-Monitor",
+    "versions": [
+      {
+        "version": "2USB",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-PiAlert.bin",
+        "Fs": 1002736,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 937200,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 937200,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 937200,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:49Z",
+            "etag": "\"0x8DF5C2D5EC2FE13\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:24 GMT"
+          }
+        }
+      },
+      {
+        "version": "2USB Inverted",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-PiAlert-inverted.bin",
+        "Fs": 1002768,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 937232,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 937232,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 937232,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:49Z",
+            "etag": "\"0x8DF5C2D5ED7A759\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:24 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFWWWE5JVY6LWH64EZ76VTAXZZRYV5MD",
+    "category": "CYD",
+    "esp": "32"
+  },
+  {
+    "name": "Sportsboard",
+    "author": "Coreymillia",
+    "description": "Live ESPN sports scoreboard: NFL, NBA, MLB, NHL, College Football and College Basketball. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/ESPN-CYD-ESP32-Live-Scoreboard",
+    "versions": [
+      {
+        "version": "2USB",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-SportsBoard.bin",
+        "Fs": 1072464,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1006928,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1006928,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 1006928,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:49Z",
+            "etag": "\"0x8DF5C2D5F727B37\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:25 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFWPOWLZSZLBK3K3DLNIEZZZTUQGO5M7",
+    "category": "CYD",
+    "esp": "32"
   },
   {
     "name": "Stream Deck",
@@ -6294,6 +7188,129 @@
     "category": "CYD"
   },
   {
+    "name": "WX Radar",
+    "author": "Coreymillia",
+    "description": "Live NEXRAD weather radar for the Cheap Yellow Display. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/NEXRAD-CYD-LiveRadar",
+    "versions": [
+      {
+        "version": "2USB",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-WXRadar.bin",
+        "Fs": 1160752,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1095216,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1095216,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 1095216,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:49Z",
+            "etag": "\"0x8DF5C2D5F9B590A\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:25 GMT"
+          }
+        }
+      },
+      {
+        "version": "2USB Inverted",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-WXRadar-inverted.bin",
+        "Fs": 1160784,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1095248,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1095248,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 1095248,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:49Z",
+            "etag": "\"0x8DF5C2D5FF107EF\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:26 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFWAERWLMFDFKYSKVRSBADEYOAMHHRT5",
+    "category": "CYD",
+    "esp": "32"
+  },
+  {
     "name": "Weather Grrl",
     "author": "konsumer",
     "github": "https://github.com/konsumer/weathergrrl",
@@ -6351,6 +7368,129 @@
     "fid": "CFWBCED21RT7VHINELVVPAVOIAYQN6F9",
     "esp": "32",
     "category": "CYD"
+  },
+  {
+    "name": "WiFi Scanner+ (CYDSentinel)",
+    "author": "Coreymillia",
+    "description": "Touchscreen WiFi/BLE scanner, probe sniffer, channel monitor, deauth detector and NOAA radar workspace for the Cheap Yellow Display. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/CYDSentinel",
+    "versions": [
+      {
+        "version": "2USB",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-WiFiScanner.bin",
+        "Fs": 1905152,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1839616,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1839616,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1839616,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:49Z",
+            "etag": "\"0x8DF5C2D5F5C6F09\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:25 GMT"
+          }
+        }
+      },
+      {
+        "version": "2USB Inverted",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-WiFiScanner-inverted.bin",
+        "Fs": 1685408,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1619872,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1619872,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1619872,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:49Z",
+            "etag": "\"0x8DF5C2D5F58F094\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:25 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFW5DD6TAV4XWO2FLY72MVII2GOX5N5G",
+    "category": "CYD",
+    "esp": "32"
   },
   {
     "name": "WiFi-Hash-Monster",
@@ -6457,6 +7597,140 @@
     "lastCommit": "f43ebb393954d0e54de46449f596737d2d66e8bd",
     "esp": "32",
     "category": "CYD"
+  },
+  {
+    "name": "Wikipedia Display",
+    "author": "Coreymillia",
+    "description": "Random Wikipedia article, joke, quote, or all 3 cycled on your Cheap Yellow Display. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/Wiki-CYD-ESP32-Desktop-Display",
+    "versions": [
+      {
+        "version": "2USB Inverted",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-Wiki-inverted.bin",
+        "Fs": 1081968,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1016432,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1016432,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 1016432,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:49Z",
+            "etag": "\"0x8DF5C2D5F7CA8F8\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:25 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFWZTKVQPDS6AWPTW7PN4GGUHAG2Q5CR",
+    "category": "CYD",
+    "esp": "32"
+  },
+  {
+    "name": "XScreen",
+    "author": "Coreymillia",
+    "description": "Vintage screensaver: conversion of 341 XScreenSaver effects to the Cheap Yellow Display. Some display labels may be mixed up: if a build flashes white, try the other version.",
+    "github": "https://github.com/Coreymillia/341-Xscreensaver-Esp32-24232028-",
+    "versions": [
+      {
+        "version": "2USB",
+        "published_at": "2026-12-17",
+        "file": "https://github.com/bmorcelli/M5Stack-json-fw/releases/download/firmware/Coreymillia-CYD2USB-XScreens.bin",
+        "Fs": 716672,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 651136,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cyd",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 651136,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 651136,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:49Z",
+            "etag": "\"0x8DF5C2D5FD81DBD\"",
+            "last_modified": "Thu, 17 Dec 2026 11:03:26 GMT"
+          }
+        }
+      }
+    ],
+    "fid": "CFWMSAZFY5XSCO3EHOLA6CYOQZRY4B7G",
+    "category": "CYD",
+    "esp": "32"
   },
   {
     "name": "Bruce",
@@ -91003,6 +92277,65 @@
     "fid": "CFWYK797B74KHYXSBFOBW3G62SCWEBSV",
     "esp": "s3",
     "category": "t-deck"
+  },
+  {
+    "name": "Phantom Mesh",
+    "author": "LilyGo-TDeck-Plus",
+    "description": "Ghost detector firmware for the LilyGo T-Deck Plus. Cameras, Mesh, Spectrums, Radar, 3-D, Waterfall, Audio, Haunt, Logs and Settings pages with see-through code-rain boxes, a rotating red/blue Body Cam police border, and Meshtastic + MeshCore messaging.",
+    "cover": "https://github.com/LilyGo-TDeck-Plus/Phantom-Mesh/releases/download/v77/phantom-mesh-cover.webp",
+    "github": "https://github.com/LilyGo-TDeck-Plus/Phantom-Mesh",
+    "fid": "CFW3EUKE66HVC562LL6IPNGDJNPPIQBB",
+    "versions": [
+      {
+        "version": "v77",
+        "published_at": "2026-12-08",
+        "file": "https://github.com/LilyGo-TDeck-Plus/Phantom-Mesh/releases/download/v77/phantom-mesh-v77-sd.bin",
+        "Fs": 1352768,
+        "nb": true,
+        "ao": 0,
+        "as": 1352768,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "app",
+          "target": "t-deck",
+          "app": {
+            "source_offset": 0,
+            "image_size": 1352768,
+            "partition_size": 1352768,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1352768,
+              "source_offset": 0,
+              "copy_size": 1352768,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "file_size",
+            "confidence": "partial",
+            "warnings": [
+              "No partition table found; manifest generated from file size and detected app offset."
+            ],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T11:11:48Z",
+            "etag": "\"0x8DF5513A5A6475C\"",
+            "last_modified": "Tue, 08 Dec 2026 10:11:38 GMT"
+          }
+        }
+      }
+    ],
+    "category": "t-deck",
+    "esp": "32"
   },
   {
     "name": "PocketSSH",

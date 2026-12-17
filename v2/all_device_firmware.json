@@ -467,7 +467,7 @@
     ],
     "author": "crackulator",
     "github": "",
-    "download": 15,
+    "download": 16,
     "versions": [
       {
         "version": "1.0",
@@ -9487,7 +9487,7 @@
     ],
     "author": "bomberman30",
     "github": "https://github.com/bomberman30/AdvanceOS-for-cardputer",
-    "download": 22616,
+    "download": 22617,
     "versions": [
       {
         "version": "1.5.4",
@@ -9623,7 +9623,7 @@
     ],
     "author": "bomberman30",
     "github": "https://github.com/bomberman30/AdvanceOS-for-cardputer",
-    "download": 22616,
+    "download": 22617,
     "versions": [
       {
         "version": "1.5.4",
@@ -9760,7 +9760,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/isonimus/adversary",
-    "download": 390,
+    "download": 392,
     "versions": [
       {
         "version": "v0.2.0",
@@ -11559,7 +11559,7 @@
     ],
     "author": "kisiqrt",
     "github": "https://github.com/v11859752/M5AirMouse",
-    "download": 291,
+    "download": 292,
     "versions": [
       {
         "version": "1.1.1",
@@ -14879,7 +14879,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 202,
+    "download": 203,
     "versions": [
       {
         "version": "2026.10.0",
@@ -15080,7 +15080,7 @@
     "esp": "32"
   },
   {
-    "_id": "1897200000000002144",
+    "_id": "1897200000000002144:atom-s3",
     "fid": "1897200000000002144",
     "name": "AtomMIC SampleProgram",
     "description": "Atom\u7528\u30de\u30a4\u30af\u57fa\u677f\u300cAtomMIC\u300d (https://github.com/washishi/atom_mic) \u7b49\u306e\u30b5\u30f3\u30d7\u30eb\u30d7\u30ed\u30b0\u30e9\u30e0(m5stack-avatar-mic-nekomimi_led)\u3067\u3059\n\u203b\u52d5\u4f5c\u3055\u305b\u308b\u306b\u306fAtomMIC,NanoMIC\u307e\u305f\u306fPDM\u30e6\u30cb\u30c3\u30c8,EchoBASE\u306e\u3044\u305a\u308c\u304b\u304c\u5fc5\u8981\u3067\u3059\n\u97f3\u306b\u5408\u308f\u305b\u3066Avatar\u304c\u53e3\u30d1\u30af\u3057\u307e\u3059\u3001\u753b\u9762\u30af\u30ea\u30c3\u30af\u3067\u8272\u5909\u66f4\u3001\u9577\u62bc\u3057\u3067\u8868\u793a\u65b9\u5411\u5909\u66f4\u304c\u3067\u304d\u307e\u3059\n\u307e\u305fAtomeMIC\u306e\u5834\u5408\u306fGrove\u30dd\u30fc\u30c8\u306b\u300cNekomimiLED\u300d (https://github.com/washishi/m5stack-avatar-mic-nekomimi_led) \u3092\u4ed8\u3051\u308b\u3068\u97f3\u306b\u5408\u308f\u305b\u3066\u5149\u308a\u307e\u3059\n\u30d0\u30fc\u30b8\u30e7\u30f31.4 AutoDetect LED_G38 \u306f PDM\u30e6\u30cb\u30c3\u30c8\u307e\u305f\u306fNanoMIC,AtomMIC,VoiceBASE(EchoBASE)\u306e\u3044\u305a\u308c\u3067\u3082\u81ea\u52d5\u8a8d\u8b58\u3057\u3066\u52d5\u304d\u307e\u3059\u3001\u307e\u305fNekomimiLED for Atom\u3092\u3064\u3051\u308c\u3070\u97f3\u306b\u5408\u308f\u305b\u3066\u5149\u308a\u307e\u3059\n\u5bfe\u5fdc\uff1aAtomS3\u3001AtomS3R(\u65b0\u30b9\u30af\u30ea\u30fc\u30f3\u30c9\u30e9\u30a4\u30d0IC ST7735\u306b\u3082\u5bfe\u5fdc)",
@@ -15293,6 +15293,269 @@
           "schema": 1,
           "format": "merged",
           "target": "atom-s3",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 558064,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 558064,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": "firmware",
+              "source_offset": 3211264,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 8425472,
+            "analyzed_at": "2026-08-01T11:50:15Z",
+            "etag": "\"A5C14AEF5D37D734667DA67C0E7554C7\"",
+            "last_modified": "Sat, 01 Aug 2026 11:16:05 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3",
+    "description_en": "AtomMicrophone board for\u300cAtomMIC\u300d (https://github.com/washishi/atom_mic) Sample programs such as(m5stack-avatar-mic-nekomimi_led)is\n\u203bTo get it workingAtomMIC,NanoMICorPDMunit,EchoBASE\u306e\u3044\u305a\u308c\u304b\u304c\u5fc5\u8981is\naccording to the soundAvataris lip syncing\u3001Change color by clicking on the screen\u3001Long press to change display direction\nAlsoAtomeMICIn the case ofGroveto the port\u300cNekomimiLED\u300d (https://github.com/washishi/m5stack-avatar-mic-nekomimi_led) \u3092\u4ed8\u3051\u308b\u3068according to the sound\u5149\u308a\u307e\u3059\nversion1.4 AutoDetect LED_G38 teeth PDMunitorNanoMIC,AtomMIC,VoiceBASE(EchoBASE)Automatically recognizes and moves with any of the following.\u3001AlsoNekomimiLED for Atom\u3092\u3064\u3051\u308c\u3070according to the sound\u5149\u308a\u307e\u3059\ncorrespondence\uff1aAtomS3\u3001AtomS3R(new screen driverIC ST7735\u306b\u3082correspondence)",
+    "description_src": "Atom\u7528\u30de\u30a4\u30af\u57fa\u677f\u300cAtomMIC\u300d (https://github.com/washishi/atom_mic) \u7b49\u306e\u30b5\u30f3\u30d7\u30eb\u30d7\u30ed\u30b0\u30e9\u30e0(m5stack-avatar-mic-nekomimi_led)\u3067\u3059\n\u203b\u52d5\u4f5c\u3055\u305b\u308b\u306b\u306fAtomMIC,NanoMIC\u307e\u305f\u306fPDM\u30e6\u30cb\u30c3\u30c8,EchoBASE\u306e\u3044\u305a\u308c\u304b\u304c\u5fc5\u8981\u3067\u3059\n\u97f3\u306b\u5408\u308f\u305b\u3066Avatar\u304c\u53e3\u30d1\u30af\u3057\u307e\u3059\u3001\u753b\u9762\u30af\u30ea\u30c3\u30af\u3067\u8272\u5909\u66f4\u3001\u9577\u62bc\u3057\u3067\u8868\u793a\u65b9\u5411\u5909\u66f4\u304c\u3067\u304d\u307e\u3059\n\u307e\u305fAtomeMIC\u306e\u5834\u5408\u306fGrove\u30dd\u30fc\u30c8\u306b\u300cNekomimiLED\u300d (https://github.com/washishi/m5stack-avatar-mic-nekomimi_led) \u3092\u4ed8\u3051\u308b\u3068\u97f3\u306b\u5408\u308f\u305b\u3066\u5149\u308a\u307e\u3059\n\u30d0\u30fc\u30b8\u30e7\u30f31.4 AutoDetect LED_G38 \u306f PDM\u30e6\u30cb\u30c3\u30c8\u307e\u305f\u306fNanoMIC,AtomMIC,VoiceBASE(EchoBASE)\u306e\u3044\u305a\u308c\u3067\u3082\u81ea\u52d5\u8a8d\u8b58\u3057\u3066\u52d5\u304d\u307e\u3059\u3001\u307e\u305fNekomimiLED for Atom\u3092\u3064\u3051\u308c\u3070\u97f3\u306b\u5408\u308f\u305b\u3066\u5149\u308a\u307e\u3059\n\u5bfe\u5fdc\uff1aAtomS3\u3001AtomS3R(\u65b0\u30b9\u30af\u30ea\u30fc\u30f3\u30c9\u30e9\u30a4\u30d0IC ST7735\u306b\u3082\u5bfe\u5fdc)"
+  },
+  {
+    "_id": "1897200000000002144:atoms3r",
+    "fid": "1897200000000002144",
+    "name": "AtomMIC SampleProgram",
+    "description": "Atom\u7528\u30de\u30a4\u30af\u57fa\u677f\u300cAtomMIC\u300d (https://github.com/washishi/atom_mic) \u7b49\u306e\u30b5\u30f3\u30d7\u30eb\u30d7\u30ed\u30b0\u30e9\u30e0(m5stack-avatar-mic-nekomimi_led)\u3067\u3059\n\u203b\u52d5\u4f5c\u3055\u305b\u308b\u306b\u306fAtomMIC,NanoMIC\u307e\u305f\u306fPDM\u30e6\u30cb\u30c3\u30c8,EchoBASE\u306e\u3044\u305a\u308c\u304b\u304c\u5fc5\u8981\u3067\u3059\n\u97f3\u306b\u5408\u308f\u305b\u3066Avatar\u304c\u53e3\u30d1\u30af\u3057\u307e\u3059\u3001\u753b\u9762\u30af\u30ea\u30c3\u30af\u3067\u8272\u5909\u66f4\u3001\u9577\u62bc\u3057\u3067\u8868\u793a\u65b9\u5411\u5909\u66f4\u304c\u3067\u304d\u307e\u3059\n\u307e\u305fAtomeMIC\u306e\u5834\u5408\u306fGrove\u30dd\u30fc\u30c8\u306b\u300cNekomimiLED\u300d (https://github.com/washishi/m5stack-avatar-mic-nekomimi_led) \u3092\u4ed8\u3051\u308b\u3068\u97f3\u306b\u5408\u308f\u305b\u3066\u5149\u308a\u307e\u3059\n\u30d0\u30fc\u30b8\u30e7\u30f31.4 AutoDetect LED_G38 \u306f PDM\u30e6\u30cb\u30c3\u30c8\u307e\u305f\u306fNanoMIC,AtomMIC,VoiceBASE(EchoBASE)\u306e\u3044\u305a\u308c\u3067\u3082\u81ea\u52d5\u8a8d\u8b58\u3057\u3066\u52d5\u304d\u307e\u3059\u3001\u307e\u305fNekomimiLED for Atom\u3092\u3064\u3051\u308c\u3070\u97f3\u306b\u5408\u308f\u305b\u3066\u5149\u308a\u307e\u3059\n\u5bfe\u5fdc\uff1aAtomS3\u3001AtomS3R(\u65b0\u30b9\u30af\u30ea\u30fc\u30f3\u30c9\u30e9\u30a4\u30d0IC ST7735\u306b\u3082\u5bfe\u5fdc)",
+    "cover": "https://m5burner-cdn.m5stack.com/cover/0b7adac3768f7f95790aefd52da973b0.jpg",
+    "category": "atoms3r",
+    "tags": [
+      "Tools"
+    ],
+    "author": "washishi",
+    "github": "https://github.com/washishi/m5stack-avatar-mic-nekomimi_led",
+    "download": 475,
+    "versions": [
+      {
+        "version": "1.2 AtomMIC",
+        "version_id": "1897300000000004624",
+        "published_at": "2024-12-25",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/firmware/a81c0e85061c16b494c0d8e98b387f71.bin",
+        "Fs": 8388608,
+        "as": 517712,
+        "ao": 65536,
+        "ss": 917504,
+        "so": 3211264,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "atoms3r",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 517712,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 517712,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": "firmware",
+              "source_offset": 3211264,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 8425472,
+            "analyzed_at": "2026-07-28T21:27:41Z",
+            "etag": "\"4867BC6387A827AA74C650669DD11A41\"",
+            "last_modified": "Mon, 12 May 2025 22:32:38 GMT"
+          }
+        }
+      },
+      {
+        "version": "1.2 EchoBase",
+        "version_id": "1897300000000004625",
+        "published_at": "2025-05-12",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/firmware/1994517307daaeaaf5030afc8e36a938.bin",
+        "Fs": 8388608,
+        "as": 517712,
+        "ao": 65536,
+        "ss": 917504,
+        "so": 3211264,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "atoms3r",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 517712,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 517712,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": "firmware",
+              "source_offset": 3211264,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 8425472,
+            "analyzed_at": "2026-07-28T21:27:42Z",
+            "etag": "\"4867BC6387A827AA74C650669DD11A41\"",
+            "last_modified": "Mon, 12 May 2025 22:36:57 GMT"
+          }
+        }
+      },
+      {
+        "version": "1.2 PDM_Unit",
+        "version_id": "1897300000000004626",
+        "published_at": "2025-06-01",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/firmware/69ba643765f45867580deb85bdcb6c79.bin",
+        "Fs": 8388608,
+        "as": 518512,
+        "ao": 65536,
+        "ss": 917504,
+        "so": 3211264,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "atoms3r",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 518512,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 518512,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": "firmware",
+              "source_offset": 3211264,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 8425472,
+            "analyzed_at": "2026-07-28T21:27:42Z",
+            "etag": "\"4B8745C476A37708F8638ADF664DFBE5\"",
+            "last_modified": "Sun, 01 Jun 2025 22:23:06 GMT"
+          }
+        }
+      },
+      {
+        "version": "1.4 AutoDetect LED_G38",
+        "version_id": "1897300000000004629",
+        "published_at": "2025-12-10",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/firmware/7549ef8913e3fb011fb278900b58a1d7.bin",
+        "Fs": 8388608,
+        "as": 558064,
+        "ao": 65536,
+        "ss": 917504,
+        "so": 3211264,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "atoms3r",
           "app": {
             "source_offset": 65536,
             "image_size": 558064,
@@ -16799,7 +17062,7 @@
     ],
     "author": "cryptohasher",
     "github": "",
-    "download": 1417,
+    "download": 1418,
     "versions": [
       {
         "version": "1.0.0",
@@ -26219,7 +26482,7 @@
     ],
     "author": "Domka",
     "github": "",
-    "download": 432,
+    "download": 433,
     "versions": [
       {
         "version": "1.16.1",
@@ -26295,7 +26558,7 @@
     ],
     "author": "Apead",
     "github": "https://github.com/BruceDevices",
-    "download": 7961,
+    "download": 7962,
     "versions": [
       {
         "version": "1.15",
@@ -38756,7 +39019,7 @@
     ],
     "author": "snegodick",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 1122,
+    "download": 1124,
     "versions": [
       {
         "version": "1.17",
@@ -45397,7 +45660,7 @@
     ],
     "author": "kur1k0",
     "github": "",
-    "download": 102,
+    "download": 103,
     "versions": [
       {
         "version": "1.0",
@@ -48608,7 +48871,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-CardUI",
-    "download": 236,
+    "download": 237,
     "versions": [
       {
         "version": "v2.2",
@@ -48717,7 +48980,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-CardUI",
-    "download": 236,
+    "download": 237,
     "versions": [
       {
         "version": "v2.2",
@@ -50335,7 +50598,7 @@
     ],
     "author": "laolu",
     "github": "https://github.com/weiddlaolu/ADV-PocketOS",
-    "download": 70,
+    "download": 71,
     "versions": [
       {
         "version": "1.1.0",
@@ -77951,7 +78214,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 4879,
+    "download": 4880,
     "versions": [
       {
         "version": "v0.0.2",
@@ -80131,7 +80394,7 @@
     ],
     "author": "halloween",
     "github": "https://github.com/0xhalloween/Flipper-Zero-ESP32-ADV",
-    "download": 1320,
+    "download": 1321,
     "versions": [
       {
         "version": "0.5",
@@ -80224,7 +80487,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 728,
+    "download": 729,
     "versions": [
       {
         "version": "v1.16",
@@ -80776,7 +81039,7 @@
     ],
     "author": "04HM4N",
     "github": "https://github.com/04HM4N/flipper-bruce-dualboot-cardputerADV",
-    "download": 556,
+    "download": 558,
     "versions": [
       {
         "version": "2",
@@ -80861,7 +81124,7 @@
     ],
     "author": "sekibi",
     "github": "",
-    "download": 795,
+    "download": 798,
     "versions": [
       {
         "version": "1.0.0",
@@ -87912,7 +88175,7 @@
     ],
     "author": "shapoco",
     "github": "https://github.com/shapoco/shapo-gfx/",
-    "download": 4,
+    "download": 5,
     "versions": [
       {
         "version": "v1.19.2",
@@ -94817,7 +95080,7 @@
     ],
     "author": "Whippedflunky",
     "github": "https://github.com/WhippedFlunky/IRcito",
-    "download": 183,
+    "download": 184,
     "versions": [
       {
         "version": "1.5",
@@ -101423,7 +101686,7 @@
     ],
     "author": "roobsaibot",
     "github": "",
-    "download": 21,
+    "download": 22,
     "versions": [
       {
         "version": "v0.2",
@@ -104693,7 +104956,7 @@
     ],
     "author": "themusicnerd",
     "github": "https://github.com/themusicnerd/M5-AtomS3-Companion-v4-Satellite",
-    "download": 120,
+    "download": 121,
     "versions": [
       {
         "version": "1.3",
@@ -112846,7 +113109,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 108507,
+    "download": 108509,
     "versions": [
       {
         "version": "2.4.10",
@@ -113361,7 +113624,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 108507,
+    "download": 108509,
     "versions": [
       {
         "version": "2.4.10",
@@ -119092,7 +119355,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/Launcher",
-    "download": 19,
+    "download": 20,
     "versions": [
       {
         "version": "2.9.1",
@@ -128360,7 +128623,7 @@
     ],
     "author": "Cynthend [DEV]",
     "github": "https://github.com/Cynthend/MMCTool-Cardputer-ADV",
-    "download": 92,
+    "download": 93,
     "versions": [
       {
         "version": "1.0",
@@ -128438,7 +128701,7 @@
     ],
     "author": "Cynthend [DEV]",
     "github": "https://github.com/Cynthend/MMCTool-Cardputer-ADV",
-    "download": 92,
+    "download": 93,
     "versions": [
       {
         "version": "1.0",
@@ -129035,7 +129298,7 @@
     ],
     "author": "sanchitminda",
     "github": "https://github.com/sanchitminda/MP3PlayerForM5Cardputer",
-    "download": 13969,
+    "download": 13970,
     "versions": [
       {
         "version": "1.1",
@@ -143676,7 +143939,7 @@
     ],
     "author": "javicar31",
     "github": "https://github.com/javicar31/M5Dial_Volume_HID/blob/main/Mouse_Volume.ino",
-    "download": 178,
+    "download": 179,
     "versions": [
       {
         "version": "1.0",
@@ -147466,7 +147729,7 @@
     ],
     "author": "pyreht",
     "github": "https://github.com/tabozen/UcPlayground/tree/main/Cardputer%20test%20firmwares",
-    "download": 335,
+    "download": 336,
     "versions": [
       {
         "version": "0.3",
@@ -147600,7 +147863,7 @@
     ],
     "author": "pyreht",
     "github": "https://github.com/tabozen/UcPlayground/tree/main/Cardputer%20test%20firmwares",
-    "download": 335,
+    "download": 336,
     "versions": [
       {
         "version": "0.3",
@@ -149901,7 +150164,7 @@
     ],
     "author": "Nekigy",
     "github": "",
-    "download": 5,
+    "download": 6,
     "versions": [
       {
         "version": "0.1 (beta)",
@@ -151497,7 +151760,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 882,
+    "download": 883,
     "versions": [
       {
         "version": "v0.7.3",
@@ -151743,7 +152006,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 882,
+    "download": 883,
     "versions": [
       {
         "version": "v0.7.3",
@@ -164536,7 +164799,7 @@
     ],
     "author": "jblanked",
     "github": "https://github.com/jblanked/Picoware",
-    "download": 636,
+    "download": 637,
     "versions": [
       {
         "version": "v1.8.6",
@@ -169835,7 +170098,7 @@
     ],
     "author": "Teapot174",
     "github": "",
-    "download": 512,
+    "download": 513,
     "versions": [
       {
         "version": "v6.8 (M5StickC Plus2)",
@@ -170495,7 +170758,7 @@
     ],
     "author": "EnemyofGLaDOS",
     "github": "https://github.com/EnemyofGLaDOS/PulseOS.git",
-    "download": 1644,
+    "download": 1645,
     "versions": [
       {
         "version": "1.4",
@@ -171867,7 +172130,7 @@
     ],
     "author": "F4HWN",
     "github": "https://github.com/armel/uv-k1-k5v3-firmware-custom",
-    "download": 85,
+    "download": 86,
     "versions": [
       {
         "version": "1.2.1",
@@ -178950,7 +179213,7 @@
     ],
     "author": "abdullahlaptop",
     "github": "https://github.com/MOY-lightening-firmware/M5-cardputer-SD-security-firmware",
-    "download": 170,
+    "download": 172,
     "versions": [
       {
         "version": "2.0.0",
@@ -179986,7 +180249,7 @@
     ],
     "author": "kaounasnik",
     "github": "https://github.com/kaounasnik/M5-STICK-S3-EDC-MOUSE.git",
-    "download": 98,
+    "download": 99,
     "versions": [
       {
         "version": "v1.0.0",
@@ -188865,7 +189128,7 @@
     ],
     "author": "liyongjian5179",
     "github": "https://github.com/liyongjian5179/M5Stack_StickS3_Lucky_Slots",
-    "download": 1467,
+    "download": 1468,
     "versions": [
       {
         "version": "0.0.1",
@@ -193422,7 +193685,7 @@
     ],
     "author": "hebian",
     "github": "",
-    "download": 9,
+    "download": 10,
     "versions": [
       {
         "version": "1.0.0",
@@ -198903,7 +199166,7 @@
     ],
     "author": "Hobby Support",
     "github": "https://github.com/ArtuRockPK/stickBananaBoxing",
-    "download": 379,
+    "download": 380,
     "versions": [
       {
         "version": "0.1",
@@ -199422,7 +199685,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 3795,
+    "download": 3796,
     "versions": [
       {
         "version": "v2.1.0",
@@ -199561,7 +199824,7 @@
     ],
     "author": "LamZaakDok",
     "github": "https://github.com/LamZaakDok/sticks3-toolbox",
-    "download": 121,
+    "download": 122,
     "versions": [
       {
         "version": "1.0.1",
@@ -202996,11 +203259,11 @@
         "published_at": "2026-12-17",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2106473339548999681/2122676112272080898/2133508279471828994/bin/2133508279471828995.bin",
         "Fs": 1534448,
+        "as": 1468912,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1468912,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -209344,7 +209607,7 @@
     ],
     "author": "fcavalcantirj",
     "github": "https://github.com/fcavalcantirj/sticks3-tetris",
-    "download": 33,
+    "download": 34,
     "versions": [
       {
         "version": "1.2.0",
@@ -210542,7 +210805,7 @@
     ],
     "author": "SalmiDad",
     "github": "https://github.com/wsalmi/m5stack-nano-c6-threads-extender",
-    "download": 8,
+    "download": 9,
     "versions": [
       {
         "version": "1.0.0",
@@ -278600,7 +278863,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 26076,
+    "download": 26077,
     "versions": [
       {
         "version": "Alpha-29",
@@ -336739,7 +337002,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 8228,
+    "download": 8229,
     "versions": [
       {
         "version": "v2.0.3",
@@ -366331,7 +366594,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 63090,
+    "download": 63091,
     "versions": [
       {
         "version": "v1.9.0-core2",
@@ -410008,7 +410271,7 @@
     ],
     "author": "Zeloksa",
     "github": "https://github.com/Zeloksa/Cardputer-ADV-CSI-Radar",
-    "download": 28485,
+    "download": 28486,
     "versions": [
       {
         "version": "1.43 (22.03.2026)",
@@ -410722,7 +410985,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/wifi-sapper",
-    "download": 260,
+    "download": 261,
     "versions": [
       {
         "version": "0.1.0",
@@ -410972,7 +411235,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/wifi-sapper",
-    "download": 260,
+    "download": 261,
     "versions": [
       {
         "version": "0.1.0",
@@ -429679,7 +429942,7 @@
     ],
     "author": "\u5218\u6613\u65af\u8001\u56db",
     "github": "https://github.com/Kunceton/chrome-dino-sticks3",
-    "download": 71,
+    "download": 72,
     "versions": [
       {
         "version": "1.0.0",
@@ -439692,7 +439955,7 @@
     ],
     "author": "fr33n0w",
     "github": "https://github.com/fr33n0w/radio-lxst",
-    "download": 0,
+    "download": 1,
     "versions": [
       {
         "version": "1.0",
@@ -450690,7 +450953,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18645,
+    "download": 18646,
     "versions": [
       {
         "version": "3.0.2",
@@ -450890,7 +451153,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18645,
+    "download": 18646,
     "versions": [
       {
         "version": "3.0.2",
@@ -451090,7 +451353,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18645,
+    "download": 18646,
     "versions": [
       {
         "version": "3.0.2",
