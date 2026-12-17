@@ -490,8 +490,8 @@
             }
         ],
         "fid": "CFWHITXLZB7M6ED0RWNYN706ZQJZ8HSC",
-        "category": "t-deck",
-        "esp": "s3"
+        "esp": "s3",
+        "category": "t-deck"
     },
     {
         "name": "Faro",
@@ -826,8 +826,8 @@
             }
         ],
         "fid": "CFWUMYYL5IVYZKBZDA0K6IHRYR4YW4HJ",
-        "category": "t-deck",
-        "esp": "32"
+        "esp": "32",
+        "category": "t-deck"
     },
     {
         "name": "MeshCom",
@@ -1655,8 +1655,8 @@
             }
         ],
         "fid": "CFW04QB0MN83B0VC0ZFURLETKQGP1JRJ",
-        "category": "t-deck",
-        "esp": "s3"
+        "esp": "s3",
+        "category": "t-deck"
     },
     {
         "author": "Meshtastic",
@@ -2218,8 +2218,8 @@
             }
         ],
         "fid": "CFWYK797B74KHYXSBFOBW3G62SCWEBSV",
-        "category": "t-deck",
-        "esp": "s3"
+        "esp": "s3",
+        "category": "t-deck"
     },
     {
         "name": "Phantom Mesh",
@@ -2285,8 +2285,73 @@
                 "file": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.8/firmware.bin",
                 "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.8/bootloader.bin",
                 "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.8/partitions.bin",
-                "invalid": true,
-                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.3.8/firmware.bin"
+                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.3.8/firmware.bin",
+                "Fs": 2898496,
+                "ao": 0,
+                "as": 2898496,
+                "nb": true,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "split",
+                    "target": "t-deck",
+                    "app": {
+                        "source": "firmware",
+                        "source_offset": 0,
+                        "image_size": 2898496,
+                        "partition_size": 3145728,
+                        "flash_offset": 65536,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3145728,
+                            "source_offset": 0,
+                            "copy_size": 2898496,
+                            "required": true,
+                            "source": "firmware",
+                            "flash_offset": 65536
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 1966080,
+                            "flash_offset": 6356992,
+                            "required": true,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0
+                        }
+                    ],
+                    "sources": {
+                        "firmware": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.8/firmware.bin",
+                        "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.8/bootloader.bin",
+                        "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.8/partitions.bin",
+                        "data": null
+                    },
+                    "analysis": {
+                        "method": "external_partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 39936,
+                        "analyzed_at": "2026-12-17T13:08:40Z",
+                        "etag": "\"0x8DF095760A23680\"",
+                        "last_modified": "Thu, 03 Sep 2026 01:04:59 GMT",
+                        "aux_inputs": {
+                            "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.8/bootloader.bin",
+                            "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.8/partitions.bin"
+                        }
+                    }
+                }
             },
             {
                 "version": "v0.3.7",
@@ -2294,8 +2359,73 @@
                 "file": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.7/firmware.bin",
                 "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.7/bootloader.bin",
                 "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.7/partitions.bin",
-                "invalid": true,
-                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.3.7/firmware.bin"
+                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.3.7/firmware.bin",
+                "Fs": 2896592,
+                "ao": 0,
+                "as": 2896592,
+                "nb": true,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "split",
+                    "target": "t-deck",
+                    "app": {
+                        "source": "firmware",
+                        "source_offset": 0,
+                        "image_size": 2896592,
+                        "partition_size": 3145728,
+                        "flash_offset": 65536,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3145728,
+                            "source_offset": 0,
+                            "copy_size": 2896592,
+                            "required": true,
+                            "source": "firmware",
+                            "flash_offset": 65536
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 1966080,
+                            "flash_offset": 6356992,
+                            "required": true,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0
+                        }
+                    ],
+                    "sources": {
+                        "firmware": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.7/firmware.bin",
+                        "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.7/bootloader.bin",
+                        "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.7/partitions.bin",
+                        "data": null
+                    },
+                    "analysis": {
+                        "method": "external_partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 39936,
+                        "analyzed_at": "2026-12-17T13:08:40Z",
+                        "etag": "\"0x8DF07C59DAC9F30\"",
+                        "last_modified": "Tue, 01 Sep 2026 01:09:04 GMT",
+                        "aux_inputs": {
+                            "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.7/bootloader.bin",
+                            "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.7/partitions.bin"
+                        }
+                    }
+                }
             },
             {
                 "version": "v0.3.5",
@@ -2303,8 +2433,73 @@
                 "file": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.5/firmware.bin",
                 "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.5/bootloader.bin",
                 "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.5/partitions.bin",
-                "invalid": true,
-                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.3.5/firmware.bin"
+                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.3.5/firmware.bin",
+                "Fs": 2895104,
+                "ao": 0,
+                "as": 2895104,
+                "nb": true,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "split",
+                    "target": "t-deck",
+                    "app": {
+                        "source": "firmware",
+                        "source_offset": 0,
+                        "image_size": 2895104,
+                        "partition_size": 3145728,
+                        "flash_offset": 65536,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3145728,
+                            "source_offset": 0,
+                            "copy_size": 2895104,
+                            "required": true,
+                            "source": "firmware",
+                            "flash_offset": 65536
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 1966080,
+                            "flash_offset": 6356992,
+                            "required": true,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0
+                        }
+                    ],
+                    "sources": {
+                        "firmware": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.5/firmware.bin",
+                        "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.5/bootloader.bin",
+                        "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.5/partitions.bin",
+                        "data": null
+                    },
+                    "analysis": {
+                        "method": "external_partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 39936,
+                        "analyzed_at": "2026-12-17T13:08:40Z",
+                        "etag": "\"0x8DEFCE41A8A29DB\"",
+                        "last_modified": "Tue, 18 Aug 2026 04:49:36 GMT",
+                        "aux_inputs": {
+                            "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.5/bootloader.bin",
+                            "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.5/partitions.bin"
+                        }
+                    }
+                }
             },
             {
                 "version": "v0.3.6",
@@ -2312,8 +2507,73 @@
                 "file": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.6/firmware.bin",
                 "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.6/bootloader.bin",
                 "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.6/partitions.bin",
-                "invalid": true,
-                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.3.6/firmware.bin"
+                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.3.6/firmware.bin",
+                "Fs": 2895104,
+                "ao": 0,
+                "as": 2895104,
+                "nb": true,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "split",
+                    "target": "t-deck",
+                    "app": {
+                        "source": "firmware",
+                        "source_offset": 0,
+                        "image_size": 2895104,
+                        "partition_size": 3145728,
+                        "flash_offset": 65536,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3145728,
+                            "source_offset": 0,
+                            "copy_size": 2895104,
+                            "required": true,
+                            "source": "firmware",
+                            "flash_offset": 65536
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 1966080,
+                            "flash_offset": 6356992,
+                            "required": true,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0
+                        }
+                    ],
+                    "sources": {
+                        "firmware": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.6/firmware.bin",
+                        "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.6/bootloader.bin",
+                        "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.6/partitions.bin",
+                        "data": null
+                    },
+                    "analysis": {
+                        "method": "external_partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 39936,
+                        "analyzed_at": "2026-12-17T13:08:40Z",
+                        "etag": "\"0x8DEFD4F5F6E3119\"",
+                        "last_modified": "Tue, 18 Aug 2026 17:37:27 GMT",
+                        "aux_inputs": {
+                            "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.6/bootloader.bin",
+                            "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.6/partitions.bin"
+                        }
+                    }
+                }
             },
             {
                 "version": "v0.3.4",
@@ -2321,8 +2581,73 @@
                 "file": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.4/firmware.bin",
                 "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.4/bootloader.bin",
                 "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.4/partitions.bin",
-                "invalid": true,
-                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.3.4/firmware.bin"
+                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.3.4/firmware.bin",
+                "Fs": 2788128,
+                "ao": 0,
+                "as": 2788128,
+                "nb": true,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "split",
+                    "target": "t-deck",
+                    "app": {
+                        "source": "firmware",
+                        "source_offset": 0,
+                        "image_size": 2788128,
+                        "partition_size": 3145728,
+                        "flash_offset": 65536,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3145728,
+                            "source_offset": 0,
+                            "copy_size": 2788128,
+                            "required": true,
+                            "source": "firmware",
+                            "flash_offset": 65536
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 1966080,
+                            "flash_offset": 6356992,
+                            "required": true,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0
+                        }
+                    ],
+                    "sources": {
+                        "firmware": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.4/firmware.bin",
+                        "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.4/bootloader.bin",
+                        "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.4/partitions.bin",
+                        "data": null
+                    },
+                    "analysis": {
+                        "method": "external_partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 39936,
+                        "analyzed_at": "2026-12-17T13:08:41Z",
+                        "etag": "\"0x8DEFA2B823DD080\"",
+                        "last_modified": "Fri, 14 Aug 2026 17:43:10 GMT",
+                        "aux_inputs": {
+                            "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.4/bootloader.bin",
+                            "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.3.4/partitions.bin"
+                        }
+                    }
+                }
             },
             {
                 "version": "v0.2.6",
@@ -2330,8 +2655,73 @@
                 "file": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.6/firmware.bin",
                 "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.6/bootloader.bin",
                 "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.6/partitions.bin",
-                "invalid": true,
-                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.2.6/firmware.bin"
+                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.2.6/firmware.bin",
+                "Fs": 2454080,
+                "ao": 0,
+                "as": 2454080,
+                "nb": true,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "split",
+                    "target": "t-deck",
+                    "app": {
+                        "source": "firmware",
+                        "source_offset": 0,
+                        "image_size": 2454080,
+                        "partition_size": 3145728,
+                        "flash_offset": 65536,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3145728,
+                            "source_offset": 0,
+                            "copy_size": 2454080,
+                            "required": true,
+                            "source": "firmware",
+                            "flash_offset": 65536
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 1966080,
+                            "flash_offset": 6356992,
+                            "required": true,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0
+                        }
+                    ],
+                    "sources": {
+                        "firmware": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.6/firmware.bin",
+                        "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.6/bootloader.bin",
+                        "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.6/partitions.bin",
+                        "data": null
+                    },
+                    "analysis": {
+                        "method": "external_partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 39936,
+                        "analyzed_at": "2026-12-17T13:08:41Z",
+                        "etag": "\"0x8DEF10AA5F1197A\"",
+                        "last_modified": "Mon, 03 Aug 2026 02:55:16 GMT",
+                        "aux_inputs": {
+                            "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.6/bootloader.bin",
+                            "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.6/partitions.bin"
+                        }
+                    }
+                }
             },
             {
                 "version": "v0.2.7",
@@ -2339,8 +2729,73 @@
                 "file": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.7/firmware.bin",
                 "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.7/bootloader.bin",
                 "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.7/partitions.bin",
-                "invalid": true,
-                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.2.7/firmware.bin"
+                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.2.7/firmware.bin",
+                "Fs": 2456640,
+                "ao": 0,
+                "as": 2456640,
+                "nb": true,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "split",
+                    "target": "t-deck",
+                    "app": {
+                        "source": "firmware",
+                        "source_offset": 0,
+                        "image_size": 2456640,
+                        "partition_size": 3145728,
+                        "flash_offset": 65536,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3145728,
+                            "source_offset": 0,
+                            "copy_size": 2456640,
+                            "required": true,
+                            "source": "firmware",
+                            "flash_offset": 65536
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 1966080,
+                            "flash_offset": 6356992,
+                            "required": true,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0
+                        }
+                    ],
+                    "sources": {
+                        "firmware": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.7/firmware.bin",
+                        "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.7/bootloader.bin",
+                        "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.7/partitions.bin",
+                        "data": null
+                    },
+                    "analysis": {
+                        "method": "external_partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 39936,
+                        "analyzed_at": "2026-12-17T13:08:41Z",
+                        "etag": "\"0x8DEF197394D567A\"",
+                        "last_modified": "Mon, 03 Aug 2026 19:41:33 GMT",
+                        "aux_inputs": {
+                            "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.7/bootloader.bin",
+                            "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.7/partitions.bin"
+                        }
+                    }
+                }
             },
             {
                 "version": "v0.2.2",
@@ -2348,8 +2803,73 @@
                 "file": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.2/firmware.bin",
                 "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.2/bootloader.bin",
                 "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.2/partitions.bin",
-                "invalid": true,
-                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.2.2/firmware.bin"
+                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.2.2/firmware.bin",
+                "Fs": 2291584,
+                "ao": 0,
+                "as": 2291584,
+                "nb": true,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "split",
+                    "target": "t-deck",
+                    "app": {
+                        "source": "firmware",
+                        "source_offset": 0,
+                        "image_size": 2291584,
+                        "partition_size": 3145728,
+                        "flash_offset": 65536,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3145728,
+                            "source_offset": 0,
+                            "copy_size": 2291584,
+                            "required": true,
+                            "source": "firmware",
+                            "flash_offset": 65536
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 1966080,
+                            "flash_offset": 6356992,
+                            "required": true,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0
+                        }
+                    ],
+                    "sources": {
+                        "firmware": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.2/firmware.bin",
+                        "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.2/bootloader.bin",
+                        "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.2/partitions.bin",
+                        "data": null
+                    },
+                    "analysis": {
+                        "method": "external_partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 39936,
+                        "analyzed_at": "2026-12-17T13:08:41Z",
+                        "etag": "\"0x8DE79A89957554A\"",
+                        "last_modified": "Wed, 04 Mar 2026 04:43:36 GMT",
+                        "aux_inputs": {
+                            "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.2/bootloader.bin",
+                            "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.2/partitions.bin"
+                        }
+                    }
+                }
             },
             {
                 "version": "v0.2.1",
@@ -2357,8 +2877,73 @@
                 "file": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.1/firmware.bin",
                 "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.1/bootloader.bin",
                 "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.1/partitions.bin",
-                "invalid": true,
-                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.2.1/firmware.bin"
+                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.2.1/firmware.bin",
+                "Fs": 2285152,
+                "ao": 0,
+                "as": 2285152,
+                "nb": true,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "split",
+                    "target": "t-deck",
+                    "app": {
+                        "source": "firmware",
+                        "source_offset": 0,
+                        "image_size": 2285152,
+                        "partition_size": 3145728,
+                        "flash_offset": 65536,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3145728,
+                            "source_offset": 0,
+                            "copy_size": 2285152,
+                            "required": true,
+                            "source": "firmware",
+                            "flash_offset": 65536
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 1966080,
+                            "flash_offset": 6356992,
+                            "required": true,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0
+                        }
+                    ],
+                    "sources": {
+                        "firmware": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.1/firmware.bin",
+                        "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.1/bootloader.bin",
+                        "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.1/partitions.bin",
+                        "data": null
+                    },
+                    "analysis": {
+                        "method": "external_partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 39936,
+                        "analyzed_at": "2026-12-17T13:08:42Z",
+                        "etag": "\"0x8DE78DD86230EB4\"",
+                        "last_modified": "Tue, 03 Mar 2026 04:29:56 GMT",
+                        "aux_inputs": {
+                            "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.1/bootloader.bin",
+                            "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.1/partitions.bin"
+                        }
+                    }
+                }
             },
             {
                 "version": "v0.2.0",
@@ -2366,11 +2951,77 @@
                 "file": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.0/firmware.bin",
                 "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.0/bootloader.bin",
                 "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.0/partitions.bin",
-                "invalid": true,
-                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.2.0/firmware.bin"
+                "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: https://github.com/torlando-tech/pyxis/releases/download/v0.2.0/firmware.bin",
+                "Fs": 2473600,
+                "ao": 0,
+                "as": 2473600,
+                "nb": true,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "split",
+                    "target": "t-deck",
+                    "app": {
+                        "source": "firmware",
+                        "source_offset": 0,
+                        "image_size": 2473600,
+                        "partition_size": 3145728,
+                        "flash_offset": 65536,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3145728,
+                            "source_offset": 0,
+                            "copy_size": 2473600,
+                            "required": true,
+                            "source": "firmware",
+                            "flash_offset": 65536
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 1966080,
+                            "flash_offset": 6356992,
+                            "required": true,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0
+                        }
+                    ],
+                    "sources": {
+                        "firmware": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.0/firmware.bin",
+                        "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.0/bootloader.bin",
+                        "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.0/partitions.bin",
+                        "data": null
+                    },
+                    "analysis": {
+                        "method": "external_partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 39936,
+                        "analyzed_at": "2026-12-17T13:08:42Z",
+                        "etag": "\"0x8DE74BA935BA433\"",
+                        "last_modified": "Wed, 25 Feb 2026 22:09:41 GMT",
+                        "aux_inputs": {
+                            "bootloader": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.0/bootloader.bin",
+                            "partitions": "https://github.com/torlando-tech/pyxis/releases/download/v0.2.0/partitions.bin"
+                        }
+                    }
+                }
             }
         ],
-        "category": "t-deck"
+        "category": "t-deck",
+        "esp": "32"
     },
     {
         "name": "Ratdeck",
