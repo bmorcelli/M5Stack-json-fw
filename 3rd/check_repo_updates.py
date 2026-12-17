@@ -34,6 +34,8 @@ VERSION_METADATA_FIELDS = {
     "nb",
     "invalid",
     "install",
+    "analysis_error",
+    "analysis_retry",
 }
 ITEM_METADATA_FIELDS = {"esp"}
 

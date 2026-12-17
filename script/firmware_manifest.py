@@ -3,6 +3,7 @@ import os
 import re
 import struct
 import threading
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Tuple
@@ -31,6 +32,8 @@ LEGACY_VERSION_FIELDS = [
     "f2",
     "invalid",
     "install",
+    "analysis_error",
+    "analysis_retry",
 ]
 
 # Campos auxiliares declarados no upstream (3rd/database) que influenciam a
@@ -52,6 +55,54 @@ FULL_FLASH_DUMP_SIZES = {4 << 20, 8 << 20, 16 << 20, 32 << 20}
 
 class FirmwareAnalysisError(Exception):
     pass
+
+
+class TransientDownloadError(Exception):
+    """Falha de download que pode não se repetir (rate limit, 5xx, rede)."""
+
+
+# 403 entra aqui porque o GitHub responde 403 em downloads de release quando
+# aplica rate limit; o arquivo existe e deve ser reanalisado depois.
+TRANSIENT_HTTP_STATUS = {403, 408, 429, 500, 502, 503, 504}
+DOWNLOAD_RETRY_DELAYS = (2, 5, 10)
+
+_TRANSIENT_ERROR_RE = re.compile(
+    r"\b(403|408|429|50[0234])\b|Timeout|ConnectionError|TransientDownloadError"
+)
+
+
+def needs_retry(version: Dict[str, Any]) -> bool:
+    """Indica se uma versão marcada como inválida falhou por erro transitório
+    e deve ser analisada novamente."""
+    if version.get("analysis_retry"):
+        return True
+    if not version.get("invalid"):
+        return False
+    return bool(_TRANSIENT_ERROR_RE.search(str(version.get("analysis_error") or "")))
+
+
+def get_with_retry(session: Any, url: str, **kwargs: Any) -> Any:
+    """GET que repete em status/erros transitórios. Após esgotar as tentativas
+    levanta TransientDownloadError; outros status são devolvidos ao chamador."""
+    last_error = ""
+    for attempt in range(len(DOWNLOAD_RETRY_DELAYS) + 1):
+        if attempt:
+            time.sleep(DOWNLOAD_RETRY_DELAYS[attempt - 1])
+        try:
+            response = session.get(url, **kwargs)
+        except Exception as exc:
+            if requests is not None and not isinstance(exc, requests.RequestException):
+                raise
+            last_error = f"{type(exc).__name__}: {exc}"
+            continue
+        if response.status_code not in TRANSIENT_HTTP_STATUS:
+            return response
+        last_error = f"HTTP {response.status_code}"
+        try:
+            response.close()
+        except Exception:
+            pass
+    raise TransientDownloadError(f"{last_error} for url: {url}")
 
 
 def current_aux_inputs(version: Dict[str, Any]) -> Dict[str, Any]:
@@ -139,7 +190,7 @@ class RangeReader:
         if size <= 0:
             return b""
         headers = {"Range": f"bytes=0-{size - 1}"}
-        response = self.session.get(self.url, headers=headers, stream=True, timeout=self.timeout)
+        response = get_with_retry(self.session, self.url, headers=headers, stream=True, timeout=self.timeout)
         if response.status_code == 206:
             data = response.content
         elif response.status_code == 200:
@@ -164,7 +215,7 @@ class RangeReader:
 
     def read_full(self) -> bytes:
         """Download the complete file in a single GET request (no Range header)."""
-        response = self.session.get(self.url, stream=False, timeout=self.timeout)
+        response = get_with_retry(self.session, self.url, stream=False, timeout=self.timeout)
         response.raise_for_status()
         if not self.content_length:
             self._read_headers(response.headers)
@@ -190,7 +241,54 @@ def normalize_target(item: Dict[str, Any]) -> str:
     return text or "unknown"
 
 
+# esp_chip_id_t do ESP-IDF (components/bootloader_support/include/esp_app_format.h),
+# gravado no header estendido de toda imagem ESP (bootloader e app).
+ESP_CHIP_ID_TO_ESP = {
+    0x0000: "32",
+    0x0002: "s2",
+    0x0005: "c3",
+    0x0009: "s3",
+    0x000C: "c2",
+    0x000D: "c6",
+    0x0010: "h2",
+    0x0012: "p4",
+    0x0014: "c61",
+    0x0017: "c5",
+}
+# Onde uma imagem ESP pode começar: app/bootloader isolado (0x0), bootloader
+# em binário merged do ESP32/S2 (0x1000) e do P4/C5 (0x2000).
+ESP_IMAGE_PROBE_OFFSETS = (0x0, 0x1000, 0x2000)
+
+
+def detect_esp_from_image(data: bytes) -> Optional[str]:
+    """Lê o chip_id do header estendido de uma imagem ESP. None se não achar."""
+    for offset in ESP_IMAGE_PROBE_OFFSETS:
+        header = data[offset:offset + ESP_IMAGE_HEADER_LEN]
+        if len(header) < ESP_IMAGE_HEADER_LEN or header[0] != ESP_IMAGE_MAGIC:
+            continue
+        if not 1 <= header[1] <= ESP_IMAGE_MAX_SEGMENTS:
+            continue
+        chip_id = struct.unpack_from("<H", header, 12)[0]
+        if chip_id in ESP_CHIP_ID_TO_ESP:
+            return ESP_CHIP_ID_TO_ESP[chip_id]
+    return None
+
+
+def detect_esp_from_url(url: str, session: Any = None) -> Optional[str]:
+    """Baixa só o início do binário (bootloader) e detecta o chip pelo header."""
+    reader = RangeReader(url, session=session)
+    data = reader.read_header_chunk(max(ESP_IMAGE_PROBE_OFFSETS) + ESP_IMAGE_HEADER_LEN)
+    return detect_esp_from_image(data)
+
+
 def detect_esp(first_bytes: bytes) -> str:
+    detected = detect_esp_from_image(first_bytes)
+    if detected:
+        return detected
+    return detect_esp_by_strings(first_bytes)
+
+
+def detect_esp_by_strings(first_bytes: bytes) -> str:
     for token, value in (
         (b"esp32p4", "p4"),
         (b"esp32s2", "s2"),
@@ -739,6 +837,20 @@ def analyze_remote_firmware(version: Dict[str, Any], item: Dict[str, Any], sessi
     reader = RangeReader(url, session=session)
     reader.head()
     warnings: List[str] = []
+    version.pop("analysis_retry", None)
+    version.pop("analysis_error", None)
+
+    # O bootloader, quando declarado, é a fonte mais confiável do chip: é
+    # pequeno e sempre começa com o header da imagem ESP.
+    esp_from_image: Optional[str] = None
+    bootloader_url = version.get("bootloader")
+    if bootloader_url:
+        try:
+            esp_from_image = detect_esp_from_url(firmware_url(str(bootloader_url)), session=session)
+        except Exception as exc:
+            warnings.append(f"Bootloader chip detection failed: {type(exc).__name__}: {exc}")
+        if esp_from_image:
+            item["esp"] = esp_from_image
 
     # Step 1: download the first 0x9000 bytes for header + partition table analysis.
     try:
@@ -746,6 +858,8 @@ def analyze_remote_firmware(version: Dict[str, Any], item: Dict[str, Any], sessi
     except Exception as exc:
         version["invalid"] = True
         version["analysis_error"] = f"Failed to read firmware header: {type(exc).__name__}: {exc}"
+        if isinstance(exc, TransientDownloadError):
+            version["analysis_retry"] = True
         if reader.content_length:
             version["Fs"] = reader.content_length
         return version
@@ -759,8 +873,12 @@ def analyze_remote_firmware(version: Dict[str, Any], item: Dict[str, Any], sessi
         version["invalid"] = True
         return version
 
+    if not esp_from_image:
+        esp_from_image = detect_esp_from_image(header_chunk)
+        if esp_from_image:
+            item["esp"] = esp_from_image
     if "esp" not in item:
-        item["esp"] = detect_esp(header_chunk)
+        item["esp"] = detect_esp_by_strings(header_chunk)
 
     table_data = header_chunk[0x8000:0x9000] if len(header_chunk) >= 0x9000 else b""
     partitions = parse_partition_table(table_data, 0x8000)

@@ -6,6 +6,9 @@ from script.firmware_manifest import (
     analyze_remote_firmware,
     analyze_remote_firmware_batch,
     build_install_from_legacy,
+    detect_esp,
+    detect_esp_from_image,
+    needs_retry,
     parse_esp_image_size,
     parse_partition_table,
 )
@@ -52,6 +55,33 @@ class FakeSession:
         return FakeResponse(200, self.content, {"Content-Length": str(len(self.content))})
 
 
+class StatusSession:
+    def __init__(self, status):
+        self.status = status
+        self.get_calls = 0
+
+    def head(self, url, allow_redirects=True, timeout=20):
+        return FakeResponse(self.status)
+
+    def get(self, url, headers=None, stream=True, timeout=20):
+        self.get_calls += 1
+        return FakeResponse(self.status)
+
+
+class UrlSession:
+    """Serve conteúdos diferentes por URL (firmware x bootloader)."""
+
+    def __init__(self, files):
+        self.files = files
+        self.sessions = {url: FakeSession(content) for url, content in files.items()}
+
+    def head(self, url, allow_redirects=True, timeout=20):
+        return self.sessions[url].head(url, allow_redirects, timeout)
+
+    def get(self, url, headers=None, stream=True, timeout=20):
+        return self.sessions[url].get(url, headers=headers, stream=stream, timeout=timeout)
+
+
 class NotFoundSession:
     def head(self, url, allow_redirects=True, timeout=20):
         return FakeResponse(404)
@@ -60,10 +90,11 @@ class NotFoundSession:
         return FakeResponse(404)
 
 
-def esp_image(segment_data=b"ABCD", hash_appended=False):
+def esp_image(segment_data=b"ABCD", hash_appended=False, chip_id=0):
     header = bytearray(24)
     header[0] = 0xE9
     header[1] = 1
+    struct.pack_into("<H", header, 12, chip_id)
     header[23] = 1 if hash_appended else 0
     image = bytes(header)
     image += struct.pack("<II", 0x3F400020, len(segment_data))
@@ -210,6 +241,53 @@ class FirmwareManifestTests(unittest.TestCase):
         self.assertTrue(version["invalid"])
         self.assertIn("analysis_error", version)
         self.assertNotIn("install", version)
+
+    def test_detect_esp_reads_chip_id_from_header(self):
+        self.assertEqual(detect_esp_from_image(esp_image(chip_id=9)), "s3")
+        self.assertEqual(detect_esp_from_image(esp_image(chip_id=0x17)), "c5")
+        self.assertEqual(detect_esp_from_image(b"\xff" * 0x1000 + esp_image(chip_id=0)), "32")
+        self.assertEqual(detect_esp_from_image(b"\xff" * 0x2000 + esp_image(chip_id=0x12)), "p4")
+        self.assertIsNone(detect_esp_from_image(b"\x00" * 64))
+
+    def test_detect_esp_prefers_chip_id_over_strings(self):
+        # Firmware S3 que cita "esp32s2" em alguma biblioteca.
+        self.assertEqual(detect_esp(esp_image(b"esp32s2 esp32s3", chip_id=9)), "s3")
+
+    def test_analyze_remote_uses_bootloader_chip(self):
+        # App sem chip_id confiável (string de outro chip), bootloader S3.
+        firmware = esp_image(b"esp32s2__", chip_id=0xFFFF)
+        session = UrlSession({
+            "https://x/firmware.bin": firmware,
+            "https://x/bootloader.bin": esp_image(chip_id=9),
+        })
+        version = {"version": "1", "file": "https://x/firmware.bin", "bootloader": "https://x/bootloader.bin"}
+        item = {"category": "t-deck", "esp": "32"}
+
+        analyze_remote_firmware(version, item, session=session)
+
+        self.assertEqual(item["esp"], "s3")
+        self.assertNotIn("invalid", version)
+
+    @patch("script.firmware_manifest.DOWNLOAD_RETRY_DELAYS", (0, 0))
+    def test_analyze_remote_403_is_retryable(self):
+        session = StatusSession(403)
+        version = {"version": "1", "file": "https://x/firmware.bin"}
+
+        analyze_remote_firmware(version, {"category": "t-deck"}, session=session)
+
+        self.assertEqual(session.get_calls, 3)
+        self.assertTrue(version["invalid"])
+        self.assertTrue(version["analysis_retry"])
+        self.assertTrue(needs_retry(version))
+
+    def test_needs_retry_on_legacy_403_error(self):
+        version = {
+            "invalid": True,
+            "analysis_error": "Failed to read firmware header: HTTPError: 403 Client Error: Forbidden for url: x",
+        }
+        self.assertTrue(needs_retry(version))
+        version["analysis_error"] = "Failed to read firmware header: HTTPError: 404 Client Error: Not Found"
+        self.assertFalse(needs_retry(version))
 
     def test_analyze_remote_batch_handles_null_install(self):
         version = {"version": "1", "file": "firmware.bin", "install": None}

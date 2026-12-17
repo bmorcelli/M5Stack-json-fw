@@ -15,6 +15,7 @@ from script.firmware_manifest import (
     aux_inputs_changed,
     clear_derived_metadata,
     ensure_install_manifest,
+    needs_retry,
 )
 
 
@@ -141,7 +142,17 @@ def process_jsons(max_workers: int = 4, force_download_all: bool = False):
         for item in merged_data:
             for version in item.get("versions", []):
                 already_analyzed = "s" in version or bool(version.get("invalid"))
-                if already_analyzed and not aux_inputs_changed(version):
+                if already_analyzed and needs_retry(version):
+                    # Falha transitória anterior (rate limit, 5xx, rede):
+                    # limpa o estado inválido e tenta de novo.
+                    clear_derived_metadata(version)
+                    print(
+                        f"{item['name']} - {version.get('version', '?')} - "
+                        f"Reanalisando (falha transitória anterior)",
+                        flush=True,
+                    )
+                    tasks.append((item, version))
+                elif already_analyzed and not aux_inputs_changed(version):
                     print(f"{item['name']} - {version.get('version', '?')} - Ok", flush=True)
                     ensure_install_manifest(version, item)
                 else:
