@@ -1635,11 +1635,82 @@
                 }
             },
             {
-                "version": "2.6.9b",
+                "version": "2.6.10",
                 "published_at": "2026-05-11",
-                "file": "https://github.com/bmorcelli/Launcher/releases/download/2.6.9b/Launcher-lilygo-t-lora-pager.bin",
-                "invalid": true,
-                "analysis_error": "Failed to read firmware header: HTTPError: 404 Client Error: Not Found for url: https://github.com/bmorcelli/Launcher/releases/download/2.6.9b/Launcher-lilygo-t-lora-pager.bin"
+                "file": "https://github.com/bmorcelli/Launcher/releases/download/2.6.10/Launcher-lilygo-t-lora-pager.bin",
+                "Fs": 1520720,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 1455184,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 1455184,
+                        "partition_size": 2031616,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 2031616,
+                            "source_offset": 65536,
+                            "copy_size": 1455184,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "fat",
+                            "label": "sys",
+                            "role": "fat",
+                            "size": 1048576,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "fat",
+                            "label": "vfs",
+                            "role": "fat",
+                            "size": 2097152,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 2949120,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-17T14:23:57Z",
+                        "etag": "\"0x8DEAFA6597A6C7F\"",
+                        "last_modified": "Mon, 11 May 2026 21:43:33 GMT"
+                    }
+                }
             }
         ],
         "esp": "s3",
@@ -2233,6 +2304,488 @@
         "fid": "CFW9T05NFM0LDUW4AY1V13CEW55M0TEM",
         "esp": "s3",
         "category": "t-lora-pager"
+    },
+    {
+        "name": "Monster for Cyberspace",
+        "author": "oumike",
+        "description": "What it is: a standalone client for cyberspace.online, a retro text-only social network: cIRC chat rooms, C-Mail, the Feed, Guilds, People, Notes and Search, with an LVGL UI, keyboard and touch, themes and a web config page served by the device.",
+        "cover": "https://raw.githubusercontent.com/oumike/monster-cyberspace/main/docs/screenshots/mesh-deck/home.png",
+        "github": "https://github.com/oumike/monster-cyberspace",
+        "fid": "CFWW6WTMYWDUKLXNMQGVXUGXISXKRJ3F",
+        "versions": [
+            {
+                "version": "v4.1.3",
+                "published_at": "2026-12-17",
+                "file": "https://github.com/oumike/monster-cyberspace/releases/download/v4.1.3/monster-cyberspace-pager-v4.1.3-ota.bin",
+                "Fs": 3378848,
+                "nb": true,
+                "ao": 0,
+                "as": 3378848,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 3378848,
+                        "partition_size": 3378848,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3378848,
+                            "source_offset": 0,
+                            "copy_size": 3378848,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-17T14:23:57Z",
+                        "etag": "\"0x8DF5BE40B15D8C8\"",
+                        "last_modified": "Thu, 17 Dec 2026 02:18:30 GMT"
+                    }
+                }
+            },
+            {
+                "version": "v4.1.2",
+                "published_at": "2026-12-14",
+                "file": "https://github.com/oumike/monster-cyberspace/releases/download/v4.1.2/monster-cyberspace-pager-v4.1.2-ota.bin",
+                "Fs": 3376624,
+                "nb": true,
+                "ao": 0,
+                "as": 3376624,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 3376624,
+                        "partition_size": 3376624,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3376624,
+                            "source_offset": 0,
+                            "copy_size": 3376624,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-17T14:23:57Z",
+                        "etag": "\"0x8DF5992ACCAC298\"",
+                        "last_modified": "Mon, 14 Dec 2026 03:31:00 GMT"
+                    }
+                }
+            },
+            {
+                "version": "v4.1.1",
+                "published_at": "2026-12-12",
+                "file": "https://github.com/oumike/monster-cyberspace/releases/download/v4.1.1/monster-cyberspace-pager-v4.1.1-ota.bin",
+                "Fs": 3376608,
+                "nb": true,
+                "ao": 0,
+                "as": 3376608,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 3376608,
+                        "partition_size": 3376608,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3376608,
+                            "source_offset": 0,
+                            "copy_size": 3376608,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-17T14:23:57Z",
+                        "etag": "\"0x8DF57F137397B4F\"",
+                        "last_modified": "Sat, 12 Dec 2026 01:42:43 GMT"
+                    }
+                }
+            },
+            {
+                "version": "v4.1.0",
+                "published_at": "2026-12-11",
+                "file": "https://github.com/oumike/monster-cyberspace/releases/download/v4.1.0/monster-cyberspace-pager-v4.1.0-ota.bin",
+                "Fs": 3410688,
+                "nb": true,
+                "ao": 0,
+                "as": 3410688,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 3410688,
+                        "partition_size": 3410688,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3410688,
+                            "source_offset": 0,
+                            "copy_size": 3410688,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-17T14:23:57Z",
+                        "etag": "\"0x8DF573657F18878\"",
+                        "last_modified": "Fri, 11 Dec 2026 03:25:02 GMT"
+                    }
+                }
+            },
+            {
+                "version": "v4.0.1",
+                "published_at": "2026-12-10",
+                "file": "https://github.com/oumike/monster-cyberspace/releases/download/v4.0.1/monster-cyberspace-pager-v4.0.1-ota.bin",
+                "Fs": 3383632,
+                "nb": true,
+                "ao": 0,
+                "as": 3383632,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 3383632,
+                        "partition_size": 3383632,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3383632,
+                            "source_offset": 0,
+                            "copy_size": 3383632,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-17T14:23:57Z",
+                        "etag": "\"0x8DF5667CEBAED75\"",
+                        "last_modified": "Thu, 10 Dec 2026 02:46:35 GMT"
+                    }
+                }
+            },
+            {
+                "version": "v4.0.0",
+                "published_at": "2026-12-08",
+                "file": "https://github.com/oumike/monster-cyberspace/releases/download/v4.0.0/monster-cyberspace-pager-v4.0.0-ota.bin",
+                "Fs": 3383280,
+                "nb": true,
+                "ao": 0,
+                "as": 3383280,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 3383280,
+                        "partition_size": 3383280,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3383280,
+                            "source_offset": 0,
+                            "copy_size": 3383280,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-17T14:23:57Z",
+                        "etag": "\"0x8DF5561577D0260\"",
+                        "last_modified": "Tue, 08 Dec 2026 19:27:47 GMT"
+                    }
+                }
+            },
+            {
+                "version": "v3.3.0",
+                "published_at": "2026-12-01",
+                "file": "https://github.com/oumike/monster-cyberspace/releases/download/v3.3.0/monster-cyberspace-pager-v3.3.0-ota.bin",
+                "Fs": 3383280,
+                "nb": true,
+                "ao": 0,
+                "as": 3383280,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 3383280,
+                        "partition_size": 3383280,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3383280,
+                            "source_offset": 0,
+                            "copy_size": 3383280,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-17T14:23:57Z",
+                        "etag": "\"0x8DF4F698464D649\"",
+                        "last_modified": "Tue, 01 Dec 2026 05:11:12 GMT"
+                    }
+                }
+            },
+            {
+                "version": "v3.2.2",
+                "published_at": "2026-11-30",
+                "file": "https://github.com/oumike/monster-cyberspace/releases/download/v3.2.2/monster-cyberspace-pager-v3.2.2-ota.bin",
+                "Fs": 3383136,
+                "nb": true,
+                "ao": 0,
+                "as": 3383136,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 3383136,
+                        "partition_size": 3383136,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3383136,
+                            "source_offset": 0,
+                            "copy_size": 3383136,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-17T14:23:58Z",
+                        "etag": "\"0x8DF4F128C2C32D9\"",
+                        "last_modified": "Mon, 30 Nov 2026 18:48:38 GMT"
+                    }
+                }
+            },
+            {
+                "version": "v3.2.1",
+                "published_at": "2026-11-29",
+                "file": "https://github.com/oumike/monster-cyberspace/releases/download/v3.2.1/monster-cyberspace-pager-v3.2.1-ota.bin",
+                "Fs": 3383136,
+                "nb": true,
+                "ao": 0,
+                "as": 3383136,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 3383136,
+                        "partition_size": 3383136,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3383136,
+                            "source_offset": 0,
+                            "copy_size": 3383136,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-17T14:23:58Z",
+                        "etag": "\"0x8DF4DAE60F0345B\"",
+                        "last_modified": "Sun, 29 Nov 2026 00:19:05 GMT"
+                    }
+                }
+            },
+            {
+                "version": "v3.2.0",
+                "published_at": "2026-11-28",
+                "file": "https://github.com/oumike/monster-cyberspace/releases/download/v3.2.0/monster-cyberspace-pager-v3.2.0-ota.bin",
+                "Fs": 3382640,
+                "nb": true,
+                "ao": 0,
+                "as": 3382640,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 3382640,
+                        "partition_size": 3382640,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3382640,
+                            "source_offset": 0,
+                            "copy_size": 3382640,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-17T14:23:58Z",
+                        "etag": "\"0x8DF4CEB9C62AC0E\"",
+                        "last_modified": "Sat, 28 Nov 2026 01:04:53 GMT"
+                    }
+                }
+            }
+        ],
+        "category": "t-lora-pager",
+        "esp": "s3"
     },
     {
         "name": "Ratdeck",
