@@ -67,7 +67,7 @@ TRANSIENT_HTTP_STATUS = {403, 408, 429, 500, 502, 503, 504}
 DOWNLOAD_RETRY_DELAYS = (2, 5, 10)
 
 _TRANSIENT_ERROR_RE = re.compile(
-    r"\b(403|408|429|50[0234])\b|Timeout|ConnectionError|TransientDownloadError"
+    r"HTTPError: (403|408|429|50[0234])\b|Timeout|ConnectionError|TransientDownloadError"
 )
 
 
@@ -79,6 +79,12 @@ def needs_retry(version: Dict[str, Any]) -> bool:
     if not version.get("invalid"):
         return False
     return bool(_TRANSIENT_ERROR_RE.search(str(version.get("analysis_error") or "")))
+
+
+def _is_bot_challenge(response: Any) -> bool:
+    """403 de desafio anti-bot (Cloudflare) não passa com novas tentativas."""
+    headers = getattr(response, "headers", None) or {}
+    return str(headers.get("cf-mitigated") or headers.get("Cf-Mitigated") or "").lower() == "challenge"
 
 
 def get_with_retry(session: Any, url: str, **kwargs: Any) -> Any:
@@ -95,6 +101,8 @@ def get_with_retry(session: Any, url: str, **kwargs: Any) -> Any:
                 raise
             last_error = f"{type(exc).__name__}: {exc}"
             continue
+        if _is_bot_challenge(response):
+            raise FirmwareAnalysisError(f"Blocked by anti-bot challenge (Cloudflare) for url: {url}")
         if response.status_code not in TRANSIENT_HTTP_STATUS:
             return response
         last_error = f"HTTP {response.status_code}"

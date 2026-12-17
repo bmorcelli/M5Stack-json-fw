@@ -1737,19 +1737,66 @@
         "devices": [
             {
                 "name": "tdeck",
-                "asset_contains": "faro-tdeck-0.10.2-merged.bin",
+                "asset_contains": "faro-tdeck-[0-9]*-merged.bin",
                 "json": "t-deck.json"
             },
             {
                 "name": "tdeckpro",
                 "variant": "Max",
-                "asset_contains": "faro-tdeck-max-0.10.2-merged.bin",
+                "asset_contains": "faro-tdeck-max-[0-9]*-merged.bin",
                 "json": "t-deck-pro.json"
             },
             {
                 "name": "thinknonem9",
-                "asset_contains" :"faro-thinknode-m9-0.10.2-merged.bin",
+                "asset_contains": "faro-thinknode-m9-[0-9]*-merged.bin",
                 "json": "elecrow_thinknode_m9.json"
+            }
+        ]
+    },
+    {
+        "name": "SigurdOS",
+        "repo_owner": "hermes-gadget",
+        "repo_name": "SigurdOS-tdeck",
+        "author": "hermes-gadget",
+        "pre_release": true,
+        "cover": "https://github.com/hermes-gadget/SigurdOS-tdeck/raw/refs/heads/dev/docs/SigurdOS_Banner.png",
+        "github": "https://github.com/hermes-gadget/SigurdOS-tdeck",
+        "description": "Standalone off-grid LoRa mesh messaging firmware for the LilyGo T-Deck (ESP32-S3 + SX1262 + ST7789 240\u00d7320 TFT touchscreen + physical QWERTY keyboard).",
+        "fid_prefix": "SigurdOS",
+        "devices": [
+            {
+                "name": "tdeck",
+                "asset_contains": "sigurdos-tdeck-full.bin",
+                "json": "t-deck.json"
+            }
+        ]
+    },
+    {
+        "name": "MeshCom",
+        "repo_owner": "icssw-org",
+        "repo_name": "MeshCom-Firmware",
+        "author": "icssw-org",
+        "cover": "https://github.com/icssw-org.png",
+        "github": "https://github.com/icssw-org/MeshCom-Firmware",
+        "description": "MeshCom is a text-based off-grid messaging firmware for amateur radio operators, using LoRa and the APRS protocol to build a mesh network in the 70cm band.",
+        "fid_prefix": "MeshCom",
+        "devices": [
+            {
+                "name": "tdeck",
+                "asset_contains": "t_deck.bin",
+                "json": "t-deck.json"
+            },
+            {
+                "name": "tdeckplus",
+                "variant": "Plus",
+                "asset_contains": "t_deck_plus.bin",
+                "json": "t-deck.json"
+            },
+            {
+                "name": "tdeckpro",
+                "variant": "Pro",
+                "asset_contains": "t_deck_pro.bin",
+                "json": "t-deck-pro.json"
             }
         ]
     },

@@ -280,6 +280,22 @@ class FirmwareManifestTests(unittest.TestCase):
         self.assertTrue(version["analysis_retry"])
         self.assertTrue(needs_retry(version))
 
+    def test_analyze_remote_cloudflare_challenge_is_permanent(self):
+        class ChallengeSession(StatusSession):
+            def get(self, url, headers=None, stream=True, timeout=20):
+                self.get_calls += 1
+                return FakeResponse(403, headers={"cf-mitigated": "challenge"})
+
+        session = ChallengeSession(403)
+        version = {"version": "1", "file": "https://x/firmware.bin"}
+
+        analyze_remote_firmware(version, {"category": "t-deck"}, session=session)
+
+        self.assertEqual(session.get_calls, 1)
+        self.assertTrue(version["invalid"])
+        self.assertNotIn("analysis_retry", version)
+        self.assertFalse(needs_retry(version))
+
     def test_needs_retry_on_legacy_403_error(self):
         version = {
             "invalid": True,
