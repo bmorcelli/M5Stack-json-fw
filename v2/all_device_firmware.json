@@ -51212,7 +51212,7 @@
     ],
     "author": "michael wxh",
     "github": "https://github.com/sipjjeo/cardputer-fm-radio-v2",
-    "download": 4,
+    "download": 5,
     "versions": [
       {
         "version": "2.0.0",
@@ -51327,7 +51327,7 @@
     ],
     "author": "michael wxh",
     "github": "https://github.com/sipjjeo/cardputer-fm-radio-v2",
-    "download": 4,
+    "download": 5,
     "versions": [
       {
         "version": "2.0.0",
@@ -68498,7 +68498,7 @@
     "_id": "1897200000000002022",
     "fid": "1897200000000002022",
     "name": "Dictionary",
-    "description": "Dictionary App (for JSONL dictionaries) (ASCII ONLY)\n\nQuick start:\n\nCreate a file, put this in it :\n{\"\":\"Cardputer\",\"d\":[\"Portable ESP32-S3 development terminal.\",\"Features a 56-key keyboard, 1.14 inch LCD, and IR/Speaker/Mic.\"]}\n{\"\":\"CPU\",\"d\":[\"Xtensa dual-core 32-bit LX7.\",\"Running at 240MHz.\",\"Includes AI/Vector instructions.\"]}\nPut on the sd card.\nLoad and check if it works :)\n\n(Or search for compact-dictionaries on GitLab and download a premade full dictionary).\n\nFeatures:\n\nAutocomplete like search\nPrompt to reload last-used file on start.\nUses binary search (requires alphabetically sorted files). Should be reasonably fast for 100+MB files and more.\n\nFile Format:\n\nJSONL (one entry per line).\nStructure: {\"\": \"word\", \"d\": [\"definitions\"]}.\nMax 4KB per line.",
+    "description": "Dictionary\n\nv0.02\n\nRebuilt with the NNOs v0.6 release. Can erase flash:/ (the SD card is not touched).\n\n---\n\n## Dictionary\n\nA dictionary app for JSONL dictionaries: search as you type, even in files of 100 MB and more.\n\n### Quick start\n\nCreate a file and put this in it:\n\n    {\"\":\"CPU\",\"d\":[\"Xtensa dual-core 32-bit LX7.\",\"Running at 240MHz.\",\"Includes AI/Vector instructions.\"]}\n    {\"\":\"Cardputer\",\"d\":[\"Portable ESP32-S3 development terminal.\",\"Features a 56-key keyboard, 1.14 inch LCD, and IR/Speaker/Mic.\"]}\n\nPut it on the SD card, start the app, press **Space** to pick the file, and check that it works :)\n\n(Or search for compact-dictionaries on GitLab and download a premade full dictionary.)\n\n### Keys\n\n- **Type** a word: the list jumps to the closest entry.\n- **Up / Down** (Fn + ; / Fn + .): move in the list.\n- **Enter:** open the definition. Up / Down scroll it, **Backspace** or **Esc** goes back to the list.\n- At start: **Enter** reopens the last file, **Space** picks a new one.\n- **Esc** on the list: quit.\n\n### Features\n\n- Autocomplete-like search\n- Remembers the last-used file\n- Binary search: reasonably fast for 100+ MB files\n\n### File format\n\n- JSONL, one entry per line.\n- Structure: `{\"\": \"word\", \"d\": [\"definitions\"]}`.\n- The file must be sorted by byte order: case-sensitive, so all capitalised words come before all lowercase ones (plain `sort` with `LC_ALL=C` does it).\n- Definitions are shown up to about 4 KB per entry.\n- ASCII is safest. UTF-8 files sorted by bytes work too; accented letters show only if the font has them.\n\nAn SD card is required (\"Please insert SDcard\" otherwise).\n\nThird-party licences: [THIRD_PARTY_NOTICES.md](https://github.com/tabozen/UcPlayground/blob/main/THIRD_PARTY_NOTICES.md)\n\nContact: databoz@proton.me",
     "cover": "https://m5burner-cdn.m5stack.com/cover/2427390046574b67d2a5df7793cc787a.png",
     "category": "cardputer",
     "tags": [
@@ -74869,7 +74869,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78741,
+    "download": 78742,
     "versions": [
       {
         "version": "v1.5.2",
@@ -75182,7 +75182,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78741,
+    "download": 78742,
     "versions": [
       {
         "version": "v1.5.2",
@@ -83518,7 +83518,7 @@
     ],
     "author": "AFGgust",
     "github": "https://afgust.com/products/gruvpakt/",
-    "download": 47,
+    "download": 48,
     "versions": [
       {
         "version": "0.6.897",
@@ -83802,6 +83802,63 @@
             "analyzed_at": "2026-11-28T01:53:50Z",
             "etag": "\"D111DC7A4FBF50963ACEDC878C8D39C4\"",
             "last_modified": "Fri, 27 Nov 2026 17:09:38 GMT"
+          }
+        }
+      },
+      {
+        "version": "0.7.240",
+        "version_id": "2133059980109410306",
+        "published_at": "2026-12-17",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2115395465862520833/2115790204373901313/2133059980109410306/bin/2133059980109410307.bin",
+        "Fs": 3647824,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 131072,
+        "as": 3516752,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "tab5",
+          "app": {
+            "source_offset": 131072,
+            "image_size": 3516752,
+            "partition_size": 4194304,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 4194304,
+              "source_offset": 131072,
+              "copy_size": 3516752,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "storage",
+              "role": "fat",
+              "size": 7733248,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T02:09:10Z",
+            "etag": "\"CE4CEED7CCD5E9CB5E5C9386621907B0\"",
+            "last_modified": "Wed, 16 Dec 2026 04:41:44 GMT"
           }
         }
       }
@@ -87282,6 +87339,72 @@
             "analyzed_at": "2026-11-05T19:03:30Z",
             "etag": "\"4E07D653E21D3AB1F22B4AE3D493A0C2\"",
             "last_modified": "Sat, 07 Jun 2025 02:21:04 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "2133229934905520130",
+    "fid": "2133229934905520130",
+    "name": "GhostWatch",
+    "description": "GhostWatch is a 100% defensive, passive-first RF & GNSS anti-spoofing sentinel, hardware Wi-Fi CSI motion radar, and counter-surveillance toolkit for the M5Stack Cardputer-Adv (ESP32-S3).\n\nWorks Standalone AND Hybrid with an ESP32-C6 Ghost Board (via Rabbit-Labs BabelFin 14-pin EXT adapter or Grove UART):\n\n\u2022 Standalone Mode (Cardputer-Adv only):\n  - Native ESP32-S3 Hardware Wi-Fi CSI Motion Radar (4-feature MAD-calibrated DSP, 4-path SCOPE spatial radar, and experimental 20 Hz VITALS breathing estimator)\n  - Armable Perimeter / Hotel-Room Tripwire Sentry with 5s exit countdown & breach log\n  - 2.4 GHz Wi-Fi Occupancy Spectrum & Jamming Delta Monitor\n  - Hidden Streaming Camera OUI & Signal Detector + Audio Geiger Counter Foxhunt (ES8311 speaker / headphone jack)\n  - 8 Persistent GPS-Free RF Fingerprint Zones (stored in NVS)\n  - 5 Built-in Spoof / Jam / Drone Simulators for indoor testing & demos\n  - OPSEC Suite: 1-key Privacy/Filming Mode (masks MACs & SSIDs), Boot Security PIN + Silent Duress Wipe PIN, and Watch / Ignore MAC Lists\n  - Hidden Konami-Code TSCM Vault (Passive Wi-Fi Deauth/Evil-Twin IDS, Surveillance Watchlist, Room Bug Sweep Delta, 13-Ch Monitor, Probe Tracker & OPSEC Blackout)\n\n\u2022 Hybrid C6 Board Mode (auto-detected on EXT GPIO 13/15 or Grove GPIO 2/1 @ 115200 bps):\n  - Automatically upgrades to hardware Wi-Fi 6 CSI, 16-ch IEEE 802.15.4 2.4 GHz Energy Detection spectrum, BLE 5 passive observer (AirTag/SmartTag/Tile/FMDN owner-state, covert TSCM signatures, ASTM F3411 Drone Remote ID), and multi-constellation GNSS skyplot anti-spoofing fusion.\n\nControls:\n  1-7 or , / : Switch pages | ; / . : Move cursor | Enter : Select / Arm\n  V : CSI View (Graph / 4-Path SCOPE / VITALS) | R : 15s Room Calibration\n  P : Privacy Mode | W : Watch MAC | I : Ignore MAC | M : Mute Geiger\n  S : Cycle Sim | Z : Save RF Zone | U : Cycle C6 UART Pins\n\n100% passive and defensive \u2014 no deauth, jamming, or offensive transmission features.\nSource & Web Flasher: https://github.com/anubisdarkwatch/GhostWatch",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2133228865378971650/2133229934905520130/2133229934913908738/cover/2133229934913908740.png",
+    "category": "cardputer",
+    "tags": [
+      "Tools",
+      "Security Research",
+      "Productivity",
+      "Utilities"
+    ],
+    "author": "Anubisdarkwatch 0",
+    "github": "https://github.com/anubisdarkwatch/GhostWatch",
+    "download": 1,
+    "versions": [
+      {
+        "version": "3.1",
+        "version_id": "2133229934913908738",
+        "published_at": "2026-12-17",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2133228865378971650/2133229934905520130/2133229934913908738/bin/2133229934913908739.bin",
+        "Fs": 1078704,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1013168,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1013168,
+            "partition_size": 2621440,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 2621440,
+              "source_offset": 65536,
+              "copy_size": 1013168,
+              "required": true,
+              "source": "firmware"
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T02:09:10Z",
+            "etag": "\"2B065A8834B273F1E7638C9240408123\"",
+            "last_modified": "Wed, 16 Dec 2026 15:57:04 GMT"
           }
         }
       }
@@ -112493,7 +112616,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 108479,
+    "download": 108481,
     "versions": [
       {
         "version": "2.4.10",
@@ -113008,7 +113131,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 108479,
+    "download": 108481,
     "versions": [
       {
         "version": "2.4.10",
@@ -134412,7 +134535,7 @@
     ],
     "author": "jsaludes",
     "github": "https://github.com/jsaludes/mccc",
-    "download": 264,
+    "download": 265,
     "versions": [
       {
         "version": "v1.2-English",
@@ -134584,7 +134707,7 @@
     ],
     "author": "jsaludes",
     "github": "https://github.com/jsaludes/mccc",
-    "download": 264,
+    "download": 265,
     "versions": [
       {
         "version": "v1.2-English",
@@ -147102,7 +147225,7 @@
     "_id": "1897200000000001348:cardputer",
     "fid": "1897200000000001348",
     "name": "NNOs - NoName Operating System",
-    "description": "**Updated**\nAdded usb audio support (fn + o modal) / Barely tested, needs a powered hub afaik.\n\nSignificant rework:\n- Runs on hybrid arduino3/espidf\n- New logging system wired to fn + d, configured via fn+g\n- SndRec32 can open pls file exclusively containing web radios links (mp3, 128kbps only), display a menu and hopefully play them correctly\n- ImageViewer received png and jpg performance enhancement and bugfix\n- DosEdit is more stable and capable\n- Added Micropython (with capability to run .py files you would have created with DosEdit for example) and a REPL. Super experimental though.\n- Added a MicroCLI to run some orphaned commands not found in apps\n- Greatly enhanced IRCamera app for Thermal module (mlx90640)\n- CardKB2 and ble keyboard support via dedicated apps\n- STOrk app (mimic a stork toy that distord voice) buggy app nonetheless\n- Latest Ardugurl BUT without IRAM_ATTR so lower performance than standalone (by design)\n- few more modals, driver improvements etc... \n\nA snappy, all-in-one OS suite packing 20+ apps for your Cardputer!\nPlay Ardugurl and Chip8, or use DosEdit, SndRec32, Canary, and a REPL Calc.\nFeatures advanced keyboard modes and global Fn-shortcuts.\nFull disclosure: rushed release! Expect bugs, crashes, and weird UI quirks :) (use Esc, left arrow, del or reset if stuck !)\nSD card heavily required. Download it, break it, and kindly report the bugs!\n\nAcknowledgments:\nMassive thanks to the developers of the libraries that make this possible (among others): M5Unified & M5Cardputer, ggwave (for data over sound), minimp3 (by lieff), JPEGDEC/PNGdec (by bitbank2), FastLED, and NimBLE-Arduino.\n\nTL;DR:\nNNOs (NoName Operating System) is a fast, all-in-one suite that turns your Cardputer into a proper pocket Swiss Army knife. I got tired of flashing different apps every time I needed a specific tool, so I packed over 20 of them into one highly responsive build.\n\nI rushed this release (feel free to ask why). The experience isn't fully unified yet, the UI might jump around a bit depending on the app, and there are absolutely some crashes hiding in there. I still have to debug and polish things, but it's surprisingly usable. Don't depend on it for life-support, and kindly report bugs!\n\u2328\ufe0f Advanced Keyboard Modes & Global Shortcuts\n\nBecause diving into menus is slow, I've hardcoded global shortcuts and custom keyboard layers directly into the driver. You can use these anywhere in the OS.\n\nGlobal Fn-Shortcuts (Hold Fn + Key):\n\n    w: WiFi Modal\n\n    z: BLE Modal\n\n    y: Battery Modal\n\n    k: Clock Modal\n\n    l: LED Modal\n\n    u: USB Modal\n\n    j: Joystick Modal\n\n    b: GPIO Button Modal\n\n    d: Diagnostic Modal\n\n    c: Cycle Display\n\n    s: Silent Screenshot (Saves directly to SD)\n\n    - / =: Volume Down / Volume Up\n\nHardware Sleep:\n\n    G0 Button (Side): Press at any time to drop into instant light-sleep and save battery. Press any key to wake back up instantly.\n\nKeyboard Modes (Tap modifiers to lock layers):\n\n    Caps Lock: Double-tap Shift\n\n    Fn Lock: Double-tap Fn\n\n    Sticky Fn: Single-tap Opt. The very next key you press will use the Fn layer, then it auto-reverts to normal.\n\n    Strict Navigation: Double-tap Alt. Maps the right-side symbol keys (;, ., ,, /) into a one-handed directional pad.\n\n\n\ud83d\udee0\ufe0f App Survival Guide\n\nSince some of these apps have custom controls, here is a quick guide on how to actually use them:\n\nCardputer Canary (Network Monitor)\nA powerful uptime and status monitor. It loads a CSV file from your SD card. Your CSV needs at least an Alias and a Target, but can also specify Type (PING, HTTP, HTTPS, DNS), Payload, Headers, and Interval.\n\n    Press m to toggle between the dense Matrix view and the detailed List view.\n\n    Shows active UP/DOWN/WARN status and ping response times.\nExample file:\nAlias,Target,Type,Payload,Headers,Interval\nROUTER,192.168.1.1,PING,,,60\nGOOGLE,google.com,PING,,,300\nMY-SITE,example.com,HTTP,Example Domain,User-Agent:Cardputer/1.0,300\nDNS-TEST,one.one.one.one,DNS,1.0.0.1,,60\nBAD-URL,nonexistent.test,HTTP,,,60\nHIGH-LAT,8.8.8.8,PING,,,5\n\nSndRec32 (WinAudio)\nA classic sound recorder.\n\n    Use keys 3, 4, 5, 6, 7 to activate the top UI buttons (Seek Back, Seek Fwd, Play/Pause, Stop, Record).\n\n    Press l to load a new file.\n\n    It records 16-bit 8000Hz WAVs to a folder called sd:/Esprec32/. Stop playback to be able to record. It also plays MP3s.\n\nREPL Calculator\nA Read-Eval-Print-Loop calculator. Type an expression and press Enter.\n\n    Supports variables (x = 5 + pi), hex conversions (toHex(255)), and math functions (sin(), sqrt(), f2c()).\n\n    Holds your last result in the variable ans.\n\n    Type help to see all available commands.\n\nDosEdit\nA text editor paying tribute to the MS-DOS days. Type your text normally.\n\n    Press the MENU (or ESC) key to jump focus to the top menu bar where you can Save, Open, or Copy/Paste lines.\n\n    Use arrow keys to navigate the dropdowns.\n\nIcon Editor\nPixel art on the go.\n\n    Use the arrow keys to move the cursor, and Enter to toggle pixels.\n\n    Hit the MENU key to open the options to Save/Load BMPs, or export your drawing directly into a C++ byte array in sd:/icons/icon_code.txt.\n\nCarlendar\nAn offline calendar viewer. Put a calendar.ics file on your SD root and let it parse the events.\n\n    Use [ and ] to navigate backward and forward between months or days.\n\n    Press t to jump back to today.\n\n    Press j to jump to a specific date (YYYY-MM-DD), or s to text-search your events.\n\nImage Viewer\nOpen a .jpg, .png, or .bmp via the file selector.\n\n    Once the image is open, use the Left and Right arrow keys to instantly cycle through all other images in that same folder.\n\n    Press Up to open the file selector again.\n\nIR Camera\n(Requires the MLX90640 unit).\n\n    Press Enter to cycle through the temperature scales (Human, Fridge, Full range).\n\n    Press Right (Forward) to toggle fullscreen mode.\n\nContact: databoz@proton.me (feedback, hate mail, and bug reports welcome!)",
+    "description": "NNOs - NoName Operating System\n\nv0.6\n\nNew home and lock screen, themes, Settings (Fn + Space) instead of the Fn modals, Terminal with SSH, Remote screen over Wi-Fi and USB, Wi-Fi Wiz rewrite, USB host and device. Can erase flash:/ (the SD card is not touched).\n\n---\n\n## NNOs: the NoName Operating System\n\nNNOs is a fast, all-in-one suite that turns your Cardputer into a proper pocket Swiss Army knife: **39 apps in one firmware**. I got tired of flashing different apps every time I needed a specific tool, so I packed them into one highly responsive build. An SD card is strongly recommended.\n\n### Getting started\n\n1. Flash it. You land on the home screen (press any key if the lock screen shows).\n2. Type a few letters to filter the apps, Enter to launch. Tab switches the view (Welcome, Grid, List).\n3. **Esc** leaves an app. **Fn + Space** opens Settings from anywhere.\n4. Stuck? Esc, the left arrow or Del go back. **Fn + Shift + R** restarts the device at once.\n\n### What's new in v0.6\n\n- A new home screen and **lock screen** (Esc on the home screen locks; any key unlocks), with **themes** and settings kept on the device's flash\n- **Settings** (Fn + Space) replaces the Fn modals\n- **Terminal:** a bash-like shell with 70+ commands (ls, grep, sed, find, tar, curl, wget, ping, top, mpg123, \u2026), an SSH client and an **SSH server**\n- **MicroPython:** open and run the .py files you write in DosEdit\n- **Remote screen:** the device screen in a web browser, over Wi-Fi or USB\n- **Wi-Fi Wiz**, rewritten: networks, channels, signal graph, hunt mode, link tests, WiGLE log, CSI\n- **USB** (Settings > Ports > USB, \"Use for\"): set to Computer, the Cardputer becomes a network adapter, keyboard and mouse, SD card drive and sound card for your PC. Set to Devices, it hosts keyboards, mice, storage and USB sound cards (a powered hub helps).\n- Latest **Ardugurl**, slower than the standalone Ardugurl firmware (by design)\n\n### Apps\n\n- **Network:** Wi-Fi Wiz, Cardputer Canary, Weather, Gemini, IRC, BLE Radar, Walkie Talkie\n- **Tools:** Files, DosEdit, Terminal, MicroPython, Calculator (REPL Calc), Dictionary, Carlendar, Almanac, Image Viewer, Globe, SndRec32, STOrk, LPC Wizard, UART Terminal, BLE Companion, Log viewer\n- **Games:** Ardugurl, Chip8, WalnutCGB, 2048, Snake, Bouncing Ball (needs a motion sensor: Cardputer-Adv)\n- **Hardware:** Sound Meter, Air Monitor, Gamepad, Mouse Jiggler, TimerCam, IR Camera (with an MLX90640 thermal unit), Camera and Thermal Overlay (shown once an M5 TimerCam unit is plugged in)\n\n### \u2328\ufe0f Keyboard\n\n**Global shortcuts (hold Fn + key)**, anywhere:\n\n- **Space:** Settings\n- **S:** silent screenshot (saved to the SD card)\n- **- / =:** volume down / up (hold to ramp)\n- **[ / ]:** brightness down / up\n- **T:** cycle the font size\n- **C:** cycle display\n- **Shift + R:** restart now\n\n**Keyboard modes** (tap modifiers to lock layers):\n\n- **Caps Lock:** double-tap Shift\n- **Fn Lock:** double-tap Fn\n- **Sticky Fn:** single-tap Opt. The very next key uses the Fn layer, then it reverts to normal.\n- **Strict Navigation:** double-tap Alt. Maps the right-side symbol keys (; . , /) into a one-handed directional pad.\n\n**Hardware sleep:** press the G0 side button to drop into light sleep and save battery. Press G0 again to wake up.\n\n### Settings\n\nFn + Space opens **Settings** from anywhere, and Esc brings you back. Everything the old Fn modals did is there now:\n\n- **Network:** Wi-Fi, Remote screen, SSH\n- **Radio:** Bluetooth, Mesh (CardKB2 keyboard)\n- **Input:** BLE keyboard, M5 joystick, GPIO buttons, Gamepad\n- **Display:** Themes, Home & lock, Lights (LED)\n- **Sound**, **Power** (battery), **Storage**, **Sensors**\n- **Ports:** USB (charging, computer or devices; USB sound card)\n- **System:** Date & time, Logs, Diagnostics\n\n### \ud83d\udee0\ufe0f App survival guide\n\n**Cardputer Canary (network monitor):** an uptime and status monitor. It loads a CSV file from your SD card (default sd:/targets/home.csv, and it remembers the last one). Your CSV needs at least an Alias and a Target, and can also specify Type (PING, HTTP, HTTPS, DNS; PING by default), Payload, Headers and Interval (60 s by default).\n\n- Press **m** to toggle between the dense Matrix view and the detailed List view.\n- Shows UP/DOWN/WARN status and ping times (a ping over 200 ms is WARN).\n\nExample file:\n\n    Alias,Target,Type,Payload,Headers,Interval\n    ROUTER,192.168.1.1,PING,,,60\n    GOOGLE,google.com,PING,,,300\n    MY-SITE,example.com,HTTP,Example Domain,User-Agent:Cardputer/1.0,300\n    DNS-TEST,one.one.one.one,DNS,1.0.0.1,,60\n    BAD-URL,nonexistent.test,HTTP,,,60\n    HIGH-LAT,8.8.8.8,PING,,,5\n\n**SndRec32:** a classic sound recorder.\n\n- Keys 3, 4, 5, 6, 7 press the on-screen buttons (seek back, seek forward, play/pause, stop, record).\n- **L** loads a file (.wav, .mp3, or a .pls web radio playlist). **F** plays a whole folder of MP3s.\n- It records 16-bit 8000 Hz WAVs to sd:/Esprec32/. Stop playback to be able to record.\n- Web radio streams MP3 over HTTP or HTTPS, up to 256 kbps.\n\n**Calculator (REPL Calc):** type an expression and press Enter.\n\n- Variables (x = 5 + pi), hex (toHex(255), 0xFF), and functions (sin, cos, sqrt, abs, log, round, random, f2c, c2f, \u2026).\n- Your last result is in ans.\n- Type help to see all commands.\n\n**DosEdit:** a text editor paying tribute to the MS-DOS days. Type your text normally.\n\n- Press **Esc** to jump to the menu bar: File (New, Open, Save, Save As, Exit), Edit (Cut, Copy, Paste line, Clear all), View (Markdown), About.\n- Use the arrow keys in the dropdowns.\n\n**Carlendar:** an offline calendar viewer. Put a calendar.ics file on your SD root.\n\n- **[** and **]** move backward and forward between months or days.\n- **t** jumps back to today, **j** to a date (YYYY-MM-DD), **s** searches your events.\n\n**Image Viewer:** open a .jpg, .png or .bmp through the file selector.\n\n- Left and Right cycle through the other images in the same folder.\n- Up opens the file selector again.\n\n**IR Camera** (needs the MLX90640 thermal unit):\n\n- **Enter** cycles the temperature scales (Human, Fridge, Full range).\n- **Right** toggles fullscreen. **p** palette, **a** auto-range, **Space** snapshot.\n\n**USB sound card:** Settings > Ports > USB, then the \"USB sound card\" row. A powered hub is recommended.\n\n**Note:** flashing can erase the device's internal storage (flash:/). Your SD card is not touched.\n\nAcknowledgments: massive thanks to the developers of the libraries that make this possible (among others): M5Unified & M5Cardputer, ggwave (data over sound), minimp3 (by lieff), JPEGDEC/PNGdec (by bitbank2), NimBLE-Arduino and MicroPython.\n\nThird-party licences: [THIRD_PARTY_NOTICES.md](https://github.com/tabozen/UcPlayground/blob/main/THIRD_PARTY_NOTICES.md)\n\nAll builds and docs: [UcPlayground on GitHub](https://github.com/tabozen/UcPlayground)\n\nContact: databoz@proton.me (feedback, hate mail, and bug reports welcome!)",
     "cover": "https://m5burner-cdn.m5stack.com/community/419391/1897200000000001348/2133318908672077825/cover/2133318908672077827.png",
     "category": "cardputer",
     "tags": [
@@ -147236,7 +147359,7 @@
     "_id": "1897200000000001348:cardputer-adv",
     "fid": "1897200000000001348",
     "name": "NNOs - NoName Operating System",
-    "description": "**Updated**\nAdded usb audio support (fn + o modal) / Barely tested, needs a powered hub afaik.\n\nSignificant rework:\n- Runs on hybrid arduino3/espidf\n- New logging system wired to fn + d, configured via fn+g\n- SndRec32 can open pls file exclusively containing web radios links (mp3, 128kbps only), display a menu and hopefully play them correctly\n- ImageViewer received png and jpg performance enhancement and bugfix\n- DosEdit is more stable and capable\n- Added Micropython (with capability to run .py files you would have created with DosEdit for example) and a REPL. Super experimental though.\n- Added a MicroCLI to run some orphaned commands not found in apps\n- Greatly enhanced IRCamera app for Thermal module (mlx90640)\n- CardKB2 and ble keyboard support via dedicated apps\n- STOrk app (mimic a stork toy that distord voice) buggy app nonetheless\n- Latest Ardugurl BUT without IRAM_ATTR so lower performance than standalone (by design)\n- few more modals, driver improvements etc... \n\nA snappy, all-in-one OS suite packing 20+ apps for your Cardputer!\nPlay Ardugurl and Chip8, or use DosEdit, SndRec32, Canary, and a REPL Calc.\nFeatures advanced keyboard modes and global Fn-shortcuts.\nFull disclosure: rushed release! Expect bugs, crashes, and weird UI quirks :) (use Esc, left arrow, del or reset if stuck !)\nSD card heavily required. Download it, break it, and kindly report the bugs!\n\nAcknowledgments:\nMassive thanks to the developers of the libraries that make this possible (among others): M5Unified & M5Cardputer, ggwave (for data over sound), minimp3 (by lieff), JPEGDEC/PNGdec (by bitbank2), FastLED, and NimBLE-Arduino.\n\nTL;DR:\nNNOs (NoName Operating System) is a fast, all-in-one suite that turns your Cardputer into a proper pocket Swiss Army knife. I got tired of flashing different apps every time I needed a specific tool, so I packed over 20 of them into one highly responsive build.\n\nI rushed this release (feel free to ask why). The experience isn't fully unified yet, the UI might jump around a bit depending on the app, and there are absolutely some crashes hiding in there. I still have to debug and polish things, but it's surprisingly usable. Don't depend on it for life-support, and kindly report bugs!\n\u2328\ufe0f Advanced Keyboard Modes & Global Shortcuts\n\nBecause diving into menus is slow, I've hardcoded global shortcuts and custom keyboard layers directly into the driver. You can use these anywhere in the OS.\n\nGlobal Fn-Shortcuts (Hold Fn + Key):\n\n    w: WiFi Modal\n\n    z: BLE Modal\n\n    y: Battery Modal\n\n    k: Clock Modal\n\n    l: LED Modal\n\n    u: USB Modal\n\n    j: Joystick Modal\n\n    b: GPIO Button Modal\n\n    d: Diagnostic Modal\n\n    c: Cycle Display\n\n    s: Silent Screenshot (Saves directly to SD)\n\n    - / =: Volume Down / Volume Up\n\nHardware Sleep:\n\n    G0 Button (Side): Press at any time to drop into instant light-sleep and save battery. Press any key to wake back up instantly.\n\nKeyboard Modes (Tap modifiers to lock layers):\n\n    Caps Lock: Double-tap Shift\n\n    Fn Lock: Double-tap Fn\n\n    Sticky Fn: Single-tap Opt. The very next key you press will use the Fn layer, then it auto-reverts to normal.\n\n    Strict Navigation: Double-tap Alt. Maps the right-side symbol keys (;, ., ,, /) into a one-handed directional pad.\n\n\n\ud83d\udee0\ufe0f App Survival Guide\n\nSince some of these apps have custom controls, here is a quick guide on how to actually use them:\n\nCardputer Canary (Network Monitor)\nA powerful uptime and status monitor. It loads a CSV file from your SD card. Your CSV needs at least an Alias and a Target, but can also specify Type (PING, HTTP, HTTPS, DNS), Payload, Headers, and Interval.\n\n    Press m to toggle between the dense Matrix view and the detailed List view.\n\n    Shows active UP/DOWN/WARN status and ping response times.\nExample file:\nAlias,Target,Type,Payload,Headers,Interval\nROUTER,192.168.1.1,PING,,,60\nGOOGLE,google.com,PING,,,300\nMY-SITE,example.com,HTTP,Example Domain,User-Agent:Cardputer/1.0,300\nDNS-TEST,one.one.one.one,DNS,1.0.0.1,,60\nBAD-URL,nonexistent.test,HTTP,,,60\nHIGH-LAT,8.8.8.8,PING,,,5\n\nSndRec32 (WinAudio)\nA classic sound recorder.\n\n    Use keys 3, 4, 5, 6, 7 to activate the top UI buttons (Seek Back, Seek Fwd, Play/Pause, Stop, Record).\n\n    Press l to load a new file.\n\n    It records 16-bit 8000Hz WAVs to a folder called sd:/Esprec32/. Stop playback to be able to record. It also plays MP3s.\n\nREPL Calculator\nA Read-Eval-Print-Loop calculator. Type an expression and press Enter.\n\n    Supports variables (x = 5 + pi), hex conversions (toHex(255)), and math functions (sin(), sqrt(), f2c()).\n\n    Holds your last result in the variable ans.\n\n    Type help to see all available commands.\n\nDosEdit\nA text editor paying tribute to the MS-DOS days. Type your text normally.\n\n    Press the MENU (or ESC) key to jump focus to the top menu bar where you can Save, Open, or Copy/Paste lines.\n\n    Use arrow keys to navigate the dropdowns.\n\nIcon Editor\nPixel art on the go.\n\n    Use the arrow keys to move the cursor, and Enter to toggle pixels.\n\n    Hit the MENU key to open the options to Save/Load BMPs, or export your drawing directly into a C++ byte array in sd:/icons/icon_code.txt.\n\nCarlendar\nAn offline calendar viewer. Put a calendar.ics file on your SD root and let it parse the events.\n\n    Use [ and ] to navigate backward and forward between months or days.\n\n    Press t to jump back to today.\n\n    Press j to jump to a specific date (YYYY-MM-DD), or s to text-search your events.\n\nImage Viewer\nOpen a .jpg, .png, or .bmp via the file selector.\n\n    Once the image is open, use the Left and Right arrow keys to instantly cycle through all other images in that same folder.\n\n    Press Up to open the file selector again.\n\nIR Camera\n(Requires the MLX90640 unit).\n\n    Press Enter to cycle through the temperature scales (Human, Fridge, Full range).\n\n    Press Right (Forward) to toggle fullscreen mode.\n\nContact: databoz@proton.me (feedback, hate mail, and bug reports welcome!)",
+    "description": "NNOs - NoName Operating System\n\nv0.6\n\nNew home and lock screen, themes, Settings (Fn + Space) instead of the Fn modals, Terminal with SSH, Remote screen over Wi-Fi and USB, Wi-Fi Wiz rewrite, USB host and device. Can erase flash:/ (the SD card is not touched).\n\n---\n\n## NNOs: the NoName Operating System\n\nNNOs is a fast, all-in-one suite that turns your Cardputer into a proper pocket Swiss Army knife: **39 apps in one firmware**. I got tired of flashing different apps every time I needed a specific tool, so I packed them into one highly responsive build. An SD card is strongly recommended.\n\n### Getting started\n\n1. Flash it. You land on the home screen (press any key if the lock screen shows).\n2. Type a few letters to filter the apps, Enter to launch. Tab switches the view (Welcome, Grid, List).\n3. **Esc** leaves an app. **Fn + Space** opens Settings from anywhere.\n4. Stuck? Esc, the left arrow or Del go back. **Fn + Shift + R** restarts the device at once.\n\n### What's new in v0.6\n\n- A new home screen and **lock screen** (Esc on the home screen locks; any key unlocks), with **themes** and settings kept on the device's flash\n- **Settings** (Fn + Space) replaces the Fn modals\n- **Terminal:** a bash-like shell with 70+ commands (ls, grep, sed, find, tar, curl, wget, ping, top, mpg123, \u2026), an SSH client and an **SSH server**\n- **MicroPython:** open and run the .py files you write in DosEdit\n- **Remote screen:** the device screen in a web browser, over Wi-Fi or USB\n- **Wi-Fi Wiz**, rewritten: networks, channels, signal graph, hunt mode, link tests, WiGLE log, CSI\n- **USB** (Settings > Ports > USB, \"Use for\"): set to Computer, the Cardputer becomes a network adapter, keyboard and mouse, SD card drive and sound card for your PC. Set to Devices, it hosts keyboards, mice, storage and USB sound cards (a powered hub helps).\n- Latest **Ardugurl**, slower than the standalone Ardugurl firmware (by design)\n\n### Apps\n\n- **Network:** Wi-Fi Wiz, Cardputer Canary, Weather, Gemini, IRC, BLE Radar, Walkie Talkie\n- **Tools:** Files, DosEdit, Terminal, MicroPython, Calculator (REPL Calc), Dictionary, Carlendar, Almanac, Image Viewer, Globe, SndRec32, STOrk, LPC Wizard, UART Terminal, BLE Companion, Log viewer\n- **Games:** Ardugurl, Chip8, WalnutCGB, 2048, Snake, Bouncing Ball (needs a motion sensor: Cardputer-Adv)\n- **Hardware:** Sound Meter, Air Monitor, Gamepad, Mouse Jiggler, TimerCam, IR Camera (with an MLX90640 thermal unit), Camera and Thermal Overlay (shown once an M5 TimerCam unit is plugged in)\n\n### \u2328\ufe0f Keyboard\n\n**Global shortcuts (hold Fn + key)**, anywhere:\n\n- **Space:** Settings\n- **S:** silent screenshot (saved to the SD card)\n- **- / =:** volume down / up (hold to ramp)\n- **[ / ]:** brightness down / up\n- **T:** cycle the font size\n- **C:** cycle display\n- **Shift + R:** restart now\n\n**Keyboard modes** (tap modifiers to lock layers):\n\n- **Caps Lock:** double-tap Shift\n- **Fn Lock:** double-tap Fn\n- **Sticky Fn:** single-tap Opt. The very next key uses the Fn layer, then it reverts to normal.\n- **Strict Navigation:** double-tap Alt. Maps the right-side symbol keys (; . , /) into a one-handed directional pad.\n\n**Hardware sleep:** press the G0 side button to drop into light sleep and save battery. Press G0 again to wake up.\n\n### Settings\n\nFn + Space opens **Settings** from anywhere, and Esc brings you back. Everything the old Fn modals did is there now:\n\n- **Network:** Wi-Fi, Remote screen, SSH\n- **Radio:** Bluetooth, Mesh (CardKB2 keyboard)\n- **Input:** BLE keyboard, M5 joystick, GPIO buttons, Gamepad\n- **Display:** Themes, Home & lock, Lights (LED)\n- **Sound**, **Power** (battery), **Storage**, **Sensors**\n- **Ports:** USB (charging, computer or devices; USB sound card)\n- **System:** Date & time, Logs, Diagnostics\n\n### \ud83d\udee0\ufe0f App survival guide\n\n**Cardputer Canary (network monitor):** an uptime and status monitor. It loads a CSV file from your SD card (default sd:/targets/home.csv, and it remembers the last one). Your CSV needs at least an Alias and a Target, and can also specify Type (PING, HTTP, HTTPS, DNS; PING by default), Payload, Headers and Interval (60 s by default).\n\n- Press **m** to toggle between the dense Matrix view and the detailed List view.\n- Shows UP/DOWN/WARN status and ping times (a ping over 200 ms is WARN).\n\nExample file:\n\n    Alias,Target,Type,Payload,Headers,Interval\n    ROUTER,192.168.1.1,PING,,,60\n    GOOGLE,google.com,PING,,,300\n    MY-SITE,example.com,HTTP,Example Domain,User-Agent:Cardputer/1.0,300\n    DNS-TEST,one.one.one.one,DNS,1.0.0.1,,60\n    BAD-URL,nonexistent.test,HTTP,,,60\n    HIGH-LAT,8.8.8.8,PING,,,5\n\n**SndRec32:** a classic sound recorder.\n\n- Keys 3, 4, 5, 6, 7 press the on-screen buttons (seek back, seek forward, play/pause, stop, record).\n- **L** loads a file (.wav, .mp3, or a .pls web radio playlist). **F** plays a whole folder of MP3s.\n- It records 16-bit 8000 Hz WAVs to sd:/Esprec32/. Stop playback to be able to record.\n- Web radio streams MP3 over HTTP or HTTPS, up to 256 kbps.\n\n**Calculator (REPL Calc):** type an expression and press Enter.\n\n- Variables (x = 5 + pi), hex (toHex(255), 0xFF), and functions (sin, cos, sqrt, abs, log, round, random, f2c, c2f, \u2026).\n- Your last result is in ans.\n- Type help to see all commands.\n\n**DosEdit:** a text editor paying tribute to the MS-DOS days. Type your text normally.\n\n- Press **Esc** to jump to the menu bar: File (New, Open, Save, Save As, Exit), Edit (Cut, Copy, Paste line, Clear all), View (Markdown), About.\n- Use the arrow keys in the dropdowns.\n\n**Carlendar:** an offline calendar viewer. Put a calendar.ics file on your SD root.\n\n- **[** and **]** move backward and forward between months or days.\n- **t** jumps back to today, **j** to a date (YYYY-MM-DD), **s** searches your events.\n\n**Image Viewer:** open a .jpg, .png or .bmp through the file selector.\n\n- Left and Right cycle through the other images in the same folder.\n- Up opens the file selector again.\n\n**IR Camera** (needs the MLX90640 thermal unit):\n\n- **Enter** cycles the temperature scales (Human, Fridge, Full range).\n- **Right** toggles fullscreen. **p** palette, **a** auto-range, **Space** snapshot.\n\n**USB sound card:** Settings > Ports > USB, then the \"USB sound card\" row. A powered hub is recommended.\n\n**Note:** flashing can erase the device's internal storage (flash:/). Your SD card is not touched.\n\nAcknowledgments: massive thanks to the developers of the libraries that make this possible (among others): M5Unified & M5Cardputer, ggwave (data over sound), minimp3 (by lieff), JPEGDEC/PNGdec (by bitbank2), NimBLE-Arduino and MicroPython.\n\nThird-party licences: [THIRD_PARTY_NOTICES.md](https://github.com/tabozen/UcPlayground/blob/main/THIRD_PARTY_NOTICES.md)\n\nAll builds and docs: [UcPlayground on GitHub](https://github.com/tabozen/UcPlayground)\n\nContact: databoz@proton.me (feedback, hate mail, and bug reports welcome!)",
     "cover": "https://m5burner-cdn.m5stack.com/community/419391/1897200000000001348/2133318908672077825/cover/2133318908672077827.png",
     "category": "cardputer-adv",
     "tags": [
@@ -147367,6 +147490,84 @@
     "esp": "s3"
   },
   {
+    "_id": "2133326456255016962",
+    "fid": "2133326456255016962",
+    "name": "NNOs-StickCPlus2",
+    "description": "NNOs - NoName Operating System (StickC Plus2)\n\nv0.6\n\nFirst release on the StickC Plus2. Erases flash:/ (the firmware carries an empty one).\n\n---\n\n## NNOs: the NoName Operating System, on the StickC Plus2\n\nThe NNOs pocket OS on the StickC Plus2: 39 apps in one firmware, driven with three buttons.\n\n### Getting started\n\n1. Flash it. You land on the home screen (press any button if the lock screen shows).\n2. **A + Power** moves down, **A + B** moves up, **A** launches.\n3. **B + Power** leaves an app. **Hold B** opens Settings.\n\n| Press | Does |\n|---|---|\n| A | Select |\n| B | Back |\n| Power | Forward |\n| A + B | Up (repeats while held) |\n| A + Power | Down (repeats while held) |\n| **B + Power** | **Menu, leave the app** |\n| **Hold B** (half a second) | **Settings** |\n| Hold A (half a second) | On-screen text input |\n\n**Recommended:** an M5Stack CardKB on the Grove port for typing (Wi-Fi passwords, file names, the Terminal). A Bluetooth keyboard works too: pair it in Settings > Radio > Bluetooth, then turn on Settings > Input > BLE keyboard.\n\n**Files:** there is no SD slot, so files live on the internal flash:/. The firmware ships it empty, and **flashing erases it**. Ways to put files there (SSH over Wi-Fi, or from a PC) are in the README on GitHub.\n\n### What's in it\n\n- A home screen, lock screen and themes, with settings kept on flash\n- **Terminal:** a bash-like shell with 70+ commands, an SSH client and an **SSH server** (Settings > Network > SSH)\n- **Remote screen:** the device screen in a web browser (Settings > Network > Remote screen)\n- **Wi-Fi Wiz:** networks, channels, signal graph, hunt mode, link tests, WiGLE log\n- **MicroPython**\n\n### Apps\n\n- **Network:** Wi-Fi Wiz, Cardputer Canary, Weather, Gemini, IRC, BLE Radar, Walkie Talkie\n- **Tools:** Files, DosEdit, Terminal, MicroPython, Calculator (REPL Calc), Dictionary, Carlendar, Almanac, Image Viewer, Globe, SndRec32, STOrk, LPC Wizard, UART Terminal, BLE Companion, Log viewer\n- **Games:** Ardugurl, Chip8, WalnutCGB, 2048, Snake, Bouncing Ball (tilt the Stick)\n- **Hardware:** Sound Meter, Air Monitor, Gamepad, Mouse Jiggler, TimerCam, IR Camera (with an MLX90640 thermal unit), Camera and Thermal Overlay (shown once an M5 TimerCam unit is plugged in)\n\nApps made for a keyboard are much nicer with a CardKB.\n\nThird-party licences: [THIRD_PARTY_NOTICES.md](https://github.com/tabozen/UcPlayground/blob/main/THIRD_PARTY_NOTICES.md)\n\nAll builds and docs: [UcPlayground on GitHub](https://github.com/tabozen/UcPlayground)\n\nContact: databoz@proton.me, or u/pyreht on Reddit (feedback and bug reports welcome!)",
+    "cover": "https://m5burner-cdn.m5stack.com/community/419391/2133326456255016962/2133326456255016963/cover/2133326456255016965.png",
+    "category": "stickc-plus2",
+    "tags": [
+      "Tools",
+      "Games",
+      "Network & Communication"
+    ],
+    "author": "pyreht",
+    "github": "https://github.com/tabozen/UcPlayground",
+    "download": 1,
+    "versions": [
+      {
+        "version": "0.6",
+        "version_id": "2133326456255016963",
+        "published_at": "2026-12-17",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/419391/2133326456255016962/2133326456255016963/bin/2133326456255016964.bin",
+        "Fs": 8388608,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 3885152,
+        "so": 6750208,
+        "ss": 1638400,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "stickc-plus2",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 3885152,
+            "partition_size": 6684672,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6684672,
+              "source_offset": 65536,
+              "copy_size": 3885152,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1638400,
+              "source": "firmware",
+              "source_offset": 6750208,
+              "copy_size": 1638400,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 8425472,
+            "analyzed_at": "2026-12-17T02:09:12Z",
+            "etag": "\"37D920DEA8D850999D26C19A023651CC\"",
+            "last_modified": "Wed, 16 Dec 2026 22:20:37 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "32"
+  },
+  {
     "_id": "2133326739202764802",
     "fid": "2133326739202764802",
     "name": "NNOs-StickS3",
@@ -147388,13 +147589,13 @@
         "published_at": "2026-12-17",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/419391/2133326739202764802/2133326739206959105/bin/2133326739206959106.bin",
         "Fs": 8388608,
+        "as": 4273408,
+        "ao": 65536,
+        "ss": 1638400,
+        "so": 6750208,
         "s": 1,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 4273408,
-        "so": 6750208,
-        "ss": 1638400,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -149543,6 +149744,78 @@
             "last_modified": "Tue, 15 Dec 2026 12:05:57 GMT"
           }
         }
+      },
+      {
+        "version": "0.2 (beta)",
+        "version_id": "2133163584963080194",
+        "published_at": "2026-12-17",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/452671/2132809383766519809/2133163584963080194/bin/2133163584963080195.bin",
+        "Fs": 8388608,
+        "s": 0,
+        "f": 1,
+        "f2": 1,
+        "ao": 65536,
+        "as": 4928624,
+        "fo": 5574656,
+        "fs": 1048576,
+        "fo2": 6623232,
+        "fs2": 1761280,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "stickc-plus2",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 4928624,
+            "partition_size": 5509120,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 5509120,
+              "source_offset": 65536,
+              "copy_size": 4928624,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "sys",
+              "role": "fat",
+              "size": 1048576,
+              "source": "firmware",
+              "source_offset": 5574656,
+              "copy_size": 1048576,
+              "required": true
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "vfs",
+              "role": "fat",
+              "size": 1761280,
+              "source": "firmware",
+              "source_offset": 6623232,
+              "copy_size": 1761280,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 8425472,
+            "analyzed_at": "2026-12-17T02:09:12Z",
+            "etag": "\"280F013911E625DACD524067EDDDDA4F\"",
+            "last_modified": "Wed, 16 Dec 2026 11:33:26 GMT"
+          }
+        }
       }
     ],
     "esp": "32",
@@ -149561,7 +149834,7 @@
     ],
     "author": "jcarlosgv",
     "github": "https://github.com/jcarlosgv/neon-snake-cardputer-adv",
-    "download": 20,
+    "download": 21,
     "versions": [
       {
         "version": "1.0.0",
@@ -149639,7 +149912,7 @@
     ],
     "author": "jcarlosgv",
     "github": "https://github.com/jcarlosgv/neon-snake-cardputer-adv",
-    "download": 20,
+    "download": 21,
     "versions": [
       {
         "version": "1.0.0",
@@ -190442,7 +190715,7 @@
     "_id": "2115838339544588289",
     "fid": "2115838339544588289",
     "name": "Squirrel! notepad and ADHD assistant for Cardputer ADV",
-    "description": "<h1><strong>Squirrel! for Cardputer ADV</strong></h1><p><br></p><h2>An extended notebook and personal assistant, built especially with ADHD in mind. Capture a thought in seconds before it slips away, then turn it into something you can act on.</h2><p><br></p><ul><li>Capture fast: notes, to-do lists with checklists, a mind dump and voice notes (G0 records at once).</li><li>Stay on track: routines with reminders, a focus timer with daily goals and weekly statistics, Pomodoro and training intervals, an hourglass, a metronome and breathing exercises.</li><li>Notice your progress: a daily success journal, so the wins don't get lost.Gentle time awareness: a big clock with bars that fill as the hour passes, a cuckoo on the hour and quiet hours for sound and light.</li><li>Syncs over Bluetooth with a T-Watch 2020 V3 running Squirrel!.</li><li>Works offline and keeps everything on the SD card as plain text files.&nbsp;</li></ul><p><br></p><p><strong>Available in English, Polish, French and German.</strong></p><p><br></p><h2>No need to go nuts.<br><br><br></h2>",
+    "description": "<h1><strong>Squirrel! for Cardputer ADV</strong></h1><p><br></p><h2>An extended notebook and personal assistant, built especially with ADHD in mind. Capture a thought in seconds before it slips away, then turn it into something you can act on.</h2><p><br></p><ul><li>Capture fast: notes, to-do lists with checklists, a mind dump and voice notes (G0 records at once).</li><li>Stay on track: routines with reminders, a focus timer with daily goals and weekly statistics, Pomodoro and training intervals, an hourglass, a metronome and breathing exercises.</li><li>Notice your progress: a daily success journal, so the wins don't get lost.Gentle time awareness: a big clock with bars that fill as the hour passes, a cuckoo on the hour and quiet hours for sound and light.</li><li><p>Syncs over Bluetooth with Squirrel! Companion on Android, another Cardputer or a T-Watch 2020 V3 running Squirrel!.</p></li><li>Works offline and keeps everything on the SD card as plain text files.&nbsp;</li></ul><p><br></p><p><strong>Available in English, Polish, French and German.</strong></p><p><br></p><h2>No need to go nuts.<br><br><br></h2>",
     "cover": "https://m5burner-cdn.m5stack.com/community/2115830733463691266/2115838339544588289/2115838339544588290/cover/2115838339544588292.png",
     "category": "cardputer-adv",
     "tags": [
@@ -193671,7 +193944,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 5611,
+    "download": 5612,
     "versions": [
       {
         "version": "V0.4",
@@ -206666,7 +206939,7 @@
     "_id": "1897200000000000843",
     "fid": "1897200000000000843",
     "name": "Tab5_AIO_Box",
-    "description": "System supports multiple languages, selectable at startup.\n2026.06.23 Fixed bugs during WiFi connection. Optimized boot speed and added compatibility with third-party launchers. For details and the user manual, please refer to the relevant content on GitHub.\n\nSSH \u7ec8\u7aef\uff1a\u9762\u5411  Tab5 \u7684\u89e6\u6478\u5c4f SSH \u5ba2\u6237\u7aef\uff0c\u652f\u6301\u4fdd\u5b58\u591a\u4e2a\u670d\u52a1\u5668\u914d\u7f6e\uff0c\u5feb\u901f\u8fde\u63a5\u3002\n\u591a\u4f1a\u8bdd\u7ba1\u7406\uff1a\u591a\u4f1a\u8bdd\u6301\u4e45\u4fdd\u6301\uff0c\u53ef\u968f\u65f6\u5728\u591a\u4e2a\u670d\u52a1\u5668\u4f1a\u8bdd\u4e4b\u95f4\u5207\u6362\u3002\n\u62fc\u97f3\u8054\u60f3\u8f93\u5165\u6cd5\uff1a\u652f\u6301\u6a21\u7cca\u97f3\u5b57\u8bcd\u8f93\u5165\uff0c\u652f\u6301\u8f6f\u952e\u76d8\u4e0e\u5b9e\u4f53\u952e\u76d8\u4e24\u79cd\u65b9\u5f0f Ctrl+\u7a7a\u683c\u5207\u6362\u8f93\u5165\u6cd5\u3002\n\u5b9e\u4f53\u952e\u76d8\u9002\u914d\uff1a\u81ea\u52a8\u68c0\u6d4b\u5e76\u9690\u85cf\u8f6f\u952e\u76d8\uff0c\u652f\u6301\u65b9\u5411\u952e\u3001Tab\u3001Esc\u3001Ctrl +C \u7ec4\u5408\u952e\u7b49\u7ec8\u7aef\u5e38\u7528\u64cd\u4f5c\u3002\nTF \u5361\u6587\u4ef6\u7ba1\u7406\uff1a\u5b8c\u6574\u5b9e\u73b0\u79fb\u52a8\u590d\u5236\u7b49\u64cd\u4f5c\uff0c\u652f\u6301\u56fe\u7247\u6d4f\u89c8\u3001\u97f3\u9891\u64ad\u653e\u3001\u6587\u5b57\u67e5\u770b\u529f\u80fd\uff0c\u5b9e\u4f53\u952e\u76d8\u4e5f\u53ef\u53c2\u4e0e\u64cd\u4f5c\u3002\n\u5728\u7ebf\u6587\u4ef6\u7ba1\u7406\uff1a\u8fde\u63a5 WiFi \u540e\u901a\u8fc7\u6d4f\u89c8\u5668\u8fdc\u7a0b\u8bbf\u95ee\u8bbe\u5907 TF \u5361\u6587\u4ef6\u3002\nOTA \u56fa\u4ef6\u5347\u7ea7\uff1a\u652f\u6301\u4e3b\u7a0b\u5e8f\u4e0e UPLOAD \u5206\u533a\u56fa\u4ef6\u7684\u5728\u7ebf\u68c0\u6d4b\u3001\u4e0b\u8f7d\u4e0e\u5347\u7ea7\u3002  \n\u652f\u6301\u8bbe\u7f6e\u5c4f\u4fdd\u753b\u9762\uff1a\u5c4f\u4fdd\u4e0a\u5404\u7ec4\u4ef6\u53ef\u6839\u636e\u559c\u597d\u957f\u6309\u62d6\u52a8\n\nPS: \u672c\u9879\u76ee\u9664\u4e86OTA\u9700\u8981\u53d1\u9001\u5fc5\u8981\u8bf7\u6c42\u4fe1\u606f\u5916\uff0c\u7edd\u4e0d\u5411\u5916\u754c\u53d1\u9001\u4efb\u4f55\u6d89\u53ca\u6570\u636e\u76f8\u5173\u7684\u9690\u79c1\u4fe1\u606f\u3002\u901a\u8fc7OTA\u5347\u7ea7\u901a\u5e38\u4e0d\u4f1a\u4e22\u5931\u914d\u7f6e\u4fe1\u606f\uff0c\u5982\u679c\u540e\u7eed\u4eceM5burn\u5347\u7ea7\u9700\u63d0\u524d\u624b\u5de5\u5907\u4efd\u8bbe\u7f6e\u6587\u4ef6\u5230TF\u5361\u4e2d\uff0c\u9632\u6b62\u6570\u636e\u4e22\u5931\u3002",
+    "description": "System supports multiple languages, selectable at startup. 2026.06.23 Fixed bugs during WiFi connection. Optimized boot speed and added compatibility with third-party launchers. For details and the user manual, please refer to the relevant content on GitHub.\n\nSSH \u7ec8\u7aef\uff1a\u9762\u5411 Tab5 \u7684\u89e6\u6478\u5c4f SSH \u5ba2\u6237\u7aef\uff0c\u652f\u6301\u4fdd\u5b58\u591a\u4e2a\u670d\u52a1\u5668\u914d\u7f6e\uff0c\u5feb\u901f\u8fde\u63a5\u3002 \u591a\u4f1a\u8bdd\u7ba1\u7406\uff1a\u591a\u4f1a\u8bdd\u6301\u4e45\u4fdd\u6301\uff0c\u53ef\u968f\u65f6\u5728\u591a\u4e2a\u670d\u52a1\u5668\u4f1a\u8bdd\u4e4b\u95f4\u5207\u6362\u3002 \u62fc\u97f3\u8054\u60f3\u8f93\u5165\u6cd5\uff1a\u652f\u6301\u6a21\u7cca\u97f3\u5b57\u8bcd\u8f93\u5165\uff0c\u652f\u6301\u8f6f\u952e\u76d8\u4e0e\u5b9e\u4f53\u952e\u76d8\u4e24\u79cd\u65b9\u5f0f Ctrl+\u7a7a\u683c\u5207\u6362\u8f93\u5165\u6cd5\u3002 \u5b9e\u4f53\u952e\u76d8\u9002\u914d\uff1a\u81ea\u52a8\u68c0\u6d4b\u5e76\u9690\u85cf\u8f6f\u952e\u76d8\uff0c\u652f\u6301\u65b9\u5411\u952e\u3001Tab\u3001Esc\u3001Ctrl +C \u7ec4\u5408\u952e\u7b49\u7ec8\u7aef\u5e38\u7528\u64cd\u4f5c\u3002 TF \u5361\u6587\u4ef6\u7ba1\u7406\uff1a\u5b8c\u6574\u5b9e\u73b0\u79fb\u52a8\u590d\u5236\u7b49\u64cd\u4f5c\uff0c\u652f\u6301\u56fe\u7247\u6d4f\u89c8\u3001\u97f3\u9891\u64ad\u653e\u3001\u6587\u5b57\u67e5\u770b\u529f\u80fd\uff0c\u5b9e\u4f53\u952e\u76d8\u4e5f\u53ef\u53c2\u4e0e\u64cd\u4f5c\u3002 \u5728\u7ebf\u6587\u4ef6\u7ba1\u7406\uff1a\u8fde\u63a5 WiFi \u540e\u901a\u8fc7\u6d4f\u89c8\u5668\u8fdc\u7a0b\u8bbf\u95ee\u8bbe\u5907 TF \u5361\u6587\u4ef6\u3002 OTA \u56fa\u4ef6\u5347\u7ea7\uff1a\u652f\u6301\u4e3b\u7a0b\u5e8f\u4e0e UPLOAD \u5206\u533a\u56fa\u4ef6\u7684\u5728\u7ebf\u68c0\u6d4b\u3001\u4e0b\u8f7d\u4e0e\u5347\u7ea7\u3002\n\u652f\u6301\u8bbe\u7f6e\u5c4f\u4fdd\u753b\u9762\uff1a\u5c4f\u4fdd\u4e0a\u5404\u7ec4\u4ef6\u53ef\u6839\u636e\u559c\u597d\u957f\u6309\u62d6\u52a8\n\nPS: \u672c\u9879\u76ee\u9664\u4e86OTA\u9700\u8981\u53d1\u9001\u5fc5\u8981\u8bf7\u6c42\u4fe1\u606f\u5916\uff0c\u7edd\u4e0d\u5411\u5916\u754c\u53d1\u9001\u4efb\u4f55\u6d89\u53ca\u6570\u636e\u76f8\u5173\u7684\u9690\u79c1\u4fe1\u606f\u3002\u901a\u8fc7OTA\u5347\u7ea7\u901a\u5e38\u4e0d\u4f1a\u4e22\u5931\u914d\u7f6e\u4fe1\u606f\uff0c\u5982\u679c\u540e\u7eed\u4eceM5burn\u5347\u7ea7\u9700\u63d0\u524d\u624b\u5de5\u5907\u4efd\u8bbe\u7f6e\u6587\u4ef6\u5230TF\u5361\u4e2d\uff0c\u9632\u6b62\u6570\u636e\u4e22\u5931\u3002\n\n\u9879\u76ee\u5df2\u5f00\u6e90 <https://github.com/zhaoker/M5stack_Tab5_AIO_box>",
     "cover": "https://m5burner-cdn.m5stack.com/cover/bb3322337a216e828579f7f86256951f.png",
     "category": "tab5",
     "tags": [
@@ -206726,9 +206999,7 @@
         }
       }
     ],
-    "esp": "p4",
-    "description_en": "System supports multiple languages, selectable at startup.\n2026.06.23 Fixed bugs during WiFi connection. Optimized boot speed and added compatibility with third-party launchers. For details and the user manual, please refer to the relevant content on GitHub.\n\nSSH terminal\uff1aFor  Tab5 touch screen SSH client\uff0cSupports saving multiple server configurations\uff0cQuick connection\u3002\nMulti-session management\uff1aMulti-session persistence\uff0cSwitch between multiple server sessions at any time\u3002\nPinyin Lenovo Input Method\uff1aSupport fuzzy word input\uff0cSupports both soft keyboard and physical keyboard Ctrl+Space switch input method\u3002\nPhysical keyboard adaptation\uff1aAutomatically detect and hide soft keyboard\uff0cSupport arrow keys\u3001Tab\u3001Esc\u3001Ctrl +C \u7ec4\u5408\u952e\u7b49terminal\u5e38\u7528\u64cd\u4f5c\u3002\nTF Card file management\uff1aCompletely implement operations such as move and copy\uff0cSupport image browsing\u3001audio playback\u3001Text viewing function\uff0cPhysical keyboard can also participate in the operation\u3002\nOnline file management\uff1aconnect WiFi Then access the device remotely through the browser TF card file\u3002\nOTA Firmware upgrade\uff1aSupport main program and UPLOAD Online detection of partition firmware\u3001Download and upgrade\u3002  \nSupport setting screensaver screen\uff1aEach component on the screen saver can be long pressed and dragged according to preference.\n\nPS: In addition to this projectOTANeed to send necessary request information\uff0cNever send any private information related to data to the outside world\u3002passOTAUpgrades usually do not lose configuration information\uff0cIf the subsequentM5burnUpgrade requires manual backup of setting files in advance toTFcard\uff0cPrevent data loss\u3002",
-    "description_src": "System supports multiple languages, selectable at startup.\n2026.06.23 Fixed bugs during WiFi connection. Optimized boot speed and added compatibility with third-party launchers. For details and the user manual, please refer to the relevant content on GitHub.\n\nSSH \u7ec8\u7aef\uff1a\u9762\u5411  Tab5 \u7684\u89e6\u6478\u5c4f SSH \u5ba2\u6237\u7aef\uff0c\u652f\u6301\u4fdd\u5b58\u591a\u4e2a\u670d\u52a1\u5668\u914d\u7f6e\uff0c\u5feb\u901f\u8fde\u63a5\u3002\n\u591a\u4f1a\u8bdd\u7ba1\u7406\uff1a\u591a\u4f1a\u8bdd\u6301\u4e45\u4fdd\u6301\uff0c\u53ef\u968f\u65f6\u5728\u591a\u4e2a\u670d\u52a1\u5668\u4f1a\u8bdd\u4e4b\u95f4\u5207\u6362\u3002\n\u62fc\u97f3\u8054\u60f3\u8f93\u5165\u6cd5\uff1a\u652f\u6301\u6a21\u7cca\u97f3\u5b57\u8bcd\u8f93\u5165\uff0c\u652f\u6301\u8f6f\u952e\u76d8\u4e0e\u5b9e\u4f53\u952e\u76d8\u4e24\u79cd\u65b9\u5f0f Ctrl+\u7a7a\u683c\u5207\u6362\u8f93\u5165\u6cd5\u3002\n\u5b9e\u4f53\u952e\u76d8\u9002\u914d\uff1a\u81ea\u52a8\u68c0\u6d4b\u5e76\u9690\u85cf\u8f6f\u952e\u76d8\uff0c\u652f\u6301\u65b9\u5411\u952e\u3001Tab\u3001Esc\u3001Ctrl +C \u7ec4\u5408\u952e\u7b49\u7ec8\u7aef\u5e38\u7528\u64cd\u4f5c\u3002\nTF \u5361\u6587\u4ef6\u7ba1\u7406\uff1a\u5b8c\u6574\u5b9e\u73b0\u79fb\u52a8\u590d\u5236\u7b49\u64cd\u4f5c\uff0c\u652f\u6301\u56fe\u7247\u6d4f\u89c8\u3001\u97f3\u9891\u64ad\u653e\u3001\u6587\u5b57\u67e5\u770b\u529f\u80fd\uff0c\u5b9e\u4f53\u952e\u76d8\u4e5f\u53ef\u53c2\u4e0e\u64cd\u4f5c\u3002\n\u5728\u7ebf\u6587\u4ef6\u7ba1\u7406\uff1a\u8fde\u63a5 WiFi \u540e\u901a\u8fc7\u6d4f\u89c8\u5668\u8fdc\u7a0b\u8bbf\u95ee\u8bbe\u5907 TF \u5361\u6587\u4ef6\u3002\nOTA \u56fa\u4ef6\u5347\u7ea7\uff1a\u652f\u6301\u4e3b\u7a0b\u5e8f\u4e0e UPLOAD \u5206\u533a\u56fa\u4ef6\u7684\u5728\u7ebf\u68c0\u6d4b\u3001\u4e0b\u8f7d\u4e0e\u5347\u7ea7\u3002  \n\u652f\u6301\u8bbe\u7f6e\u5c4f\u4fdd\u753b\u9762\uff1a\u5c4f\u4fdd\u4e0a\u5404\u7ec4\u4ef6\u53ef\u6839\u636e\u559c\u597d\u957f\u6309\u62d6\u52a8\n\nPS: \u672c\u9879\u76ee\u9664\u4e86OTA\u9700\u8981\u53d1\u9001\u5fc5\u8981\u8bf7\u6c42\u4fe1\u606f\u5916\uff0c\u7edd\u4e0d\u5411\u5916\u754c\u53d1\u9001\u4efb\u4f55\u6d89\u53ca\u6570\u636e\u76f8\u5173\u7684\u9690\u79c1\u4fe1\u606f\u3002\u901a\u8fc7OTA\u5347\u7ea7\u901a\u5e38\u4e0d\u4f1a\u4e22\u5931\u914d\u7f6e\u4fe1\u606f\uff0c\u5982\u679c\u540e\u7eed\u4eceM5burn\u5347\u7ea7\u9700\u63d0\u524d\u624b\u5de5\u5907\u4efd\u8bbe\u7f6e\u6587\u4ef6\u5230TF\u5361\u4e2d\uff0c\u9632\u6b62\u6570\u636e\u4e22\u5931\u3002"
+    "esp": "p4"
   },
   {
     "_id": "2104640476950556673",
@@ -437279,7 +437550,7 @@
     ],
     "author": "Arthubhub",
     "github": "https://github.com/arthubhub/meshcore-cardputer",
-    "download": 231,
+    "download": 232,
     "versions": [
       {
         "version": "cardputer-v0.8.",
@@ -437412,7 +437683,7 @@
     ],
     "author": "Arthubhub",
     "github": "https://github.com/arthubhub/meshcore-cardputer",
-    "download": 231,
+    "download": 232,
     "versions": [
       {
         "version": "cardputer-v0.8.",
@@ -448613,8 +448884,8 @@
   {
     "_id": "2132409098615255041",
     "fid": "2132409098615255041",
-    "name": "\u6d6e\u751f\u8bb0 \u00b7 \u53bb\u53e4\u4ee3\uff0c\u8fc7\u4e00\u751f",
-    "description": "\u300a\u6d6e\u751f\u8bb0 \u00b7 \u53bb\u53e4\u4ee3\uff0c\u8fc7\u4e00\u751f\u300b\u662f\u7ed9 M5StickC Plus \u5199\u7684\u7ad6\u5c4f\u6587\u5b57\u4eba\u751f\u6a21\u62df\uff1a\u968f\u673a\u964d\u751f\u3001\u9010\u6bb5\u6289\u62e9\u3001\u4e00\u751f\u5230\u8001\uff0c\u7eaf\u79bb\u7ebf\u53ef\u73a9\u3002\n\n\u968f\u673a\u964d\u751f \u4e1c\u6c49 / \u5510 / \u5317\u5b8b / \u660e\uff0c\u4ece\u5e7c\u5e74\u4e00\u8def\u8d70\u5230\u665a\u5e74\uff0c\u9010\u6bb5\u505a\u9009\u62e9\uff0c\u4e00\u5c40\u6700\u591a 15 \u4e2a\u4e8b\u4ef6\uff0c\u8d70\u5b8c\u5c31\u662f\u4e00\u8f88\u5b50\u3002\n\n## \u73a9\u6cd5\n\n- 94 \u6761\u4e8b\u4ef6\uff0c\u5e73\u5747\u6bcf\u6b21 100 \u5b57\u4ee5\u4e0a\uff0c\u5199\u5177\u4f53\u7684\u573a\u666f\u3001\u52a8\u4f5c\u548c\u5bf9\u8bdd\n- \u6bcf\u4e2a\u9009\u9879\u540c\u65f6\u62c9\u626f \u624d / \u8d22 / \u4f53 / \u540d / \u5fb7 \u4e94\u9879\u5c5e\u6027\uff0c\u6b64\u6d88\u5f7c\u957f\n- \u6bcf\u6b21\u964d\u751f\u5e26\u4e00\u6761\u8c36\u8bed\uff0c\u7ed3\u5c40\u56de\u671b\u65f6\u5bf9\u5f97\u4e0a\n- \u6b7b\u540e\u7ed3\u7b97\uff1a\u5934\u8854\uff0826 \u79cd\uff09+ \u8bc4\u5206 + \u4e00\u4ef6\u547c\u5e94\u7684\u771f\u5b9e\u9986\u85cf\u6587\u7269\uff0824 \u4ef6\uff0c\u5982\u540e\u6bcd\u620a\u9f0e\u3001\u5170\u4ead\u5e8f\u3001\u6e05\u660e\u4e0a\u6cb3\u56fe\u3001\u660e\u5b5d\u7aef\u7687\u540e\u51e4\u51a0\uff09\n- 12 \u4e16\u5b58\u6863\uff0c\u5386\u4ee3\u4eba\u751f\u4e32\u6210\u4e00\u5bb6\u4eba\u7684\u8c31\u7cfb\uff0c\u7eaf\u79bb\u7ebf\n\n## \u753b\u9762\n\n- \u6bcf\u9875\u4e00\u5e45\u6c34\u58a8\u526a\u5f71\u7248\u753b\uff0c20 \u5f20 1bpp \u4f4d\u56fe\uff0c\u4e8b\u4ef6\u4e0e\u914d\u56fe\u9010\u6761\u6307\u5b9a\uff0c\u4e0d\u662f\u6309\u5173\u952e\u8bcd\u731c\n- 135\u00d7240 \u7ad6\u5c4f\u4e13\u95e8\u6392\u7248\uff1a\u6b63\u6587 16px \u70b9\u9635\u6bcf\u9875 4 \u884c\uff0c\u914d\u56fe\u5c45\u4e2d\uff0c\u4e09\u9009\u9879\n- \u5c5e\u6027\u6761 + \u65ad\u53e5\u5f0f\u53d9\u4e8b\uff1b\u9009\u4e2d\u9879\u6574\u884c\u9ed1\u5e95\u767d\u5b57\u52a0\u5b9e\u5fc3\u4e09\u89d2\uff0c\u672a\u9009\u4e2d\u662f\u7a7a\u5fc3\u65b9\u6846\uff0c\u6761\u4ef6\u4e0d\u6ee1\u8db3\u7070\u5b57\u5212\u6389\u2014\u2014\u7ea2\u7eff\u8272\u76f2\u4e5f\u80fd\u4e00\u773c\u5206\u8fa8\n\n## \u64cd\u4f5c\n\n- \u6447\u6746\u4e0a\u4e0b\u5de6\u53f3\uff1a\u79fb\u52a8\u5149\u6807\u3001\u7ffb\u9875\n- M5 \u6b63\u9762\u5927\u952e\uff08A\uff09\uff1a\u786e\u8ba4\n- \u673a\u8eab\u53f3\u4fa7\u6309\u952e\uff08B\uff09\uff1a\u8fd4\u56de\n- \u6447\u6746\u6309\u4e0b\u4e0d\u53c2\u4e0e\u4efb\u4f55\u64cd\u4f5c\n\n## \u80cc\u666f\u97f3\u4e50\n\n- \u5f00\u673a\u81ea\u52a8\u64ad\u653e\u4e94\u58f0\u97f3\u9636\u5faa\u73af\u66f2\uff08\u4ee3\u7801\u751f\u6210\uff0c\u4e0d\u5360\u5b58\u50a8\uff09\uff0c\u8bbe\u7f6e\u9875\u53ef\u5f00\u5173\uff0c\u97f3\u91cf\u4e94\u6863\n\n## \u786c\u4ef6\n\n- M5StickC Plus\uff08ESP32-PICO-D4\uff09+ Hat Mini JoyC \u6447\u6746\uff08I2C 0x54\uff0cSDA=G0\uff0cSCL=G26\uff09\n- \u4e0d\u63a5\u6447\u6746\u65f6\u53ea\u80fd\u9760 A / B \u952e\u63a8\u8fdb\n\n## \u70e7\u5f55\n\n- \u6574\u7247\u955c\u50cf\uff0c\u4ece 0x0 \u5730\u5740\u70e7\u5f55\uff0c4MB Flash\n- \u4f1a\u8986\u76d6\u8bbe\u5907\u4e0a\u7684\u5176\u4ed6\u56fa\u4ef6",
+    "name": "\u6d6e\u751f\u8bb0",
+    "description": "\u300a\u6d6e\u751f\u8bb0\u300b\u662f\u7ed9 M5StickC Plus \u5199\u7684\u7ad6\u5c4f\u6587\u5b57\u4eba\u751f\u6a21\u62df\uff1a\u968f\u673a\u964d\u751f\u3001\u9010\u6bb5\u6289\u62e9\u3001\u4e00\u751f\u5230\u8001\uff0c\u7eaf\u79bb\u7ebf\u53ef\u73a9\u3002\n\n\u968f\u673a\u964d\u751f \u4e1c\u6c49 / \u5510 / \u5317\u5b8b / \u660e\uff0c\u4ece\u5e7c\u5e74\u4e00\u8def\u8d70\u5230\u665a\u5e74\uff0c\u9010\u6bb5\u505a\u9009\u62e9\uff0c\u4e00\u5c40\u6700\u591a 15 \u4e2a\u4e8b\u4ef6\uff0c\u8d70\u5b8c\u5c31\u662f\u4e00\u8f88\u5b50\u3002\n\n## \u73a9\u6cd5\n\n- 94 \u6761\u4e8b\u4ef6\uff0c\u5e73\u5747\u6bcf\u6b21 100 \u5b57\u4ee5\u4e0a\uff0c\u5199\u5177\u4f53\u7684\u573a\u666f\u3001\u52a8\u4f5c\u548c\u5bf9\u8bdd\n- \u6bcf\u4e2a\u9009\u9879\u540c\u65f6\u62c9\u626f \u624d / \u8d22 / \u4f53 / \u540d / \u5fb7 \u4e94\u9879\u5c5e\u6027\uff0c\u6b64\u6d88\u5f7c\u957f\n- \u6bcf\u6b21\u964d\u751f\u5e26\u4e00\u6761\u8c36\u8bed\uff0c\u7ed3\u5c40\u56de\u671b\u65f6\u5bf9\u5f97\u4e0a\n- \u6b7b\u540e\u7ed3\u7b97\uff1a\u5934\u8854\uff0826 \u79cd\uff09+ \u8bc4\u5206 + \u4e00\u4ef6\u547c\u5e94\u7684\u771f\u5b9e\u9986\u85cf\u6587\u7269\uff0824 \u4ef6\uff0c\u5982\u540e\u6bcd\u620a\u9f0e\u3001\u5170\u4ead\u5e8f\u3001\u6e05\u660e\u4e0a\u6cb3\u56fe\u3001\u660e\u5b5d\u7aef\u7687\u540e\u51e4\u51a0\uff09\n- 12 \u4e16\u5b58\u6863\uff0c\u5386\u4ee3\u4eba\u751f\u4e32\u6210\u4e00\u5bb6\u4eba\u7684\u8c31\u7cfb\uff0c\u7eaf\u79bb\u7ebf\n\n## \u753b\u9762\n\n- \u6bcf\u9875\u4e00\u5e45\u6c34\u58a8\u526a\u5f71\u7248\u753b\uff0c20 \u5f20 1bpp \u4f4d\u56fe\uff0c\u4e8b\u4ef6\u4e0e\u914d\u56fe\u9010\u6761\u6307\u5b9a\uff0c\u4e0d\u662f\u6309\u5173\u952e\u8bcd\u731c\n- 135\u00d7240 \u7ad6\u5c4f\u4e13\u95e8\u6392\u7248\uff1a\u6b63\u6587 16px \u70b9\u9635\u6bcf\u9875 4 \u884c\uff0c\u914d\u56fe\u5c45\u4e2d\uff0c\u4e09\u9009\u9879\n- \u5c5e\u6027\u6761 + \u65ad\u53e5\u5f0f\u53d9\u4e8b\uff1b\u9009\u4e2d\u9879\u6574\u884c\u9ed1\u5e95\u767d\u5b57\u52a0\u5b9e\u5fc3\u4e09\u89d2\uff0c\u672a\u9009\u4e2d\u662f\u7a7a\u5fc3\u65b9\u6846\uff0c\u6761\u4ef6\u4e0d\u6ee1\u8db3\u7070\u5b57\u5212\u6389\u2014\u2014\u7ea2\u7eff\u8272\u76f2\u4e5f\u80fd\u4e00\u773c\u5206\u8fa8\n\n## \u64cd\u4f5c\n\n- \u6447\u6746\u4e0a\u4e0b\u5de6\u53f3\uff1a\u79fb\u52a8\u5149\u6807\u3001\u7ffb\u9875\n- M5 \u6b63\u9762\u5927\u952e\uff08A\uff09\uff1a\u786e\u8ba4\n- \u673a\u8eab\u53f3\u4fa7\u6309\u952e\uff08B\uff09\uff1a\u8fd4\u56de\n- \u6447\u6746\u6309\u4e0b\u4e0d\u53c2\u4e0e\u4efb\u4f55\u64cd\u4f5c\n\n## \u80cc\u666f\u97f3\u4e50\n\n- \u5f00\u673a\u81ea\u52a8\u64ad\u653e\u4e94\u58f0\u97f3\u9636\u5faa\u73af\u66f2\uff08\u4ee3\u7801\u751f\u6210\uff0c\u4e0d\u5360\u5b58\u50a8\uff09\uff0c\u8bbe\u7f6e\u9875\u53ef\u5f00\u5173\uff0c\u97f3\u91cf\u4e94\u6863\n\n## \u786c\u4ef6\n\n- M5StickC Plus\uff08ESP32-PICO-D4\uff09+ Hat Mini JoyC \u6447\u6746\uff08I2C 0x54\uff0cSDA=G0\uff0cSCL=G26\uff09\n- \u4e0d\u63a5\u6447\u6746\u65f6\u53ea\u80fd\u9760 A / B \u952e\u63a8\u8fdb\n\n## \u70e7\u5f55\n\n- \u6574\u7247\u955c\u50cf\uff0c\u4ece 0x0 \u5730\u5740\u70e7\u5f55\uff0c4MB Flash\n- \u4f1a\u8986\u76d6\u8bbe\u5907\u4e0a\u7684\u5176\u4ed6\u56fa\u4ef6",
     "cover": "https://m5burner-cdn.m5stack.com/community/2091879796581998594/2132409098615255041/2132409098615255042/cover/2132409098615255044.png",
     "category": "stickc-plus",
     "tags": [
@@ -448686,11 +448957,7 @@
         }
       }
     ],
-    "esp": "32",
-    "name_en": "The story of a floating life \u00b7 Go to ancient times and live a life",
-    "name_src": "\u6d6e\u751f\u8bb0 \u00b7 \u53bb\u53e4\u4ee3\uff0c\u8fc7\u4e00\u751f",
-    "description_en": "\"Floating Life \u00b7 Go to Ancient Times and Live a Lifetime\" is a vertical screen text life simulation written for M5StickC Plus: random birth, step-by-step choices, life to old age, purely offline playable.\n\nBorn randomly in the Eastern Han Dynasty/Tang Dynasty/Northern Song Dynasty/Ming Dynasty, from childhood to old age, you make choices step by step. There are up to 15 events in one round, and it lasts a lifetime.\n\n## How to play\n\n- 94 events, with an average of more than 100 words each, writing specific scenes, actions and dialogues\n- Each option simultaneously pulls the five attributes of talent/wealth/body/fame/morality, one decreases and the other increases.\n- Every time you are born, you bring a prophecy, which will match when you look back at the ending.\n- Posthumous settlement: title (26 types) + rating + one echoing real cultural relic in the museum (24 items, such as the Stepmother Wuding, Orchid Pavilion Preface, Along the River During the Qingming Festival, and the Phoenix Crown of Empress Xiaoduan of the Ming Dynasty)\n- 12 life archives, a pedigree of a family through past generations, purely offline\n\n## screen\n\n- One ink silhouette print per page, 20 1bpp bitmaps, events and accompanying pictures are specified one by one, not guessing by keywords\n- 135\u00d7240 vertical screen special typesetting: 16px dot matrix for text, 4 lines per page, centered pictures, three options\n- Attribute bar + sentence-style narrative; the selected item has a whole line of white text on a black background with a solid triangle, the unselected item is an empty box, and the gray text is crossed out if the conditions are not met - red-green blindness can also be distinguished at a glance\n\n## operate\n\n- Joystick up, down, left and right: move the cursor and turn pages\n- M5 front big button (A): Confirm\n- Button on the right side of the fuselage (B): Return\n- Pressing the joystick does not involve any operation\n\n## Background music\n\n- Automatically plays the pentatonic cycle at startup (code generation, does not occupy storage), can be turned on and off in the settings page, and the volume has five levels\n\n## hardware\n\n- M5StickC Plus (ESP32-PICO-D4) + Hat Mini JoyC joystick (I2C 0x54, SDA=G0, SCL=G26)\n- When the joystick is not connected, you can only push forward with the A / B keys\n\n## Burn\n\n- Entire image, burned from address 0x0, 4MB Flash\n- Will overwrite other firmware on the device",
-    "description_src": "\u300a\u6d6e\u751f\u8bb0 \u00b7 \u53bb\u53e4\u4ee3\uff0c\u8fc7\u4e00\u751f\u300b\u662f\u7ed9 M5StickC Plus \u5199\u7684\u7ad6\u5c4f\u6587\u5b57\u4eba\u751f\u6a21\u62df\uff1a\u968f\u673a\u964d\u751f\u3001\u9010\u6bb5\u6289\u62e9\u3001\u4e00\u751f\u5230\u8001\uff0c\u7eaf\u79bb\u7ebf\u53ef\u73a9\u3002\n\n\u968f\u673a\u964d\u751f \u4e1c\u6c49 / \u5510 / \u5317\u5b8b / \u660e\uff0c\u4ece\u5e7c\u5e74\u4e00\u8def\u8d70\u5230\u665a\u5e74\uff0c\u9010\u6bb5\u505a\u9009\u62e9\uff0c\u4e00\u5c40\u6700\u591a 15 \u4e2a\u4e8b\u4ef6\uff0c\u8d70\u5b8c\u5c31\u662f\u4e00\u8f88\u5b50\u3002\n\n## \u73a9\u6cd5\n\n- 94 \u6761\u4e8b\u4ef6\uff0c\u5e73\u5747\u6bcf\u6b21 100 \u5b57\u4ee5\u4e0a\uff0c\u5199\u5177\u4f53\u7684\u573a\u666f\u3001\u52a8\u4f5c\u548c\u5bf9\u8bdd\n- \u6bcf\u4e2a\u9009\u9879\u540c\u65f6\u62c9\u626f \u624d / \u8d22 / \u4f53 / \u540d / \u5fb7 \u4e94\u9879\u5c5e\u6027\uff0c\u6b64\u6d88\u5f7c\u957f\n- \u6bcf\u6b21\u964d\u751f\u5e26\u4e00\u6761\u8c36\u8bed\uff0c\u7ed3\u5c40\u56de\u671b\u65f6\u5bf9\u5f97\u4e0a\n- \u6b7b\u540e\u7ed3\u7b97\uff1a\u5934\u8854\uff0826 \u79cd\uff09+ \u8bc4\u5206 + \u4e00\u4ef6\u547c\u5e94\u7684\u771f\u5b9e\u9986\u85cf\u6587\u7269\uff0824 \u4ef6\uff0c\u5982\u540e\u6bcd\u620a\u9f0e\u3001\u5170\u4ead\u5e8f\u3001\u6e05\u660e\u4e0a\u6cb3\u56fe\u3001\u660e\u5b5d\u7aef\u7687\u540e\u51e4\u51a0\uff09\n- 12 \u4e16\u5b58\u6863\uff0c\u5386\u4ee3\u4eba\u751f\u4e32\u6210\u4e00\u5bb6\u4eba\u7684\u8c31\u7cfb\uff0c\u7eaf\u79bb\u7ebf\n\n## \u753b\u9762\n\n- \u6bcf\u9875\u4e00\u5e45\u6c34\u58a8\u526a\u5f71\u7248\u753b\uff0c20 \u5f20 1bpp \u4f4d\u56fe\uff0c\u4e8b\u4ef6\u4e0e\u914d\u56fe\u9010\u6761\u6307\u5b9a\uff0c\u4e0d\u662f\u6309\u5173\u952e\u8bcd\u731c\n- 135\u00d7240 \u7ad6\u5c4f\u4e13\u95e8\u6392\u7248\uff1a\u6b63\u6587 16px \u70b9\u9635\u6bcf\u9875 4 \u884c\uff0c\u914d\u56fe\u5c45\u4e2d\uff0c\u4e09\u9009\u9879\n- \u5c5e\u6027\u6761 + \u65ad\u53e5\u5f0f\u53d9\u4e8b\uff1b\u9009\u4e2d\u9879\u6574\u884c\u9ed1\u5e95\u767d\u5b57\u52a0\u5b9e\u5fc3\u4e09\u89d2\uff0c\u672a\u9009\u4e2d\u662f\u7a7a\u5fc3\u65b9\u6846\uff0c\u6761\u4ef6\u4e0d\u6ee1\u8db3\u7070\u5b57\u5212\u6389\u2014\u2014\u7ea2\u7eff\u8272\u76f2\u4e5f\u80fd\u4e00\u773c\u5206\u8fa8\n\n## \u64cd\u4f5c\n\n- \u6447\u6746\u4e0a\u4e0b\u5de6\u53f3\uff1a\u79fb\u52a8\u5149\u6807\u3001\u7ffb\u9875\n- M5 \u6b63\u9762\u5927\u952e\uff08A\uff09\uff1a\u786e\u8ba4\n- \u673a\u8eab\u53f3\u4fa7\u6309\u952e\uff08B\uff09\uff1a\u8fd4\u56de\n- \u6447\u6746\u6309\u4e0b\u4e0d\u53c2\u4e0e\u4efb\u4f55\u64cd\u4f5c\n\n## \u80cc\u666f\u97f3\u4e50\n\n- \u5f00\u673a\u81ea\u52a8\u64ad\u653e\u4e94\u58f0\u97f3\u9636\u5faa\u73af\u66f2\uff08\u4ee3\u7801\u751f\u6210\uff0c\u4e0d\u5360\u5b58\u50a8\uff09\uff0c\u8bbe\u7f6e\u9875\u53ef\u5f00\u5173\uff0c\u97f3\u91cf\u4e94\u6863\n\n## \u786c\u4ef6\n\n- M5StickC Plus\uff08ESP32-PICO-D4\uff09+ Hat Mini JoyC \u6447\u6746\uff08I2C 0x54\uff0cSDA=G0\uff0cSCL=G26\uff09\n- \u4e0d\u63a5\u6447\u6746\u65f6\u53ea\u80fd\u9760 A / B \u952e\u63a8\u8fdb\n\n## \u70e7\u5f55\n\n- \u6574\u7247\u955c\u50cf\uff0c\u4ece 0x0 \u5730\u5740\u70e7\u5f55\uff0c4MB Flash\n- \u4f1a\u8986\u76d6\u8bbe\u5907\u4e0a\u7684\u5176\u4ed6\u56fa\u4ef6"
+    "esp": "32"
   },
   {
     "_id": "2124734499793092609",
