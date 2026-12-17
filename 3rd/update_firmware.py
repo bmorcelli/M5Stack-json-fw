@@ -309,6 +309,67 @@ def _find_versions_on_repo(
     return new_versions
 
 
+def _revalidate_release_versions(
+    device: dict,
+    versions: list,
+    releases_by_tag: dict,
+    repo_owner: str,
+    repo_name: str,
+) -> list:
+    """Confere versões já salvas contra as releases atuais do GitHub.
+
+    - release apagada: a versão sai do database;
+    - arquivo salvo ainda existe na release: mantém como está (mesmo que o
+      asset_contains atual escolhesse outro arquivo);
+    - arquivo salvo sumiu da release (renomeado/substituído): usa o asset que
+      casa com asset_contains hoje, ou remove a versão se nenhum casar.
+
+    Links auxiliares (bootloader/partitions/data) que eram assets da release e
+    não existem mais são descartados para serem resolvidos de novo.
+    Arquivos fora de .../releases/download/ do próprio repo não são checados.
+    """
+    release_prefix = f"https://github.com/{repo_owner}/{repo_name}/releases/download/".lower()
+    kept = []
+    for version in versions:
+        file_url = version.get("file") or ""
+        if not file_url.lower().startswith(release_prefix):
+            kept.append(version)
+            continue
+
+        tag = version.get("version")
+        release = releases_by_tag.get(tag)
+        if release is None:
+            print(f"  {device['name']}: removida {tag} (release não existe mais)")
+            continue
+
+        asset_urls = {
+            (asset.get("browser_download_url") or "").lower()
+            for asset in release.get("assets", [])
+        }
+        version = dict(version)
+        if file_url.lower() not in asset_urls:
+            match = next(
+                (
+                    asset for asset in release.get("assets", [])
+                    if _asset_matches(asset.get("name", ""), device["asset_contains"])
+                ),
+                None,
+            )
+            if not match:
+                print(f"  {device['name']}: removida {tag} (arquivo não existe mais)")
+                continue
+            version["file"] = match.get("browser_download_url")
+            print(f"  {device['name']}: {tag} com novo arquivo {version['file']}")
+
+        for field in AUXILIARY_BINARY_FIELDS:
+            aux_url = (version.get(field) or "").lower()
+            if aux_url.startswith(release_prefix) and aux_url not in asset_urls:
+                version.pop(field, None)
+
+        kept.append(version)
+    return kept
+
+
 def fetch_all_releases(repo_owner: str, repo_name: str):
     """Busca todas as releases de um repositório."""
     releases = []
@@ -417,9 +478,13 @@ def atualizar_firmware(fw_config: dict):
                         }
                     )
 
-            combined_versions = []
-            if fid in existing_entries:
-                combined_versions.extend(existing_entries[fid].get("versions", []))
+            existing_list = existing_entries.get(fid, {}).get("versions", [])
+            if not files_on_repo:
+                existing_list = _revalidate_release_versions(
+                    device, existing_list, releases_by_tag, repo_owner, repo_name
+                )
+
+            combined_versions = list(existing_list)
             combined_versions.extend(new_versions)
 
             if not combined_versions:
