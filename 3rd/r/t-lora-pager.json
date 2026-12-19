@@ -592,6 +592,53 @@
         "fid": "CFWS6ZPJ4PT77ROTEHJCTVQGGVB3M6XO",
         "versions": [
             {
+                "version": "v8.0.0",
+                "published_at": "2026-12-19",
+                "file": "https://github.com/oumike/camillia-mt/releases/download/v8.0.0/camillia-mt-tlora-pager-tft-v8.0.0-ota.bin",
+                "Fs": 5572448,
+                "nb": true,
+                "ao": 0,
+                "as": 5572448,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 5572448,
+                        "partition_size": 5572448,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 5572448,
+                            "source_offset": 0,
+                            "copy_size": 5572448,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-19T04:23:30Z",
+                        "etag": "\"0x8DF5D861C4BE068\"",
+                        "last_modified": "Sat, 19 Dec 2026 04:11:09 GMT"
+                    }
+                }
+            },
+            {
                 "version": "v7.1.0",
                 "published_at": "2026-12-18",
                 "file": "https://github.com/oumike/camillia-mt/releases/download/v7.1.0/camillia-mt-tlora-pager-tft-v7.1.0-ota.bin",
@@ -1011,53 +1058,6 @@
                         "analyzed_at": "2026-12-17T13:19:17Z",
                         "etag": "\"0x8DF53161D6185FB\"",
                         "last_modified": "Sat, 05 Dec 2026 21:24:15 GMT"
-                    }
-                }
-            },
-            {
-                "version": "v6.15.0",
-                "published_at": "2026-12-03",
-                "file": "https://github.com/oumike/camillia-mt/releases/download/v6.15.0/camillia-mt-tlora-pager-tft-v6.15.0-ota.bin",
-                "Fs": 4438624,
-                "nb": true,
-                "ao": 0,
-                "as": 4438624,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "install": {
-                    "schema": 1,
-                    "format": "app",
-                    "target": "t-lora-pager",
-                    "app": {
-                        "source_offset": 0,
-                        "image_size": 4438624,
-                        "partition_size": 4438624,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 4438624,
-                            "source_offset": 0,
-                            "copy_size": 4438624,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "file_size",
-                        "confidence": "partial",
-                        "warnings": [
-                            "No partition table found; manifest generated from file size and detected app offset."
-                        ],
-                        "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-12-17T13:19:17Z",
-                        "etag": "\"0x8DF517F880C1171\"",
-                        "last_modified": "Thu, 03 Dec 2026 20:53:49 GMT"
                     }
                 }
             }
