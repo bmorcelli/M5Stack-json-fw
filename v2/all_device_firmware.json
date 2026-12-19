@@ -1344,6 +1344,84 @@
     "description_src": "\u56db\u7ef4\u51e0\u4f55\u7684\u638c\u4e0a\u53ef\u89c6\u5316\u3002\u591a\u80de\u4f53\u5728\u7a7a\u95f4\u91cc\u9759\u9759\u65cb\u8f6c\uff08\u4e24\u4e2a 4D \u5e73\u9762\u540c\u65f6\u8f6c\uff09\uff0c\u503e\u659c\u8bbe\u5907\u5c31\u80fd\u6362\u4e2a\u89d2\u5ea6\u770b\u3002\n\n\u00b7 8 \u79cd\u591a\u80de\u4f53\uff1a\u8d85\u7acb\u65b9\u4f53\u300116 \u80de\u30015 \u80de\u300124 \u80de\u3001600 \u80de\u3001\u5355\u80de\u9ad8\u4eae\u3001W \u622a\u9762\u626b\u63cf\n\u00b7 \u8fb9\u7f18\u53d1\u5149\uff1b\u6cbf\u7b2c\u56db\u4e2a\u65b9\u5411\uff08w \u8f74\uff09\u7528\u989c\u8272\u6e10\u53d8\u8868\u793a\n\u00b7 \u6309\u952e\u6362\u56fe\u5f62\u3001\u6362\u653e\u5927\u500d\u7387\uff081x~20x\uff09\uff0c\u957f\u6309\u51bb\u7ed3\u65cb\u8f6c\n\u00b7 \u503e\u659c\u8bbe\u5907\u63a7\u5236\u65cb\u8f6c\u901f\u5ea6\n\nFour-dimensional geometry in your hand. Polytopes rotate quietly in space (two 4D planes at once) while you tilt the device to change the angle.\n\n\u00b7 8 polytopes: tesseract, 16-cell, 5-cell, 24-cell, 600-cell, single-cell highlight, W-slice sweep\n\u00b7 Glowing edges; a colour gradient along the w axis shows the fourth direction\n\u00b7 Keys cycle shapes and zoom (1x\u201320x); hold to freeze the rotation\n\u00b7 Tilt to control the rotation speed"
   },
   {
+    "_id": "2133389934017769474",
+    "fid": "2133389934017769474",
+    "name": "5 Eyes - Cardputer ADV",
+    "description": "5 EYES for Cardputer ADV (v0.3.0 BETA)\n\n*** BETA / WORK IN PROGRESS ***\nThis firmware is still being built and tested. Expect bugs, rough edges, and settings that may change between versions. More features are coming (sensors, IR tripwire, LoRa, RFID arming and more). Feedback and bug reports are welcome.\n\nBASE STATION for the 5 Eyes system: Cardputer ADV + StickS3 pods/handsets.\nFlash 5 Eyes on every device. The StickS3s become walkie handsets and alarm pods. The Cardputer ADV is where you see alerts, listen in and record.\n\nWHAT IT DOES\n- Encrypted walkie-talkie and text messages over ESP-NOW. No router, no internet. 16 channels.\n- Alert Centre: door, tamper, PIR motion, power cut, low battery, pod silent and panic, with a flashing screen and siren.\n- Network screen: arm, disarm, find or listen to each pod. Disarm all pods at once.\n- Live listen + Scan: hear any pod. Scan cycles through pods and holds where there's sound.\n- SD recording (FAT32 microSD): saves live listens, alarm mics and optionally walkie calls as WAV files. Play and delete them on the device.\n- Private groups with a password, plus pairing for StickS3s.\n- Panic: hold P for 1.5 s.\n\nGETTING STARTED\n1. Flash this on the Cardputer ADV and the StickS3 version on your sticks.\n2. Insert a microSD card for recording (optional).\n3. Power on. Devices find each other automatically. Press V to listen, A for alerts.\n4. To go private: TAB > Group password, then TAB > Pair a device for each stick.\nAll devices must run the same version, with Long range set the same.\n\nKEYS\nSPACE/G0 talk | ENTER text | TAB menu | V listen | A alerts | R recordings | S sentry | N network | , / channel | ; . volume | ` back\n\nBeta software: don't rely on it as your only security or safety system.\nOnly listen or record on your own property, and follow your local laws.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/214232/2133389934017769474/2133620384283881473/cover/2134358188977983489.png",
+    "category": "cardputer-adv",
+    "tags": [
+      "Network & Communication"
+    ],
+    "author": "Pressxtogo",
+    "github": "",
+    "download": 4,
+    "versions": [
+      {
+        "version": "v0.3.0",
+        "version_id": "2133620384283881473",
+        "published_at": "2026-12-20",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/214232/2133389934017769474/2133620384283881473/bin/2133620384283881474.bin",
+        "Fs": 8388608,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1270368,
+        "so": 6750208,
+        "ss": 1572864,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1270368,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 1270368,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": "firmware",
+              "source_offset": 6750208,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 8425472,
+            "analyzed_at": "2026-12-19T18:54:05Z",
+            "etag": "\"49726FB31C7EC6BAE21054CCD36FC346\"",
+            "last_modified": "Thu, 17 Dec 2026 17:48:35 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
     "_id": "1897200000000002488",
     "fid": "1897200000000002488",
     "name": "7 Games for M5StickC Plus2",
@@ -6996,7 +7074,7 @@
     ],
     "author": "EHamachang",
     "github": "https://github.com/engneer-hamachan/area512",
-    "download": 38,
+    "download": 39,
     "versions": [
       {
         "version": "v2.8",
@@ -26785,7 +26863,7 @@
     ],
     "author": "Domka",
     "github": "",
-    "download": 446,
+    "download": 447,
     "versions": [
       {
         "version": "1.16.1",
@@ -27517,7 +27595,7 @@
     ],
     "author": "RommaS33",
     "github": "https://bruce.computer/",
-    "download": 330,
+    "download": 331,
     "versions": [
       {
         "version": "1.16.1 beta",
@@ -38560,7 +38638,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95344,
+    "download": 95345,
     "versions": [
       {
         "version": "1.16",
@@ -38637,7 +38715,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95344,
+    "download": 95345,
     "versions": [
       {
         "version": "1.16",
@@ -53644,7 +53722,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/M5Cardputer-UserDemo",
-    "download": 21280,
+    "download": 21281,
     "versions": [
       {
         "version": "V0.9.1",
@@ -58581,7 +58659,7 @@
     ],
     "author": "V3r0xX",
     "github": "https://github.com/V3r0xXxl/S3Notes",
-    "download": 80,
+    "download": 82,
     "versions": [
       {
         "version": "3.1.0",
@@ -65920,7 +65998,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1433,
+    "download": 1434,
     "versions": [
       {
         "version": "1.0.1",
@@ -66224,7 +66302,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1433,
+    "download": 1434,
     "versions": [
       {
         "version": "1.0.1",
@@ -66528,7 +66606,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 591,
+    "download": 593,
     "versions": [
       {
         "version": "1.0.1",
@@ -66889,7 +66967,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5stick_crystal_firmware",
-    "download": 1311,
+    "download": 1312,
     "versions": [
       {
         "version": "1.0.1",
@@ -81735,7 +81813,7 @@
     ],
     "author": "sekibi",
     "github": "",
-    "download": 889,
+    "download": 890,
     "versions": [
       {
         "version": "1.0.0",
@@ -88442,7 +88520,7 @@
     ],
     "author": "SmonSE",
     "github": "https://github.com/SmonSE/GhostBLE",
-    "download": 997,
+    "download": 998,
     "versions": [
       {
         "version": "v1.4.2",
@@ -88632,7 +88710,7 @@
     ],
     "author": "SmonSE",
     "github": "https://github.com/SmonSE/GhostBLE",
-    "download": 997,
+    "download": 998,
     "versions": [
       {
         "version": "v1.4.2",
@@ -111302,7 +111380,7 @@
     ],
     "author": "Aurelio",
     "github": "https://github.com/cyberwisk/M5Cardputer_WebRadio",
-    "download": 17155,
+    "download": 17156,
     "versions": [
       {
         "version": "Beta 1.0.5",
@@ -130694,7 +130772,7 @@
     ],
     "author": "sanchitminda",
     "github": "https://github.com/sanchitminda/MP3PlayerForM5Cardputer",
-    "download": 13973,
+    "download": 13974,
     "versions": [
       {
         "version": "1.1",
@@ -159698,7 +159776,7 @@
     ],
     "author": "0ct0x0",
     "github": "https://github.com/0ct0sec/M5PORKCHOP",
-    "download": 19646,
+    "download": 19647,
     "versions": [
       {
         "version": "0.1.6_iddqd_hotfix",
@@ -163674,7 +163752,7 @@
     ],
     "author": "Artem76228",
     "github": "https://github.com/Artem76228/PaperOS",
-    "download": 613,
+    "download": 614,
     "versions": [
       {
         "version": "v1.2",
@@ -166335,7 +166413,7 @@
     ],
     "author": "jblanked",
     "github": "https://github.com/jblanked/Picoware",
-    "download": 646,
+    "download": 647,
     "versions": [
       {
         "version": "v1.8.6",
@@ -180195,7 +180273,7 @@
     ],
     "author": "s1z0v",
     "github": "https://github.com/s1z0v/s1-adv",
-    "download": 59,
+    "download": 60,
     "versions": [
       {
         "version": "0.2.201-dev",
@@ -188793,11 +188871,11 @@
         "published_at": "2026-12-20",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2134342114349846529/2134356849082404866/2134356849086599169/bin/2134356849086599170.bin",
         "Fs": 696800,
+        "as": 631264,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 631264,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -193621,7 +193699,7 @@
     ],
     "author": "SquirrelHunterXP",
     "github": "https://github.com/squirrelhunterxp/Squirrelgotchi",
-    "download": 6,
+    "download": 7,
     "versions": [
       {
         "version": "v1.0.1",
@@ -194236,7 +194314,7 @@
     ],
     "author": "NiceNico117",
     "github": "https://github.com/NicolasChicunque/StackChan",
-    "download": 118,
+    "download": 119,
     "versions": [
       {
         "version": "1.4.0",
@@ -201630,6 +201708,69 @@
             "analyzed_at": "2026-12-17T13:38:43Z",
             "etag": "\"57792A88A807261F5D166809D2B98613\"",
             "last_modified": "Tue, 26 May 2026 15:53:50 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "2134359212321050626",
+    "fid": "2134359212321050626",
+    "name": "StickS3 Freedoom",
+    "description": "To our knowledge, this is the first standalone Freedoom port for M5Stack StickS3 with all nine maps of Episode 1.\n\nPlay the first episode of Freedoom: Phase 1 on M5Stack StickS3 (K150). Nine maps fit in the built-in 8 MB flash. No microSD or external controller needed.\n\n- A starts the game and fires.\n- Hold B to walk forward. Tilt left or right to turn.\n- Tap B once to use a door or switch. Tap B four times quickly for the menu.\n- In the menu, tilt to navigate, A to select, B to go back. Hold B then press A in the menu to recenter.\n\nBack up your device before flashing. This full image replaces the partition table, application and flash data.\n\nBased on doomgeneric and M5Doom. [Source code and GPL license](https://github.com/morozovadarya2008-byte/StickS3-Freedoom/tree/v0.2.0) \u00b7 [Freedoom license](https://github.com/morozovadarya2008-byte/StickS3-Freedoom/blob/v0.2.0/Freedoom-LICENSE.txt) \u00b7 [Credits](https://github.com/morozovadarya2008-byte/StickS3-Freedoom/blob/v0.2.0/Freedoom-CREDITS.txt)\n\n[Watch the StickS3 gameplay video (MP4, 1:31)](https://github.com/morozovadarya2008-byte/StickS3-Freedoom/releases/download/v0.2.0/StickS3-Freedoom-demo.mp4)",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2133672597073031170/2134359212321050626/2134359212325244929/cover/2134359212325244931.png",
+    "category": "sticks3",
+    "tags": [
+      "Games"
+    ],
+    "author": "\u0414\u0430\u043c\u0438\u0440",
+    "github": "https://github.com/morozovadarya2008-byte/StickS3-Freedoom",
+    "download": 0,
+    "versions": [
+      {
+        "version": "0.2.0",
+        "version_id": "2134359212325244929",
+        "published_at": "2026-12-20",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2133672597073031170/2134359212321050626/2134359212325244929/bin/2134359212325244930.bin",
+        "Fs": 8388608,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 841360,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "sticks3",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 841360,
+            "partition_size": 1703936,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1703936,
+              "source_offset": 65536,
+              "copy_size": 841360,
+              "required": true,
+              "source": "firmware"
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 8425472,
+            "analyzed_at": "2026-12-19T18:54:05Z",
+            "etag": "\"309CA299604E83974C71BE7F245DCAC2\"",
+            "last_modified": "Sat, 19 Dec 2026 18:44:25 GMT"
           }
         }
       }
@@ -409886,11 +410027,11 @@
         "published_at": "2026-12-20",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/118666/1897200000000001972/2134353614779092993/bin/2134353614779092994.bin",
         "Fs": 3487168,
+        "as": 3421632,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 3421632,
         "install": {
           "schema": 1,
           "format": "merged",
