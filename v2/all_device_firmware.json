@@ -611,7 +611,7 @@
     ],
     "author": "\u6574\u70b9\u85af\u67613",
     "github": "",
-    "download": 7,
+    "download": 8,
     "versions": [
       {
         "version": "v3.5.2",
@@ -10638,7 +10638,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/adversary",
-    "download": 315,
+    "download": 316,
     "versions": [
       {
         "version": "v0.3.0",
@@ -26235,7 +26235,7 @@
     ],
     "author": "aliense44",
     "github": "https://github.com/aliense44/firmware/tree/fix/protopirate-keeloq-dtm-neo",
-    "download": 1940,
+    "download": 1942,
     "versions": [
       {
         "version": "V2 (based on newest Bruce 1.14)",
@@ -81052,7 +81052,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 790,
+    "download": 791,
     "versions": [
       {
         "version": "v1.16",
@@ -82836,11 +82836,11 @@
         "published_at": "2026-12-20",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2134544332382441473/2134544967588810754/2134544967593005057/bin/2134544967593005058.bin",
         "Fs": 8004832,
+        "as": 5175776,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 5175776,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -139790,7 +139790,7 @@
     ],
     "author": "ozbk",
     "github": "",
-    "download": 19269,
+    "download": 19270,
     "versions": [
       {
         "version": "v2.7.4",
@@ -181849,6 +181849,228 @@
     "esp": "32"
   },
   {
+    "_id": "2127686981952253954",
+    "fid": "2127686981952253954",
+    "name": "SLD002",
+    "description": "M5Stack\u7528SCD40\u642d\u8f09CO2\u30e6\u30cb\u30c3\u30c8\uff08\u6e29\u6e7f\u5ea6\u30bb\u30f3\u30b5\u4ed8\u304d\uff09\u5bfe\u5fdc",
+    "cover": "https://m5burner-cdn.m5stack.com/community/528506/2127686981952253954/2127686981956448258/cover/2127686981956448260.png",
+    "category": "cores3",
+    "tags": [
+      "Sensors & Monitoring"
+    ],
+    "author": "jcomsakurai",
+    "github": "",
+    "download": 1,
+    "versions": [
+      {
+        "version": "1.0.2",
+        "version_id": "2127686981956448258",
+        "published_at": "2026-12-20",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/528506/2127686981952253954/2127686981956448258/bin/2127686981956448259.bin",
+        "Fs": 866224,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 800688,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cores3",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 800688,
+            "partition_size": 6553600,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6553600,
+              "source_offset": 65536,
+              "copy_size": 800688,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 3538944,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-20T07:23:44Z",
+            "etag": "\"123137533EE86C3DB0A74A3C3815FAA5\"",
+            "last_modified": "Tue, 01 Dec 2026 08:51:22 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "2127687772742135809",
+    "fid": "2127687772742135809",
+    "name": "SLD003",
+    "description": "HWS-19-ONE\u98a8\u901f\u30bb\u30f3\u30b5\u30e2\u30b8\u30e5\u30fc\u30eb\u5bfe\u5fdc",
+    "cover": "https://m5burner-cdn.m5stack.com/community/528506/2127687772742135809/2127687772746330113/cover/2127687772746330115.png",
+    "category": "cores3",
+    "tags": [
+      "Sensors & Monitoring"
+    ],
+    "author": "jcomsakurai",
+    "github": "",
+    "download": 1,
+    "versions": [
+      {
+        "version": "1.0.4",
+        "version_id": "2127687772746330113",
+        "published_at": "2026-12-20",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/528506/2127687772742135809/2127687772746330113/bin/2127687772746330114.bin",
+        "Fs": 655872,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 590336,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cores3",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 590336,
+            "partition_size": 6553600,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6553600,
+              "source_offset": 65536,
+              "copy_size": 590336,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 3538944,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-20T07:23:44Z",
+            "etag": "\"D5F7B00DD4FA05EEB5EC3FB897E3CBE5\"",
+            "last_modified": "Tue, 01 Dec 2026 08:54:30 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "2127688525288353793",
+    "fid": "2127688525288353793",
+    "name": "SLD004",
+    "description": "Unit NCIR2\u5bfe\u5fdc",
+    "cover": "https://m5burner-cdn.m5stack.com/community/528506/2127688525288353793/2127688525288353794/cover/2127688525288353796.png",
+    "category": "cores3",
+    "tags": [
+      "Sensors & Monitoring"
+    ],
+    "author": "jcomsakurai",
+    "github": "",
+    "download": 2,
+    "versions": [
+      {
+        "version": "1.0.2",
+        "version_id": "2127688525288353794",
+        "published_at": "2026-12-20",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/528506/2127688525288353793/2127688525288353794/bin/2127688525288353795.bin",
+        "Fs": 865248,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 799712,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cores3",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 799712,
+            "partition_size": 6553600,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6553600,
+              "source_offset": 65536,
+              "copy_size": 799712,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 3538944,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-20T07:23:44Z",
+            "etag": "\"2DC5E8FB1517AD6821E75DFD904143CD\"",
+            "last_modified": "Tue, 01 Dec 2026 08:57:29 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
     "_id": "1897200000000001609",
     "fid": "1897200000000001609",
     "name": "SMF(midi) Player for Cardputer : smfPC",
@@ -208965,7 +209187,7 @@
     ],
     "author": "New-Kringster",
     "github": "https://github.com/New-Kringster/Tab5Spotify",
-    "download": 10,
+    "download": 11,
     "versions": [
       {
         "version": "v1",
@@ -230949,7 +231171,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 42613,
+    "download": 42614,
     "versions": [
       {
         "version": "v2.0.3",
@@ -459490,7 +459712,7 @@
     ],
     "author": "Hobby Support",
     "github": "https://github.com/ArtuRockPK/imuFishingGame",
-    "download": 199,
+    "download": 200,
     "versions": [
       {
         "version": "1.0.0",
