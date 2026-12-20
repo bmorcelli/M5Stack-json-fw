@@ -25204,7 +25204,7 @@
     ],
     "author": "aat440hz",
     "github": "https://github.com/aat440hz/BrainWaveGenerator-M5Cardputer",
-    "download": 2717,
+    "download": 2718,
     "versions": [
       {
         "version": "1.0",
@@ -141955,6 +141955,82 @@
     "esp": "s3"
   },
   {
+    "_id": "2134551573097517057",
+    "fid": "2134551573097517057",
+    "name": "Micropython IDE",
+    "description": "# Firmware Description \u2014 Cardputer ADV \u00b7 English MicroPython IDE\n\n**Release:** v14 EN \u00b7 2026-12-20\n**Device:** M5Stack Cardputer ADV (ESP32-S3FN8, 8 MB flash, 240\u00d7135 IPS, QWERTY keyboard)\n**Runtime:** MicroPython 1.29.0 on ESP-IDF v5.4.2\n**Language:** English only \u2014 no Chinese input method, no CJK font, no vocabulary trainer\n\n---\n\n## 1. What this firmware is\n\nA pocket-sized Python development environment that boots straight into a shell. From there you get an\neditor with syntax highlighting and live diagnostics, a file explorer, a command palette, an on-screen\nterminal attached to the MicroPython REPL, and a Wi-Fi manager \u2014 all drawn on the 240\u00d7135 display and\ndriven entirely by the built-in keyboard. There is no desktop, no Arduino toolchain and no companion app:\nyou write and run `.py` files on the device itself.\n\nEverything is frozen into flash, so the first boot already has a working editor and terminal. User files\nlive on an internal 4.9 MB FAT partition (`vfs`), visible as `/` inside MicroPython.\n\n---\n\n## 2. Feature set\n\n| Area | What it does |\n|---|---|\n| Editor | Line-numbered text editing, Python syntax highlighting, indentation handling, cursor and scroll management, save / save-as |\n| Diagnostics | Token and indentation checks with a Problems panel; jump to the next reported problem |\n| File explorer | Sidebar listing of the filesystem, create / open / delete files, no per-file widget objects (keeps RAM flat) |\n| Command palette | Hand-drawn list of actions: new file, toggle sidebar, toggle terminal, toggle problems, clean memory cache, deep sleep |\n| Terminal | On-screen terminal bound to the MicroPython REPL (`>>>`), with scrollback and input passthrough |\n| Wi-Fi | Scan, connect and disconnect from the keyboard |\n| System | Theme/colour-scheme switching, backlight control, layout restore on boot, memory-cache flush |\n| Persistence | `adv_store.py` keeps settings and the last opened layout/file in a small store |\n\nThe UI is ASCII-only: any non-ASCII byte in a user file is drawn as `?`. This is intentional \u2014 it keeps the\nfont at 8\u00d716, saves flash, and guarantees an all-English interface.\n\n---\n\n## 3. What was removed (and why)\n\n| Removed | Reason |\n|---|---|\n| `ime.py` \u2014 Pinyin input method | English-only build; no CJK entry path needed |\n| `pydata.py` \u2014 Pinyin/character dictionary | Only used by the IME |\n| `cjkfont.py` \u2014 CJK bitmap font | ~1 MB of flash for glyphs this build never draws |\n| `wordbook.py` \u2014 vocabulary trainer | Not part of the IDE |\n| `mp3player` usermod | Audio decoding dropped; the terminal app covers that screen real estate |\n\nResult: the application image is **1,597,120 bytes**, leaving 49% of the 3 MB app partition free.\n\n---\n\n## 4. Files in this release\n\n| File | Size | Write at | Purpose |\n|---|---|---|---|\n| `firmware_merged_0x0_8MB.bin` | 8,388,608 B | **0x0** | Whole-chip image for M5Burner / web flasher (zero-padded to full 8 MB) |\n| `firmware_merged_0x0.bin` | 1,662,656 B | 0x0 | Same content, not padded \u2014 smaller upload |\n| `firmware_app_0x10000.bin` | 1,597,120 B | 0x10000 | App-only image for M5Launcher |\n| `bootloader_0x0.bin` | 19,072 B | 0x0 | Separate-partition flashing |\n| `partition-table_0x8000.bin` | 3,072 B | 0x8000 | Separate-partition flashing |\n| `cover_16x9_EN.png` | 2730\u00d71536 | \u2014 | Listing cover |\n| `README_EN.md`, `FLASHING_EN.txt`, `VERSION_NOTES_EN.md`, `M5Burner_Listing_EN.md` | \u2014 | \u2014 | English documentation set |\n\n---\n\n## 5. Checksums\n\n| File | MD5 | SHA-256 |\n|---|---|---|\n| `firmware_merged_0x0_8MB.bin` | `ff813c92c832613dca16b7f9cfb36454` | `7de142705a16de648a6c75b43cd938c7a57d6e45dfa4e48f4c0bca71a00e8095` |\n| `firmware_app_0x10000.bin` | `c896940f198742f2e926e60bf4b50489` | `e17efed5f0cbf115015b211fa49f3dfa9e92fb5070e43c395416d448353099a1` |\n\nApp image header begins with `E9`; flash mode DIO, 80 MHz, 8 MB.\n\n---\n\n## 6. Partition layout\n\n| Name | Type / subtype | Offset | Size |\n|---|---|---|---|\n| `nvs` | data / nvs | 0x9000 | 0x4000 |\n| `phy_init` | data / phy | 0xF000 | 0x1000 |\n| `factory` | app / factory | **0x10000** | 0x300000 |\n| `vfs` | data / fat | **0x310000** | 0x4F0000 |\n\n---\n\n## 7. Flashing\n\n**M5Burner:** device = Cardputer ADV, firmware = `firmware_merged_0x0_8MB.bin`, address = `0x0`.\n\n```bash\npython -m esptool --chip esp32s3 --port /dev/ttyACM0 erase_flash\npython -m esptool --chip esp32s3 --port /dev/ttyACM0 -b 460800 \\\n  write_flash --flash_mode dio --flash_freq 80m --flash_size 8MB \\\n  0x0 firmware_merged_0x0_8MB.bin",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2122292869144199169/2134551573097517057/2134551573101711361/cover/2134551573101711363.png",
+    "category": "cardputer-adv",
+    "tags": [
+      "Tools",
+      "Development & Learning",
+      "Utilities"
+    ],
+    "author": "\u7ea2\u6ce5\u5c0f\u706b\u7089",
+    "github": "",
+    "download": 0,
+    "versions": [
+      {
+        "version": "V1",
+        "version_id": "2134551573101711361",
+        "published_at": "2026-12-20",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2122292869144199169/2134551573097517057/2134551573101711361/bin/2134551573101711362.bin",
+        "Fs": 1662656,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1597120,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1597120,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1597120,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "vfs",
+              "role": "fat",
+              "size": 5177344,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-20T07:38:37Z",
+            "etag": "\"192E84474A1E3CAF2D6FE3604E665EE5\"",
+            "last_modified": "Sun, 20 Dec 2026 07:28:48 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
     "_id": "2127426521017397249:stickc-plus",
     "fid": "2127426521017397249",
     "name": "MidMod - Modifiable MIDI Module (StickC Plus2)",
@@ -181868,11 +181944,11 @@
         "published_at": "2026-12-20",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/528506/2127686981952253954/2127686981956448258/bin/2127686981956448259.bin",
         "Fs": 866224,
+        "as": 800688,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 800688,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -181942,11 +182018,11 @@
         "published_at": "2026-12-20",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/528506/2127687772742135809/2127687772746330113/bin/2127687772746330114.bin",
         "Fs": 655872,
+        "as": 590336,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 590336,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -182016,11 +182092,11 @@
         "published_at": "2026-12-20",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/528506/2127688525288353793/2127688525288353794/bin/2127688525288353795.bin",
         "Fs": 865248,
+        "as": 799712,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 799712,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -349441,7 +349517,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 66704,
+    "download": 66705,
     "versions": [
       {
         "version": "Alpha-29",
@@ -417358,7 +417434,7 @@
     ],
     "author": "Zeloksa",
     "github": "https://github.com/Zeloksa/Cardputer-ADV-CSI-Radar",
-    "download": 28511,
+    "download": 28512,
     "versions": [
       {
         "version": "1.43 (22.03.2026)",
