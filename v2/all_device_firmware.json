@@ -27517,7 +27517,7 @@
     ],
     "author": "RommaS33",
     "github": "https://bruce.computer/",
-    "download": 334,
+    "download": 335,
     "versions": [
       {
         "version": "1.16.1 beta",
@@ -51959,7 +51959,7 @@
     ],
     "author": "michael wxh",
     "github": "https://github.com/sipjjeo/cardputer-fm-radio-v2",
-    "download": 21,
+    "download": 22,
     "versions": [
       {
         "version": "2.0.0",
@@ -52074,7 +52074,7 @@
     ],
     "author": "michael wxh",
     "github": "https://github.com/sipjjeo/cardputer-fm-radio-v2",
-    "download": 21,
+    "download": 22,
     "versions": [
       {
         "version": "2.0.0",
@@ -55283,7 +55283,7 @@
     ],
     "author": "h3llawts",
     "github": "https://github.com/H3llawts/Cardputer-S8N-Synth",
-    "download": 63,
+    "download": 64,
     "versions": [
       {
         "version": "V0.2",
@@ -65920,7 +65920,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1440,
+    "download": 1441,
     "versions": [
       {
         "version": "1.0.1",
@@ -66224,7 +66224,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1440,
+    "download": 1441,
     "versions": [
       {
         "version": "1.0.1",
@@ -66889,7 +66889,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5stick_crystal_firmware",
-    "download": 1318,
+    "download": 1319,
     "versions": [
       {
         "version": "1.0.1",
@@ -80176,6 +80176,84 @@
     "description_src": "<p>\u80a5\u9c7c OS\uff1a\u6309\u4f4f Enter \u8bf4\u4e00\u53e5\u8bdd\uff0c\u5927\u80a5\u9c7c\uff08DeepSeek\uff09\u8c03\u5ea6\u8bbe\u5907\u80fd\u529b\u2014\u2014\u4f4d\u7f6e\u5929\u6c14\u8def\u7ebf\u3001\u8054\u7f51\u641c\u7d22\u3001\u7ea2\u5916\u9065\u63a7\u3001\u5c4f\u5e55\u663e\u793a\u3001SSH \u4e3b\u673a\u3001\u53ef\u7ec4\u5408\u7684\u5c0f\u7a0b\u5e8f\u4e0e\u5b9a\u65f6\u89e6\u53d1\u3002\u53ea\u652f\u6301 Cardputer Adv\u3002\u56fa\u4ef6\u4e0d\u542b\u4efb\u4f55 Key\uff0c\u9996\u6b21\u5f00\u673a\u6309\u63d0\u793a\u586b\u5199\u3002\u53f3\u4e0b\u89d2\u5409\u7965\u7269\u9700\u628a GitHub Release \u91cc\u7684 mascot.bin \u653e\u5230 TF \u5361 /vat/assets/\u3002</p>"
   },
   {
+    "_id": "2134587369158512641",
+    "fid": "2134587369158512641",
+    "name": "FilmBox StickS3 Viewfinder",
+    "description": "Standalone wireless waist-level viewfinder firmware for **M5StickS3 (SKU: K150)** \u2014 companion for the open-source FilmBox camera on M5Stack Cardputer Zero.\n\n- Zero-PC wireless pairing (X25519 + 4-digit SAS code) over the camera's temporary hotspot\n- Direct-AP 15 fps 135x240 MJPEG live view (ROM TJpgDec + SPI DMA)\n- KEY1 = remote shutter (quick review + SAVING cue); KEY2 = multi-axis electronic level; hold KEY2 = clean view; KEY1+KEY2 = re-pair\n- Camera telemetry & battery OSD; auto-dim and auto power-off on prolonged NO SIGNAL\n- Requires FilmBox 1.1.0+ on Cardputer Zero (https://github.com/DD-HIBIKI/filmbox)",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2134584334915112962/2134587369158512641/2134587369162706945/cover/2134587369162706947.png",
+    "category": "sticks3",
+    "tags": [
+      "Camera & Vision"
+    ],
+    "author": "hibiki",
+    "github": "https://github.com/DD-HIBIKI/filmbox-sticks3-viewfinder",
+    "download": 0,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "version_id": "2134587369162706945",
+        "published_at": "2026-12-20",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2134584334915112962/2134587369158512641/2134587369162706945/bin/2134587369162706946.bin",
+        "Fs": 8388608,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1086208,
+        "so": 6356992,
+        "ss": 2031616,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "sticks3",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1086208,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1086208,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 2031616,
+              "source": "firmware",
+              "source_offset": 6356992,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 8425472,
+            "analyzed_at": "2026-12-20T09:53:48Z",
+            "etag": "\"759C9E87677029379810C5C75E16197A\"",
+            "last_modified": "Sun, 20 Dec 2026 09:51:02 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
     "_id": "1897200000000002276",
     "fid": "1897200000000002276",
     "name": "FireClock",
@@ -81052,7 +81130,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 791,
+    "download": 793,
     "versions": [
       {
         "version": "v1.16",
@@ -85320,7 +85398,7 @@
     ],
     "author": "zipper_x",
     "github": "",
-    "download": 8,
+    "download": 9,
     "versions": [
       {
         "version": "1",
@@ -108536,7 +108614,7 @@
     ],
     "author": "dudidam",
     "github": "",
-    "download": 2,
+    "download": 3,
     "versions": [
       {
         "version": "1.0",
@@ -149492,7 +149570,7 @@
     ],
     "author": "pyreht",
     "github": "https://github.com/tabozen/UcPlayground/tree/main/Cardputer%20test%20firmwares",
-    "download": 348,
+    "download": 349,
     "versions": [
       {
         "version": "0.3",
@@ -149626,7 +149704,7 @@
     ],
     "author": "pyreht",
     "github": "https://github.com/tabozen/UcPlayground/tree/main/Cardputer%20test%20firmwares",
-    "download": 348,
+    "download": 349,
     "versions": [
       {
         "version": "0.3",
@@ -151121,7 +151199,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-NebulaPinball",
-    "download": 12,
+    "download": 13,
     "versions": [
       {
         "version": "v1.0.0",
@@ -151195,7 +151273,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-NebulaPinball",
-    "download": 12,
+    "download": 13,
     "versions": [
       {
         "version": "v1.0.0",
@@ -173282,7 +173360,7 @@
     ],
     "author": "pitkadev",
     "github": "https://github.com/pitkadev/pusk",
-    "download": 43,
+    "download": 44,
     "versions": [
       {
         "version": "1.0.0",
@@ -173356,7 +173434,7 @@
     ],
     "author": "pitkadev",
     "github": "https://github.com/pitkadev/pusk",
-    "download": 43,
+    "download": 44,
     "versions": [
       {
         "version": "1.0.0",
@@ -190094,7 +190172,7 @@
     ],
     "author": "\u94f2\u5c4e\u5927\u5b98\u4eba",
     "github": "https://github.com/nongxl/SkyCompass_CardputerADV",
-    "download": 870,
+    "download": 871,
     "versions": [
       {
         "version": "V0.7",
@@ -194231,7 +194309,7 @@
     ],
     "author": "SquirrelHunterXP",
     "github": "https://github.com/squirrelhunterxp/Squirrelgotchi",
-    "download": 2,
+    "download": 3,
     "versions": [
       {
         "version": "v1.0.1",
@@ -202336,7 +202414,7 @@
     ],
     "author": "\u0414\u0430\u043c\u0438\u0440",
     "github": "https://github.com/ZabuBit/StickS3-Freedoom",
-    "download": 7,
+    "download": 8,
     "versions": [
       {
         "version": "0.2.0",
@@ -202390,11 +202468,11 @@
         "published_at": "2026-12-20",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2133672597073031170/2134359212321050626/2134580654501433346/bin/2134580654501433347.bin",
         "Fs": 8388608,
+        "as": 1575056,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1575056,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -206943,7 +207021,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 723,
+    "download": 724,
     "versions": [
       {
         "version": "v1.0.0",
@@ -207613,7 +207691,7 @@
     ],
     "author": "UNICAT",
     "github": "https://github.com/UNIZERSION/tab5-launcher.git",
-    "download": 206,
+    "download": 207,
     "versions": [
       {
         "version": "0.1.0",
@@ -214438,7 +214516,7 @@
     ],
     "author": "inflam52",
     "github": "https://github.com/chrisdiana/ThumbyCraft",
-    "download": 114,
+    "download": 115,
     "versions": [
       {
         "version": "1.18",
@@ -263594,7 +263672,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 6244,
+    "download": 6245,
     "versions": [
       {
         "version": "Alpha-29",
@@ -283374,7 +283452,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 26100,
+    "download": 26101,
     "versions": [
       {
         "version": "Alpha-29",
@@ -326223,7 +326301,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 353,
+    "download": 354,
     "versions": [
       {
         "version": "v2.4.5",
@@ -332574,7 +332652,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 1988,
+    "download": 1989,
     "versions": [
       {
         "version": "v2.4.4",
@@ -414191,11 +414269,11 @@
         "published_at": "2026-12-20",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2127290651136274433/2133572543863713793/2134581665781682177/bin/2134581665781682178.bin",
         "Fs": 3412000,
+        "as": 3346464,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 3346464,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -456295,7 +456373,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-Doudizhu",
-    "download": 57,
+    "download": 58,
     "versions": [
       {
         "version": "v1.0",
@@ -456430,7 +456508,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-Doudizhu",
-    "download": 57,
+    "download": 58,
     "versions": [
       {
         "version": "v1.0",
