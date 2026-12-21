@@ -31397,6 +31397,62 @@
     "fid": "CFWWK2B2H6HWBXB2IOAWGQSFQENQTWXH",
     "versions": [
       {
+        "version": "m9-v1.2.8",
+        "published_at": "2026-12-20",
+        "file": "https://github.com/BamBam1121/inw-mesh/releases/download/m9-v1.2.8/squatch-mesh-thinknode-m9-1.2.8-full.bin",
+        "Fs": 4001792,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 2676192,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "elecrow-thinknode-m9",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 2676192,
+            "partition_size": 3932160,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3932160,
+              "source_offset": 65536,
+              "copy_size": 2676192,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "squatch",
+              "role": "spiffs",
+              "size": 4194304,
+              "source": "firmware",
+              "source_offset": 3997696,
+              "copy_size": 4096,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 4038656,
+            "analyzed_at": "2026-12-21T00:08:32Z",
+            "etag": "\"0x8DF5EF386DB64A4\"",
+            "last_modified": "Sun, 20 Dec 2026 23:46:54 GMT"
+          }
+        }
+      },
+      {
         "version": "m9-v1.2.8-beta1",
         "published_at": "2026-12-01",
         "file": "https://github.com/BamBam1121/inw-mesh/releases/download/m9-v1.2.8-beta1/squatch-mesh-thinknode-m9-1.2.8-beta1-full.bin",
@@ -91140,6 +91196,62 @@
     "fid": "CFWH62M2TSEJXKFC5O5XMQANDLSYTZL2",
     "versions": [
       {
+        "version": "tdeck-v1.2.8",
+        "published_at": "2026-12-20",
+        "file": "https://github.com/BamBam1121/inw-mesh/releases/download/tdeck-v1.2.8/squatch-mesh-tdeck-1.2.8-full.bin",
+        "Fs": 4001792,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 2710560,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "t-deck",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 2710560,
+            "partition_size": 3932160,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3932160,
+              "source_offset": 65536,
+              "copy_size": 2710560,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "squatch",
+              "role": "spiffs",
+              "size": 4194304,
+              "source": "firmware",
+              "source_offset": 3997696,
+              "copy_size": 4096,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 4038656,
+            "analyzed_at": "2026-12-21T00:08:31Z",
+            "etag": "\"0x8DF5EF36EC089E8\"",
+            "last_modified": "Sun, 20 Dec 2026 23:46:13 GMT"
+          }
+        }
+      },
+      {
         "version": "tdeck-v1.2.8-beta1",
         "published_at": "2026-12-01",
         "file": "https://github.com/BamBam1121/inw-mesh/releases/download/tdeck-v1.2.8-beta1/squatch-mesh-tdeck-1.2.8-beta1-full.bin",
@@ -91640,62 +91752,6 @@
             "analyzed_at": "2026-12-17T13:18:44Z",
             "etag": "\"0x8DF2BCB09AD6E7E\"",
             "last_modified": "Fri, 16 Oct 2026 21:18:35 GMT"
-          }
-        }
-      },
-      {
-        "version": "tdeck-v1.2.5-beta2",
-        "published_at": "2026-10-12",
-        "file": "https://github.com/BamBam1121/inw-mesh/releases/download/tdeck-v1.2.5-beta2/squatch-mesh-tdeck-1.2.5-beta2-full.bin",
-        "Fs": 2674624,
-        "s": 0,
-        "f": 0,
-        "f2": 0,
-        "ao": 65536,
-        "as": 2609088,
-        "install": {
-          "schema": 1,
-          "format": "merged",
-          "target": "t-deck",
-          "app": {
-            "source_offset": 65536,
-            "image_size": 2609088,
-            "partition_size": 3932160,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 3932160,
-              "source_offset": 65536,
-              "copy_size": 2609088,
-              "required": true,
-              "source": "firmware"
-            },
-            {
-              "type": "data",
-              "subtype": "spiffs",
-              "label": "spiffs",
-              "role": "spiffs",
-              "size": 8781824,
-              "source": null,
-              "source_offset": null,
-              "copy_size": 0,
-              "required": true
-            }
-          ],
-          "analysis": {
-            "method": "partition_table",
-            "confidence": "exact",
-            "warnings": [],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:18:45Z",
-            "etag": "\"0x8DF282C08A86D40\"",
-            "last_modified": "Mon, 12 Oct 2026 06:42:49 GMT"
           }
         }
       }
@@ -115003,6 +115059,79 @@
     "fid": "CFWKMKUBINMOCR6ARSMK6ZKBAGB6BU7R",
     "versions": [
       {
+        "version": "v1.2.21",
+        "published_at": "2026-12-20",
+        "file": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.21/firmware.bin",
+        "bootloader": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.21/bootloader.bin",
+        "partitions": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.21/partitions.bin",
+        "Fs": 2931536,
+        "ao": 0,
+        "as": 2931536,
+        "nb": true,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "split",
+          "target": "t-lora-pager",
+          "app": {
+            "source": "firmware",
+            "source_offset": 0,
+            "image_size": 2931536,
+            "partition_size": 3932160,
+            "flash_offset": 65536,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3932160,
+              "source_offset": 0,
+              "copy_size": 2931536,
+              "required": true,
+              "source": "firmware",
+              "flash_offset": 65536
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 8781824,
+              "flash_offset": 7929856,
+              "required": true,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0
+            }
+          ],
+          "sources": {
+            "firmware": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.21/firmware.bin",
+            "bootloader": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.21/bootloader.bin",
+            "partitions": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.21/partitions.bin",
+            "data": null
+          },
+          "analysis": {
+            "method": "external_partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 39936,
+            "analyzed_at": "2026-12-21T00:08:33Z",
+            "etag": "\"0x8DF5EF3F4294319\"",
+            "last_modified": "Sun, 20 Dec 2026 23:49:57 GMT",
+            "aux_inputs": {
+              "bootloader": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.21/bootloader.bin",
+              "partitions": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.21/partitions.bin"
+            }
+          }
+        }
+      },
+      {
         "version": "v1.2.19",
         "published_at": "2026-11-23",
         "file": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.19/firmware.bin",
@@ -115655,79 +115784,6 @@
             "aux_inputs": {
               "bootloader": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.3/bootloader.bin",
               "partitions": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.3/partitions.bin"
-            }
-          }
-        }
-      },
-      {
-        "version": "v1.2.1",
-        "published_at": "2026-09-25",
-        "file": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.1/firmware.bin",
-        "bootloader": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.1/bootloader.bin",
-        "partitions": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.1/partitions.bin",
-        "Fs": 2577008,
-        "ao": 0,
-        "as": 2577008,
-        "nb": true,
-        "s": 0,
-        "f": 0,
-        "f2": 0,
-        "install": {
-          "schema": 1,
-          "format": "split",
-          "target": "t-lora-pager",
-          "app": {
-            "source": "firmware",
-            "source_offset": 0,
-            "image_size": 2577008,
-            "partition_size": 3932160,
-            "flash_offset": 65536,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 3932160,
-              "source_offset": 0,
-              "copy_size": 2577008,
-              "required": true,
-              "source": "firmware",
-              "flash_offset": 65536
-            },
-            {
-              "type": "data",
-              "subtype": "spiffs",
-              "label": "spiffs",
-              "role": "spiffs",
-              "size": 8781824,
-              "flash_offset": 7929856,
-              "required": true,
-              "source": null,
-              "source_offset": null,
-              "copy_size": 0
-            }
-          ],
-          "sources": {
-            "firmware": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.1/firmware.bin",
-            "bootloader": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.1/bootloader.bin",
-            "partitions": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.1/partitions.bin",
-            "data": null
-          },
-          "analysis": {
-            "method": "external_partition_table",
-            "confidence": "exact",
-            "warnings": [],
-            "bytes_downloaded_for_analysis": 39936,
-            "analyzed_at": "2026-12-17T13:19:38Z",
-            "etag": "\"0x8DF1B47F88BA3E3\"",
-            "last_modified": "Fri, 25 Sep 2026 21:00:03 GMT",
-            "aux_inputs": {
-              "bootloader": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.1/bootloader.bin",
-              "partitions": "https://github.com/BamBam1121/inw-mesh/releases/download/v1.2.1/partitions.bin"
             }
           }
         }
