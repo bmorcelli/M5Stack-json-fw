@@ -1344,6 +1344,84 @@
     "description_src": "\u56db\u7ef4\u51e0\u4f55\u7684\u638c\u4e0a\u53ef\u89c6\u5316\u3002\u591a\u80de\u4f53\u5728\u7a7a\u95f4\u91cc\u9759\u9759\u65cb\u8f6c\uff08\u4e24\u4e2a 4D \u5e73\u9762\u540c\u65f6\u8f6c\uff09\uff0c\u503e\u659c\u8bbe\u5907\u5c31\u80fd\u6362\u4e2a\u89d2\u5ea6\u770b\u3002\n\n\u00b7 8 \u79cd\u591a\u80de\u4f53\uff1a\u8d85\u7acb\u65b9\u4f53\u300116 \u80de\u30015 \u80de\u300124 \u80de\u3001600 \u80de\u3001\u5355\u80de\u9ad8\u4eae\u3001W \u622a\u9762\u626b\u63cf\n\u00b7 \u8fb9\u7f18\u53d1\u5149\uff1b\u6cbf\u7b2c\u56db\u4e2a\u65b9\u5411\uff08w \u8f74\uff09\u7528\u989c\u8272\u6e10\u53d8\u8868\u793a\n\u00b7 \u6309\u952e\u6362\u56fe\u5f62\u3001\u6362\u653e\u5927\u500d\u7387\uff081x~20x\uff09\uff0c\u957f\u6309\u51bb\u7ed3\u65cb\u8f6c\n\u00b7 \u503e\u659c\u8bbe\u5907\u63a7\u5236\u65cb\u8f6c\u901f\u5ea6\n\nFour-dimensional geometry in your hand. Polytopes rotate quietly in space (two 4D planes at once) while you tilt the device to change the angle.\n\n\u00b7 8 polytopes: tesseract, 16-cell, 5-cell, 24-cell, 600-cell, single-cell highlight, W-slice sweep\n\u00b7 Glowing edges; a colour gradient along the w axis shows the fourth direction\n\u00b7 Keys cycle shapes and zoom (1x\u201320x); hold to freeze the rotation\n\u00b7 Tilt to control the rotation speed"
   },
   {
+    "_id": "2133386911514226689",
+    "fid": "2133386911514226689",
+    "name": "5 Eyes - StickS3",
+    "description": "5 EYES for StickS3 (v0.3.0 BETA)\n*** BETA / WORK IN PROGRESS: expect bugs and changes. Feedback welcome. ***\n\nONE SYSTEM: StickS3 pods/handsets + Cardputer ADV base station. Flash 5 Eyes on every device.\n\n- Encrypted walkie-talkie, 16 channels. No router or internet needed.\n- Home alarm pod: alerts your group when it's moved, a door opens, motion is seen (PIR on Grove), the battery is low, or power is cut.\n- Panic button: hold A+B to alert everyone in your group.\n- Pod silent alert: warns you if an armed pod stops checking in.\n- Arm, disarm or find pods from the Cardputer ADV.\n\nStart: power on, and devices find each other automatically. All devices need the same version and Long range setting.\nControls: hold A talk | B channel | hold B menu | A+B panic",
+    "cover": "https://m5burner-cdn.m5stack.com/community/214232/2133386911514226689/2133620742959788034/cover/2134788274793385985.png",
+    "category": "sticks3",
+    "tags": [
+      "Network & Communication"
+    ],
+    "author": "Pressxtogo",
+    "github": "",
+    "download": 5,
+    "versions": [
+      {
+        "version": "v0.3.0",
+        "version_id": "2133620742959788034",
+        "published_at": "2026-12-21",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/214232/2133386911514226689/2133620742959788034/bin/2133620742959788035.bin",
+        "Fs": 8388608,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1305680,
+        "so": 6750208,
+        "ss": 1572864,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "sticks3",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1305680,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 1305680,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": "firmware",
+              "source_offset": 6750208,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 8425472,
+            "analyzed_at": "2026-12-21T08:38:59Z",
+            "etag": "\"5CEAF7082F6AAF373CA20E050F9A8FA5\"",
+            "last_modified": "Thu, 17 Dec 2026 17:50:00 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
     "_id": "1897200000000002488",
     "fid": "1897200000000002488",
     "name": "7 Games for M5StickC Plus2",
@@ -3003,7 +3081,7 @@
     ],
     "author": "ADdev",
     "github": "https://github.com/ADdevx/AD-Arcade-M5StickCPlus2",
-    "download": 313,
+    "download": 314,
     "versions": [
       {
         "version": "v1.7",
@@ -3593,7 +3671,7 @@
     ],
     "author": "ADdev",
     "github": "https://github.com/ADdevx/AD-Arcade-M5StickCPlus2",
-    "download": 313,
+    "download": 314,
     "versions": [
       {
         "version": "v1.7",
@@ -22480,7 +22558,7 @@
     ],
     "author": "geo_tp",
     "github": "https://github.com/geo-tp/ESP32-Bus-Pirate",
-    "download": 1837,
+    "download": 1838,
     "versions": [
       {
         "version": "1.3",
@@ -22707,6 +22785,63 @@
             "analyzed_at": "2026-12-17T13:35:30Z",
             "etag": "\"EF5269B590C43613763B9444CFA5CD03\"",
             "last_modified": "Thu, 11 Jun 2026 20:59:32 GMT"
+          }
+        }
+      },
+      {
+        "version": "1.9",
+        "version_id": "2134352526239764481",
+        "published_at": "2026-12-21",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/118666/1897200000000001800/2134352526239764481/bin/2134352526239764482.bin",
+        "Fs": 4191056,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 4125520,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "sticks3",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 4125520,
+            "partition_size": 4194304,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 4194304,
+              "source_offset": 65536,
+              "copy_size": 4125520,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 4063232,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-21T08:38:57Z",
+            "etag": "\"A7BCC164830D4AF04204BA870D267515\"",
+            "last_modified": "Sat, 19 Dec 2026 18:17:51 GMT"
           }
         }
       }
@@ -27281,7 +27416,7 @@
     ],
     "author": "sirnik",
     "github": "https://github.com/pr3y/Bruce/releases/tag/1.9.1",
-    "download": 972,
+    "download": 973,
     "versions": [
       {
         "version": "1.9.1",
@@ -47235,7 +47370,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/M5-Cardputer-ADV-GPS-map",
-    "download": 35,
+    "download": 36,
     "versions": [
       {
         "version": "v1.0.0",
@@ -47445,7 +47580,7 @@
     ],
     "author": "rzbailin",
     "github": "",
-    "download": 249,
+    "download": 250,
     "versions": [
       {
         "version": "V6.2",
@@ -47582,7 +47717,7 @@
     ],
     "author": "rzbailin",
     "github": "",
-    "download": 249,
+    "download": 250,
     "versions": [
       {
         "version": "V6.2",
@@ -66940,11 +67075,11 @@
         "published_at": "2026-12-21",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/233495/1897200000000002600/2134727729729933314/bin/2134727729729933315.bin",
         "Fs": 2763408,
+        "as": 2697872,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 2697872,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -81933,7 +82068,7 @@
     ],
     "author": "sekibi",
     "github": "",
-    "download": 921,
+    "download": 922,
     "versions": [
       {
         "version": "1.0.0",
@@ -84104,7 +84239,7 @@
     ],
     "author": "viniciushnf",
     "github": "https://github.com/viniciushnf/M5StickS3-GPS-GNSS-Monitor",
-    "download": 108,
+    "download": 109,
     "versions": [
       {
         "version": "1.0",
@@ -89061,6 +89196,63 @@
             "last_modified": "Fri, 18 Dec 2026 08:59:44 GMT"
           }
         }
+      },
+      {
+        "version": "v1.5.3",
+        "version_id": "2134680409139220481",
+        "published_at": "2026-12-21",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/465732/1897200000000000952/2134680409139220481/bin/2134680409139220482.bin",
+        "Fs": 1866944,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1801408,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1801408,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1801408,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 5111808,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-21T08:38:57Z",
+            "etag": "\"720CB0CB7B605831BF65A4EBF15643BC\"",
+            "last_modified": "Sun, 20 Dec 2026 16:00:45 GMT"
+          }
+        }
       }
     ],
     "esp": "s3"
@@ -89249,6 +89441,63 @@
             "analyzed_at": "2026-12-18T10:24:12Z",
             "etag": "\"E14764E33A9D22AF9F7CF213E2DB9B0C\"",
             "last_modified": "Fri, 18 Dec 2026 08:59:44 GMT"
+          }
+        }
+      },
+      {
+        "version": "v1.5.3",
+        "version_id": "2134680409139220481",
+        "published_at": "2026-12-21",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/465732/1897200000000000952/2134680409139220481/bin/2134680409139220482.bin",
+        "Fs": 1866944,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1801408,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1801408,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1801408,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 5111808,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-21T08:38:57Z",
+            "etag": "\"720CB0CB7B605831BF65A4EBF15643BC\"",
+            "last_modified": "Sun, 20 Dec 2026 16:00:45 GMT"
           }
         }
       }
@@ -89447,11 +89696,11 @@
         "published_at": "2026-12-21",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/465732/1897200000000000974/2134680504467361793/bin/2134680504467361794.bin",
         "Fs": 1822784,
+        "as": 1757248,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1757248,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -99913,7 +100162,7 @@
     ],
     "author": "fantola",
     "github": "https://github.com/kion85/k85OS/releases/tag/v9.0",
-    "download": 49,
+    "download": 50,
     "versions": [
       {
         "version": "9.0",
@@ -132764,7 +133013,7 @@
     ],
     "author": "higedaruma",
     "github": "https://maker-fighter.com/",
-    "download": 76,
+    "download": 77,
     "versions": [
       {
         "version": "0.9",
@@ -134984,7 +135233,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-Marble3D",
-    "download": 26,
+    "download": 27,
     "versions": [
       {
         "version": "v1.0.0",
@@ -173112,6 +173361,70 @@
     "esp": "32"
   },
   {
+    "_id": "2134318890878668802",
+    "fid": "2134318890878668802",
+    "name": "Pulse Clash \u00b7 Tab5 HD",
+    "description": "## Pulse Clash \u00b7 M5Stack Tab5 HD Edition\n\nA cozy maker tabletop collectible card battle game redesigned natively for **M5Stack Tab5 (5\" 1280\u00d7720 IPS, ESP32-P4)**, featuring ES8388 digital-pulse arcade SFX and plug-and-play **M5Stack NFC Unit** support on Grove Port A.\n\n### Features\n- **Native 1280\u00d7720 Widescreen Tabletop UI**: All 6 deployed board units and 8 hand cards visible side-by-side without scrolling, dedicated card inspector bar, right-hand HD StackChan rival with live expressions & speech bubbles, and ESP32-P4 hardware PPA 90\u00b0 rotation + triple-buffered MIPI-DSI scanout.\n- **Multi-Revision Tab5 Hardware Support**: Auto-detects Tab5 Rev1 (`ILI9881C + GT911 0x14/0x5D`), Rev2 (`ST7123 TDDI`), and Rev3 (`ST7121 TDDI`) displays & touch controllers with zero configuration.\n- **Native M5Stack NFC Unit Support (Port A Grove I2C)**: Hot-plug auto-detection for **M5Stack Unit NFC (U216, ST25R3916 @ 0x50)** and **Unit RFID2 / RFID (WS1850S / MFRC522 @ 0x28)**. Tap any blank NTAG215 card to register your name, open 5 starter packs (50 cards in Green/Blue/Purple/Red shells), build 12-card decks with live Mana Curve, and write & verify directly onto the card (plus NVS UID binding fallback for MIFARE cards).\n- **4-Way Touch Controls & Trilingual UI**: Swipe up, hold, double-tap, or tap-card + tap-table to play. Live \u4e2d\u6587 / English / \u65e5\u672c\u8a9e switching, optional 15s/30s turn timer, and fullscreen battle log.\n\n---\n\n## \u300a\u8109\u51b2\u5bf9\u51b3\u300bM5Stack Tab5 1280\u00d7720 \u5bbd\u5c4f\u9ad8\u6e05\u7248\n\n- **16:9 \u684c\u9762\u6218\u533a\u539f\u751f\u91cd\u6784**\uff1a\u573a\u4e0a 6 \u5355\u4f4d + \u5e95\u90e8 8 \u624b\u724c\u540c\u5c4f\u5b8c\u6574\u5c55\u5f00\uff0c\u53f3\u4fa7\u9ad8\u6e05 3D StackChan \u5bf9\u624b\u5b9e\u65f6\u8868\u60c5\u4e92\u52a8\u4e0e ES8388 \u8109\u51b2\u8857\u673a\u97f3\u6548\uff0c\u786c\u4ef6 PPA \u65cb\u8f6c + MIPI-DSI \u4e09\u7f13\u51b2\u6297\u95ea\u70c1\u8f93\u51fa\u3002\n- **\u5168\u6279\u6b21 Tab5 \u786c\u4ef6\u81ea\u52a8\u9002\u914d**\uff1a\u5f00\u673a\u81ea\u52a8\u8bc6\u522b `ILI9881C + GT911`\u3001`ST7123`\u3001`ST7121` \u7b49\u591a\u7248\u672c\u5c4f\u5e55\u4e0e\u89e6\u63a7\u82af\u7247\uff0c\u5f00\u7bb1\u5373\u7528\u3002\n- **\u539f\u751f\u652f\u6301 M5Stack \u81ea\u5bb6 NFC \u5355\u5143\uff08Port A \u70ed\u63d2\u62d4\u81ea\u52a8\u8bc6\u522b\uff09**\uff1a\u517c\u5bb9 M5Stack Unit NFC\uff08U216 / ST25R3916\uff09\u4e0e Unit RFID2\uff08WS1850S / MFRC522\uff09\uff0c\u652f\u6301 NTAG215 \u5b9e\u4f53\u5361\u8bfb\u5199\u6821\u9a8c\uff08\u5f00 5 \u5305\u9001 50 \u5f20\u7eff/\u84dd/\u7d2b/\u7ea2\u58f3\u5361\u724c\u3001\u5b9e\u65f6\u6cd5\u529b\u66f2\u7ebf\u6784\u7b51 12 \u5361\u724c\u7ec4\uff09\u53ca MIFARE \u5361\u7247 NVS UID \u7ed1\u5b9a\u3002\n- **\u5b8c\u6574\u4e09\u8bed\u5207\u6362**\uff1a\u652f\u6301\u4e0a\u6ed1 / \u957f\u6309 / \u53cc\u51fb / \u70b9\u9009\u56db\u5408\u4e00\u51fa\u724c\uff0c\u5185\u7f6e\u7b80\u4f53\u4e2d\u6587 / English / \u65e5\u672c\u8a9e\u300115s/30s \u56de\u5408\u5012\u8ba1\u65f6\u4e0e\u5168\u5c4f\u5386\u53f2\u6218\u62a5\u3002",
+    "cover": "https://m5burner-cdn.m5stack.com/community/6712/2134318890878668802/2134318890882863105/cover/2134318890882863107.png",
+    "category": "tab5",
+    "tags": [
+      "Games"
+    ],
+    "author": "zhuzhe",
+    "github": "",
+    "download": 1,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "version_id": "2134318890882863105",
+        "published_at": "2026-12-21",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/6712/2134318890878668802/2134318890882863105/bin/2134318890882863106.bin",
+        "Fs": 6666064,
+        "ao": 65536,
+        "as": 6600528,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "tab5",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 6600528,
+            "partition_size": 6600528,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6600528,
+              "source_offset": 65536,
+              "copy_size": 6600528,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "file_size",
+            "confidence": "partial",
+            "warnings": [
+              "No partition table found; manifest generated from file size and detected app offset."
+            ],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-21T08:38:57Z",
+            "etag": "\"39F7184B54EC521B25AECABBFBBE6CA9\"",
+            "last_modified": "Sat, 19 Dec 2026 16:04:12 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "p4"
+  },
+  {
     "_id": "1897200000000003154",
     "fid": "1897200000000003154",
     "name": "PulseOS for M5Stick S3",
@@ -189522,7 +189835,7 @@
     ],
     "author": "michael wxh",
     "github": "https://github.com/sipjjeo/cardputer-g850/releases/tag/v0.18",
-    "download": 22,
+    "download": 23,
     "versions": [
       {
         "version": "0.16",
@@ -189708,7 +190021,7 @@
     ],
     "author": "michael wxh",
     "github": "https://github.com/sipjjeo/cardputer-g850/releases/tag/v0.18",
-    "download": 22,
+    "download": 23,
     "versions": [
       {
         "version": "0.16",
@@ -203568,7 +203881,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 3822,
+    "download": 3823,
     "versions": [
       {
         "version": "v2.1.0",
@@ -213615,7 +213928,7 @@
     ],
     "author": "fcavalcantirj",
     "github": "https://github.com/fcavalcantirj/sticks3-tetris",
-    "download": 43,
+    "download": 44,
     "versions": [
       {
         "version": "1.2.0",
@@ -231856,7 +232169,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 42625,
+    "download": 42626,
     "versions": [
       {
         "version": "v2.0.3",
@@ -273098,7 +273411,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 724,
+    "download": 725,
     "versions": [
       {
         "version": "v2.3.5",
@@ -354463,7 +354776,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 952,
+    "download": 953,
     "versions": [
       {
         "version": "v2.4.0",
@@ -418135,7 +418448,7 @@
     ],
     "author": "Zeloksa",
     "github": "https://github.com/Zeloksa/Cardputer-ADV-CSI-Radar",
-    "download": 28517,
+    "download": 28518,
     "versions": [
       {
         "version": "1.43 (22.03.2026)",
@@ -443347,7 +443660,7 @@
     ],
     "author": "Lexiko",
     "github": "https://github.com/lexilexiko/0N3P0rK",
-    "download": 94,
+    "download": 95,
     "versions": [
       {
         "version": "V1.4r",
