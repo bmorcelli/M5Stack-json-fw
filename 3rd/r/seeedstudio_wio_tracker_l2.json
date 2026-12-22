@@ -2010,6 +2010,121 @@
         "category": "seeedstudio_wio_tracker_l2"
     },
     {
+        "name": "Phantom Meshtastic Pro",
+        "author": "LilyGo-TDeck-Plus",
+        "description": "Meshtastic MUI plus Phantom modules for the Seeed Wio Tracker L2 / L2 Pro: Weather, Wi-Fi Human, Thermal, PIR, TV Remote (IR transmit-only), ENV III, Spectrums, REM-POD, Radar/3D, RFID contents, themes, backgrounds, and sound. Supports hot-swapping Grove sensors with NOT CONNECTED status. Set your region (for example, US915) before transmitting.",
+        "cover": "https://raw.githubusercontent.com/LilyGo-TDeck-Plus/Phantom-Meshtastic-Pro/main/phantom-meshtastic-pro-cover-v4.png",
+        "github": "https://github.com/LilyGo-TDeck-Plus/Phantom-Meshtastic-Pro",
+        "fid": "CFWBPTHQXZCTI7DDUVADGZSEQJQMZEEO",
+        "versions": [
+            {
+                "version": "v2",
+                "published_at": "2026-12-20",
+                "file": "https://github.com/LilyGo-TDeck-Plus/Phantom-Meshtastic-Pro/releases/download/v2/phantom-meshtastic-pro-v2-app.bin",
+                "Fs": 4060208,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 3994672,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "seeedstudio-wio-tracker-l2",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 3994672,
+                        "partition_size": 6553600,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 6553600,
+                            "source_offset": 65536,
+                            "copy_size": 3994672,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 3538944,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-22T12:17:25Z",
+                        "etag": "\"0x8DF5E8B71CA7D7E\"",
+                        "last_modified": "Sun, 20 Dec 2026 11:21:51 GMT"
+                    }
+                }
+            },
+            {
+                "version": "v1",
+                "published_at": "2026-12-19",
+                "file": "https://github.com/LilyGo-TDeck-Plus/Phantom-Meshtastic-Pro/releases/download/v1/phantom-meshtastic-pro-v1-app.bin",
+                "Fs": 3994672,
+                "nb": true,
+                "ao": 0,
+                "as": 3994672,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "seeedstudio-wio-tracker-l2",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 3994672,
+                        "partition_size": 3994672,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 3994672,
+                            "source_offset": 0,
+                            "copy_size": 3994672,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-22T12:17:25Z",
+                        "etag": "\"0x8DF5E14E328DAEA\"",
+                        "last_modified": "Sat, 19 Dec 2026 21:13:11 GMT"
+                    }
+                }
+            }
+        ],
+        "category": "seeedstudio_wio_tracker_l2",
+        "esp": "s3"
+    },
+    {
         "name": "Scheff EchoLink",
         "author": "oumike",
         "description": "An EchoLink client for licensed amateur radio operators: browse stations, repeaters and conferences and talk with push-to-talk over Wi-Fi.",
