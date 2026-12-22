@@ -38,6 +38,7 @@ DEVICES = [
     {"target": "seeed-sensecap-indicator", "json": "seeedstudio-sensecap.json"},
     {"target": "thinknode_m9-tft", "json": "elecrow_thinknode_m9.json"},
     {"target": "heltec-v4-r8-tft", "json": "heltec_lora32_expansion_v2.json"},
+    {"target": "wio_tracker_l2-tft", "json": "seeedstudio_wio_tracker_l2.json"},
 ]
 
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")
