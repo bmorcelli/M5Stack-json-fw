@@ -29,6 +29,7 @@ def load_firmware_configs():
     - fid_prefix: Prefixo usado para gerar IDs únicos (FIDs)
     - pre_release: Autoriza pre-releases para serem adicionadas ao arquivo
     - only_pre_releases: Adiciona SOMENTE pre-releases (caso de beta firmwares)
+    - minimum_version: Ignora releases anteriores à versão informada
     - files_on_repo: Quando true, os binários dos devices NÃO são assets da
       release (não estão no tarball anexado a ela), e sim arquivos versionados
       dentro do próprio repositório. Nesse modo, os devices usam os campos
@@ -185,12 +186,32 @@ def _apply_auxiliary_links(version: dict, device: dict, release: dict) -> None:
             version[field] = link
 
 
-def _should_include_release(release: dict, allow_prerelease: bool, only_prerelease: bool) -> bool:
+def _version_tuple(tag: str):
+    """Extrai uma sequência numérica comparável de uma tag de versão."""
+    if not tag:
+        return None
+    match = re.match(r"^v?(\d+(?:\.\d+)*)", tag, re.IGNORECASE)
+    if not match:
+        return None
+    return tuple(int(part) for part in match.group(1).split("."))
+
+
+def _should_include_release(
+    release: dict,
+    allow_prerelease: bool,
+    only_prerelease: bool,
+    minimum_version: str = None,
+) -> bool:
     """Determina se uma release do GitHub deve ser incluída no JSON do firmware."""
     is_draft = release.get("draft", False)
     is_prerelease = release.get("prerelease", False)
 
     if is_draft:
+        return False
+
+    minimum = _version_tuple(minimum_version)
+    current = _version_tuple(release.get("tag_name", ""))
+    if minimum and current and current < minimum:
         return False
 
     if is_prerelease:
@@ -259,6 +280,7 @@ def _find_versions_on_repo(
     existing_versions: set,
     allow_prerelease: bool,
     only_prerelease: bool,
+    minimum_version: str = None,
 ) -> list:
     """Localiza versões de um device cujos binários vivem dentro do próprio
     repositório (files_on_repo=true), em vez de como assets de release.
@@ -283,7 +305,9 @@ def _find_versions_on_repo(
         if tag in existing_versions:
             break
 
-        if not _should_include_release(release, allow_prerelease, only_prerelease):
+        if not _should_include_release(
+            release, allow_prerelease, only_prerelease, minimum_version
+        ):
             continue
 
         asset_url = _build_on_repo_url(repo_owner, repo_name, tag, asset_path)
@@ -406,6 +430,7 @@ def atualizar_firmware(fw_config: dict):
     allow_prerelease = fw_config.get("pre_release", False)
     only_prerelease = fw_config.get("only_pre_releases", False)
     files_on_repo = fw_config.get("files_on_repo", False)
+    minimum_version = fw_config.get("minimum_version")
 
     print(f"\n{'=' * 60}")
     print(f"Processando {fw_config['name']}...")
@@ -448,11 +473,14 @@ def atualizar_firmware(fw_config: dict):
                 new_versions = _find_versions_on_repo(
                     device, repo_owner, repo_name, releases,
                     existing_versions, allow_prerelease, only_prerelease,
+                    minimum_version,
                 )
             else:
                 new_versions = []
                 for rel in releases:
-                    if not _should_include_release(rel, allow_prerelease, only_prerelease):
+                    if not _should_include_release(
+                        rel, allow_prerelease, only_prerelease, minimum_version
+                    ):
                         continue
 
                     tag = rel.get("tag_name")
