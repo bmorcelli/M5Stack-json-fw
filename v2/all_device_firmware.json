@@ -18359,7 +18359,7 @@
     "_id": "1897200000000000622",
     "fid": "1897200000000000622",
     "name": "Aura MSX",
-    "description": "Aura MSX \u2014 A fully working MSX1 emulator for the M5Stack Cardputer.\n\nAura is an MSX1 emulator written from scratch for the Cardputer. It runs real MSX software \u2014 games, BASIC programs, and tools \u2014 straight from the SD card, with a custom launcher to pick what to load.\n\n== TECHNICAL DETAILS ==\n\n- CPU: Z80 core by superzazu\n- Video: TMS9918A VDP emulation\n- Sound: AY-3-8910 PSG\n- BIOS: C-BIOS (free and open-source, no proprietary firmware required)\n- Custom launcher to browse ROMs and cassette images from the SD card\n\n== DATASETTE MODULE ==\n\nAura includes a working Kansas City Standard datasette emulator. It outputs FSK audio at 1200 baud through the Cardputer's headphone jack:\n\n- Save BASIC programs from the emulator as real .cas files\n- Load .cas files placed in the /cintas folder on the SD card\n- Connect the headphone output to a real MSX and transfer programs to original hardware\n\nThe timing was validated against cas2wav to make sure the audio is bit-accurate.\n\n== HARDWARE COMPATIBILITY ==\n\nRuns on both the original Cardputer and the Cardputer-ADV from a single binary. On the ADV, it automatically uses the TCA8418 keyboard and the ES8311 audio codec.\n\n== HOW TO USE ==\n\n1. Flash this firmware to your Cardputer\n2. Prepare a FAT32 microSD card (see SD setup in the forum post)\n3. Insert the card, power on, and the launcher takes over\n\n== DOCUMENTATION ==\n\nA full Spanish user manual is included, plus a printable trifold quick reference card.\n\n== LICENSE ==\n\nAura MSX is free and open-source. It uses C-BIOS, so there are no legal issues regarding proprietary MSX firmware. Built for the love of MSX, no commercial intent.\n\nFeedback and bug reports are welcome on the M5Stack community forum. More info: https://www.facebook.com/groups/959441780331958\n\n\u2014 Altaris Software",
+    "description": "Aura MSX \u2014 MSX1 emulator for the M5Stack Cardputer and Cardputer-ADV.\n\nIt runs MSX cartridge ROMs and BASIC programs from the microSD card, with an icon menu.\n\nNEW IN 1.1\n\n- Datasette sends ROM games (up to 32 KB) to a real MSX through its cassette input, and they start on their own. This replaces the .cas playback of version 1.0.\n- Games run at 60 frames per second with no sound gaps.\n- Sound closer to the real chip: digitized voices can be heard and false beeps are gone.\n- No more freeze after 20 minutes of play.\n- LED fixed on the Cardputer-ADV.\n- ESC and Enter keys fixed: Fn+ESC returns to the menu.\n\nLOAD A GAME INTO A REAL MSX (Cardputer-ADV only)\n\n1. Connect the headphone output to the EAR plug of the MSX cassette cable. MSX plugs are usually mono and short the output: use a 3.5 mm stereo-male to mono-female adapter.\n2. On the MSX type BLOAD\"CAS:\",R and press RETURN.\n3. In Aura open Datasette, choose the game and press Enter.\n\nThe MSX needs 64 KB of RAM. A 16 KB game takes about 3 minutes, a 32 KB game about 5 and a half.\n\nSD CARD (FAT32)\n\n- /msx/roms/ games (.ROM)\n- /msx/disks/ BASIC programs (.BAS)\n\nC-BIOS is built in. MSX BASIC needs an MSX1 BIOS at /msx/msx.rom. No games or commercial BIOS included.\n\nSource code and instructions (Spanish and English): https://github.com/altarismsx/AURA_MSX\n\nMore information: https://www.facebook.com/groups/959441780331958\n\n\u2014 Altaris Software",
     "cover": "https://m5burner-cdn.m5stack.com/cover/3265ee237c0213665fd046cac3cf67c9.jpeg",
     "category": "cardputer-adv",
     "tags": [
@@ -29282,7 +29282,7 @@
     ],
     "author": "Ghost Hunter",
     "github": "https://github.com/sunshinexk/Bruce-Cardputer-zh",
-    "download": 525,
+    "download": 526,
     "versions": [
       {
         "version": "1.17-zh",
@@ -29358,7 +29358,7 @@
     ],
     "author": "Ghost Hunter",
     "github": "https://github.com/sunshinexk/Bruce-Cardputer-zh",
-    "download": 525,
+    "download": 526,
     "versions": [
       {
         "version": "1.17-zh",
@@ -41013,7 +41013,7 @@
     ],
     "author": "zbruceli",
     "github": "https://github.com/zbruceli/meshcore_cardputer",
-    "download": 264,
+    "download": 265,
     "versions": [
       {
         "version": "V0.3.2",
@@ -60787,7 +60787,7 @@
     "_id": "1897200000000002658",
     "fid": "1897200000000002658",
     "name": "Chess",
-    "description": "\u30fbThe human side (white) makes the first move.\n\u30fbTouch the piece you want to move.\n\u30fbTouch the location you want to move it to.\n\u30fbYou can undo one move with the Undo function.\n\u30fbYou can replay the match after the game ends.\n\n\u30fb\u4eba\u9593\u5074\uff08\u767d\uff09\u304c\u5148\u624b\u3067\u3059\u3002\n\u30fb\u79fb\u52d5\u3057\u305f\u3044\u99d2\u3092\u30bf\u30c3\u30c1\u3057\u307e\u3059\u3002\n\u30fb\u79fb\u52d5\u3057\u305f\u3044\u5148\u306e\u5834\u6240\u3092\u30bf\u30c3\u30c1\u3057\u307e\u3059\u3002\n\u30fbUndo\u6a5f\u80fd\u3067\u4e00\u624b\u623b\u3059\u3053\u3068\u304c\u3067\u304d\u307e\u3059\u3002\n\u30fb\u30b2\u30fc\u30e0\u7d42\u4e86\u5f8c\u306b\u5bfe\u6226\u3092\u30ea\u30d7\u30ec\u30a4\u3067\u304d\u307e\u3059\u3002",
+    "description": "Description (English)\nTab5 Chess for M5Stack Tab5\nA chess game against the AI, made for the Tab5's big screen.\nYou play White and the AI plays Black. Tap one of your pieces\nand its legal moves are shown as dots (empty squares) and\nrings (captures), so you can play even if you are new to the\nrules of chess.\nFeatures:\nThree AI levels: Easy / Normal / Hard\nFull move rules: castling, en passant, promotion (choose\n  the piece by tapping its picture), checkmate and stalemate\n  detection\nFive board color themes (Terracotta / Olive / Teal / Plum /\n  Classic). Both light and dark squares use mid-tone colors,\n  so white and black pieces keep their outlines and look the\n  same size on either square. Your chosen theme is saved and\n  restored at the next boot.\nSide panel shows whose turn it is, captured pieces with the\n  material balance, and the move log. The log scrolls\n  automatically and can also be scrolled by tapping its upper\n  or lower half.\nThe last move's two squares are highlighted in amber, and a\n  king in check gets a reddish square.\nAI Hint (shows the AI's suggested move), Undo (takes back\n  your last move and the AI's reply), Sound on/off,\n  New Game\nReplay the finished game from the start\nNo SD card or Wi-Fi needed\nControls:\nTap your piece: select it (legal moves shown as dots/rings)\nTap a dotted/ringed square: move there\nTap the selected piece again: deselect\nOn promotion, tap the picture of the piece you want\nButtons are on the side panel (AI Hint / Level / Undo /\n  Sound / New Game / Theme)\nNote: Draw rules (the fifty-move rule, threefold repetition,\nand insufficient material) are not implemented. Checkmate and\nstalemate are detected.\n\nDescription\uff08\u65e5\u672c\u8a9e\uff09\nTab5 Chess for M5Stack Tab5\nTab5 \u306e\u5927\u304d\u306a\u753b\u9762\u3067\u904a\u3079\u308b\u3001AI \u5bfe\u6226\u30c1\u30a7\u30b9\u3067\u3059\u3002\n\u3042\u306a\u305f\u306f\u767d\u3001AI \u306f\u9ed2\u3067\u3059\u3002\u99d2\u3092\u30bf\u30c3\u30d7\u3059\u308b\u3068\u52d5\u3051\u308b\u30de\u30b9\u304c\n\u4e38\uff08\u7a7a\u304d\u30de\u30b9\uff09\u3068\u8f2a\uff08\u99d2\u3092\u53d6\u308c\u308b\u30de\u30b9\uff09\u3067\u8868\u793a\u3055\u308c\u308b\u306e\u3067\u3001\n\u30c1\u30a7\u30b9\u306e\u30eb\u30fc\u30eb\u306b\u8a73\u3057\u304f\u306a\u304f\u3066\u3082\u5bfe\u5c40\u3067\u304d\u307e\u3059\u3002\n\u30fbAI \u306e\u5f37\u3055\u306f Easy\uff0fNormal\uff0fHard \u306e3\u6bb5\u968e\n\u30fb\u6b63\u5f0f\u30eb\u30fc\u30eb\u5bfe\u5fdc\uff1a\u30ad\u30e3\u30b9\u30ea\u30f3\u30b0\u3001\u30a2\u30f3\u30d1\u30c3\u30b5\u30f3\u3001\n\u3000\u30d7\u30ed\u30e2\u30fc\u30b7\u30e7\u30f3\uff08\u99d2\u306e\u7d75\u3067\u9078\u3079\u307e\u3059\uff09\u3001\u30c1\u30a7\u30c3\u30af\u30e1\u30a4\u30c8\u3001\n\u3000\u30b9\u30c6\u30a4\u30eb\u30e1\u30a4\u30c8\u5224\u5b9a\n\u30fb\u76e4\u306e\u8272\u30c6\u30fc\u30de5\u7a2e\uff08Terracotta\uff0fOlive\uff0fTeal\uff0fPlum\uff0fClassic\uff09\u3002\n\u3000\u660e\u308b\u3044\u30de\u30b9\u3082\u6697\u3044\u30de\u30b9\u3082\u4e2d\u9593\u306e\u660e\u308b\u3055\u306a\u306e\u3067\u3001\u767d\u3044\u99d2\u3082\n\u3000\u9ed2\u3044\u99d2\u3082\u8f2a\u90ed\u304c\u80cc\u666f\u306b\u6eb6\u3051\u305a\u3001\u540c\u3058\u5927\u304d\u3055\u306b\u898b\u3048\u307e\u3059\u3002\n\u3000\u9078\u3093\u3060\u30c6\u30fc\u30de\u306f\u4fdd\u5b58\u3055\u308c\u3001\u6b21\u56de\u8d77\u52d5\u6642\u3082\u305d\u306e\u8272\u3067\u59cb\u307e\u308a\u307e\u3059\n\u30fb\u53f3\u30d1\u30cd\u30eb\u306b\u624b\u756a\u30fb\u53d6\u3063\u305f\u99d2\u3068\u99d2\u5f97\u30fb\u68cb\u8b5c\uff08Move Log\uff09\u3092\u8868\u793a\u3002\n\u3000\u68cb\u8b5c\u306f\u65b0\u3057\u3044\u624b\u3067\u81ea\u52d5\u30b9\u30af\u30ed\u30fc\u30eb\u3057\u3001\u4e0a\u4e0b\u30bf\u30c3\u30d7\u3067\u3082\n\u3000\u524d\u5f8c\u3092\u898b\u3089\u308c\u307e\u3059\n\u30fb\u76f4\u524d\u306e\u624b\u306e2\u30de\u30b9\u304c\u7425\u73c0\u8272\u306b\u5149\u308a\u3001\u30c1\u30a7\u30c3\u30af\u4e2d\u306e\u30ad\u30f3\u30b0\u306e\n\u3000\u30de\u30b9\u306b\u306f\u8d64\u307f\u304c\u4ed8\u304d\u307e\u3059\n\u30fbAI Hint\uff08AI \u306e\u304a\u3059\u3059\u3081\u624b\u3092\u8868\u793a\uff09\u3001Undo\uff08\u81ea\u5206\u3068AI\u306e1\u5f80\u5fa9\u5206\u3092\u623b\u3059\uff09\u3001\n\u3000Sound ON/OFF\u3001New Game\n\u30fb\u7d42\u5c40\u6642\u306f Replay \u3067\u5bfe\u5c40\u3092\u6700\u521d\u304b\u3089\u518d\u751f\u3067\u304d\u307e\u3059\n\u30fbSD \u30ab\u30fc\u30c9\u3084 Wi-Fi \u306f\u4e0d\u8981\u3067\u3059\n\u64cd\u4f5c:\n\u30fb\u81ea\u5206\u306e\u99d2\u3092\u30bf\u30c3\u30d7\uff1a\u9078\u629e\uff08\u52d5\u3051\u308b\u30de\u30b9\u304c\u4e38\uff0f\u8f2a\u3067\u8868\u793a\uff09\n\u30fb\u4e38\uff0f\u8f2a\u306e\u30de\u30b9\u3092\u30bf\u30c3\u30d7\uff1a\u305d\u3053\u3078\u79fb\u52d5\n\u30fb\u9078\u629e\u4e2d\u306e\u99d2\u3092\u3082\u3046\u4e00\u5ea6\u30bf\u30c3\u30d7\uff1a\u9078\u629e\u89e3\u9664\n\u30fb\u30d7\u30ed\u30e2\u30fc\u30b7\u30e7\u30f3\u6642\u306f\u3001\u306a\u308a\u305f\u3044\u99d2\u306e\u7d75\u3092\u30bf\u30c3\u30d7\n\u30fb\u30dc\u30bf\u30f3\u306f\u53f3\u30d1\u30cd\u30eb\u306b\u3042\u308a\u307e\u3059\uff08AI Hint\uff0fLevel\uff0fUndo\uff0f\n\u3000Sound\uff0fNew Game\uff0fTheme\uff09\n\u203b \u5f15\u304d\u5206\u3051\u30eb\u30fc\u30eb\uff0850\u624b\u30eb\u30fc\u30eb\u30013\u56de\u540c\u4e00\u5c40\u9762\u3001\u99d2\u4e0d\u8db3\u306b\u3088\u308b\n\u5f15\u304d\u5206\u3051\uff09\u306f\u672a\u5b9f\u88c5\u3067\u3059\u3002\u30c1\u30a7\u30c3\u30af\u30e1\u30a4\u30c8\u3068\u30b9\u30c6\u30a4\u30eb\u30e1\u30a4\u30c8\u306f\n\u5224\u5b9a\u3057\u307e\u3059\u3002",
     "cover": "https://m5burner-cdn.m5stack.com/community/14796/1897200000000002658/2134039609787191298/cover/2134039609787191300.png",
     "category": "tab5",
     "tags": [
@@ -60914,9 +60914,7 @@
         }
       }
     ],
-    "esp": "p4",
-    "description_en": "\u30fbThe human side (white) makes the first move.\n\u30fbTouch the piece you want to move.\n\u30fbTouch the location you want to move it to.\n\u30fbYou can undo one move with the Undo function.\n\u30fbYou can replay the match after the game ends.\n\n-The human side (white) takes the initiative.\n\u30fbTouch the piece you want to move.\n\u30fbTouch the location you want to move to.\n\u30fbYou can go back one step with the Undo function.\n- You can replay the battle after the game ends.",
-    "description_src": "\u30fbThe human side (white) makes the first move.\n\u30fbTouch the piece you want to move.\n\u30fbTouch the location you want to move it to.\n\u30fbYou can undo one move with the Undo function.\n\u30fbYou can replay the match after the game ends.\n\n\u30fb\u4eba\u9593\u5074\uff08\u767d\uff09\u304c\u5148\u624b\u3067\u3059\u3002\n\u30fb\u79fb\u52d5\u3057\u305f\u3044\u99d2\u3092\u30bf\u30c3\u30c1\u3057\u307e\u3059\u3002\n\u30fb\u79fb\u52d5\u3057\u305f\u3044\u5148\u306e\u5834\u6240\u3092\u30bf\u30c3\u30c1\u3057\u307e\u3059\u3002\n\u30fbUndo\u6a5f\u80fd\u3067\u4e00\u624b\u623b\u3059\u3053\u3068\u304c\u3067\u304d\u307e\u3059\u3002\n\u30fb\u30b2\u30fc\u30e0\u7d42\u4e86\u5f8c\u306b\u5bfe\u6226\u3092\u30ea\u30d7\u30ec\u30a4\u3067\u304d\u307e\u3059\u3002"
+    "esp": "p4"
   },
   {
     "_id": "1897200000000000935",
@@ -64901,7 +64899,7 @@
     "_id": "2132166317946826753",
     "fid": "2132166317946826753",
     "name": "CoreP4X NES",
-    "description": "A native 60 fps NES emulator for M5Stack CoreP4X (ESP32-P4NRW32X rev v3.2) paired with Faces1 / Faces2 / Faces3 Bottom and the Faces Gameboy controller, built on ESP-IDF v5.5, M5Unified / M5GFX, and Nofrendo.",
+    "description": "A native 60 fps NES emulator for M5Stack CoreP4X (ESP32-P4NRW32X rev v3.2) paired with Faces1 / Faces2 / Faces3 Bottom and the Faces Gameboy controller, built on ESP-IDF v5.5, M5Unified / M5GFX, and puNES",
     "cover": "https://m5burner-cdn.m5stack.com/community/2130578661136302082/2132166317946826753/2132166317946826754/cover/2132166317946826756.png",
     "category": "core-p4x",
     "tags": [
@@ -65100,7 +65098,7 @@
     ],
     "author": "New-Kringster",
     "github": "https://github.com/New-Kringster/CoreP4X-Demo",
-    "download": 27,
+    "download": 28,
     "versions": [
       {
         "version": "Left",
@@ -66680,7 +66678,7 @@
     ],
     "author": "dabidesu",
     "github": "https://github.com/dcarnicer/paperdiy-reader",
-    "download": 55,
+    "download": 56,
     "versions": [
       {
         "version": "2.0.0-1",
@@ -78319,7 +78317,7 @@
     "_id": "1897200000000000405:cardputer",
     "fid": "1897200000000000405",
     "name": "Evil-Cardputer (v1/v1.1/ADV)",
-    "description": "Advanced WiFi, Network and Bluetooth Attack plateform.\n80+ features. Check the Wiki for more informations. Compatible ADV !\nNow with CCTV Hacking toolkit with direct view on screen ! \nAlso Capturing and cracking NTLMv2 directly on the device !\n\u26a0\ufe0f the SD-Card-Folder files now need to be in a folder named evil at root of the sd card \u26a0\ufe0f \u2b07\ufe0fmore below\u2b07\ufe0f \nDiscord : https://discord.gg/Xfr23xAm\nGithub : https://github.com/7h30th3r0n3/Evil-M5Project/\nWiki : https://github.com/7h30th3r0n3/Evil-M5Project/wiki\nYouTube : https://www.youtube.com/@Evil-M5project\n\nUpdate your SD files on the github before running the project There is plenty of files !",
+    "description": "**The all-in-one offensive and defensive security firmware. WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. 117 modules. One device.**\n\nEvil-M5Project 2.0.0 is a full rewrite on a brand new modular foundation. One firmware, every board, every radio. Scan, capture, crack, spoof, sniff and own, from a tool that fits in your pocket.\n\n### \u26a1 What it does\n- **WiFi**: Evil Twin, Karma, captive portals, deauth/CSA, on-device WEP/WPA/WPA3 cracking, wardriving with offline maps\n- **Network**: MITM proxy, Responder + NTLMv2 capture & crack, SMB explorer, rogue DHCP, fast scanners\n- **BLE**: GATT explorer, spam, LED-B-GONE, BitChat mesh, skimmer detect\n- **NFC / RFID**: read, clone and emulate, Chameleon Ultra, amiibo, DESFire\n- **Sub-GHz & RF**: capture/replay, decoders, nRF24, LoRa mesh tooling\n- **USB / HID**: BadUSB, NTLM-over-USB, plus a full web + serial admin\n\n### \ud83d\udd25 New in 2.0.0\n- One modular codebase for **every device**, no more a separate fork per board\n- **5 GHz** on the C5 boards, and **full headless control over serial** (scriptable, AI-drivable)\n- Rebuilt UI, more free RAM, 19 device targets\n\n\u26a0\ufe0f SD files must sit in a folder named **evil** at the root of the card. Grab the latest SD-Card-File from GitHub first.\n\n**Flash in your browser:** https://7h30th3r0n3.github.io/Evil-Flasher/\nGithub: https://github.com/7h30th3r0n3/Evil-M5Project \u00b7 Wiki: https://github.com/7h30th3r0n3/Evil-M5Project/wiki \u00b7 Discord: https://discord.gg/Xfr23xAm\n\nAuthorized use only, on your own gear and networks.",
     "cover": "https://m5burner-cdn.m5stack.com/cover/c371d09241cc656ef72e7c45f3ce03f5.jpg",
     "category": "cardputer",
     "tags": [
@@ -78328,7 +78326,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78855,
+    "download": 78856,
     "versions": [
       {
         "version": "v1.5.2",
@@ -78693,7 +78691,7 @@
     "_id": "1897200000000000405:cardputer-adv",
     "fid": "1897200000000000405",
     "name": "Evil-Cardputer (v1/v1.1/ADV)",
-    "description": "Advanced WiFi, Network and Bluetooth Attack plateform.\n80+ features. Check the Wiki for more informations. Compatible ADV !\nNow with CCTV Hacking toolkit with direct view on screen ! \nAlso Capturing and cracking NTLMv2 directly on the device !\n\u26a0\ufe0f the SD-Card-Folder files now need to be in a folder named evil at root of the sd card \u26a0\ufe0f \u2b07\ufe0fmore below\u2b07\ufe0f \nDiscord : https://discord.gg/Xfr23xAm\nGithub : https://github.com/7h30th3r0n3/Evil-M5Project/\nWiki : https://github.com/7h30th3r0n3/Evil-M5Project/wiki\nYouTube : https://www.youtube.com/@Evil-M5project\n\nUpdate your SD files on the github before running the project There is plenty of files !",
+    "description": "**The all-in-one offensive and defensive security firmware. WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. 117 modules. One device.**\n\nEvil-M5Project 2.0.0 is a full rewrite on a brand new modular foundation. One firmware, every board, every radio. Scan, capture, crack, spoof, sniff and own, from a tool that fits in your pocket.\n\n### \u26a1 What it does\n- **WiFi**: Evil Twin, Karma, captive portals, deauth/CSA, on-device WEP/WPA/WPA3 cracking, wardriving with offline maps\n- **Network**: MITM proxy, Responder + NTLMv2 capture & crack, SMB explorer, rogue DHCP, fast scanners\n- **BLE**: GATT explorer, spam, LED-B-GONE, BitChat mesh, skimmer detect\n- **NFC / RFID**: read, clone and emulate, Chameleon Ultra, amiibo, DESFire\n- **Sub-GHz & RF**: capture/replay, decoders, nRF24, LoRa mesh tooling\n- **USB / HID**: BadUSB, NTLM-over-USB, plus a full web + serial admin\n\n### \ud83d\udd25 New in 2.0.0\n- One modular codebase for **every device**, no more a separate fork per board\n- **5 GHz** on the C5 boards, and **full headless control over serial** (scriptable, AI-drivable)\n- Rebuilt UI, more free RAM, 19 device targets\n\n\u26a0\ufe0f SD files must sit in a folder named **evil** at the root of the card. Grab the latest SD-Card-File from GitHub first.\n\n**Flash in your browser:** https://7h30th3r0n3.github.io/Evil-Flasher/\nGithub: https://github.com/7h30th3r0n3/Evil-M5Project \u00b7 Wiki: https://github.com/7h30th3r0n3/Evil-M5Project/wiki \u00b7 Discord: https://discord.gg/Xfr23xAm\n\nAuthorized use only, on your own gear and networks.",
     "cover": "https://m5burner-cdn.m5stack.com/cover/c371d09241cc656ef72e7c45f3ce03f5.jpg",
     "category": "cardputer-adv",
     "tags": [
@@ -78702,7 +78700,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78855,
+    "download": 78856,
     "versions": [
       {
         "version": "v1.5.2",
@@ -79257,7 +79255,7 @@
     "_id": "1897200000000003156",
     "fid": "1897200000000003156",
     "name": "Evil-Fire",
-    "description": "Evil-M5Project is an innovative tool developed for ethical testing and exploration of WiFi networks. It harnesses the power of the M5Fire device to scan, monitor, and interact with WiFi networks in a controlled environment. This project is designed for educational purposes, aiding in understanding network security and vulnerabilities. I recommend using arduino compilation to change passwords otherwise you will have default passwords ( default pass :7h30th3r0n3). You need to donwload SD files on github to place it on SDCard.\n\nFeatures:\n- WiFi Network Scanning: Identify and display nearby WiFi networks.\n- Network Cloning: Check information and replicate networks for in-depth analysis.\n- Captive Portal Management: Create and operate a captive portal to prompt users with a page upon connection.\n- Credential Handling: Capture and manage portal credentials.\n- Remote Web Server: Monitor the device remotely via a simple web interface that can provide credentials and upload portal that store file on SD card.\n- Sniffing probes: Sniff and store on SD near probes.\n- Karma Attack: Try a simple Karma Attack on a captured probe.\n- Automated Karma Attack: Try Karma Attack on near probe automatically.\n- Bluetooth Serial Control: You can control it with bluetooth.\n- Wardriving: Wardriving with Wigle format output on SD.\n- Beacon Spam: Generate mutliple SSIDs arround you.\n- Deauth detect: deauthentification and pwnagotchi detection",
+    "description": "**The all-in-one offensive and defensive security firmware. WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. 117 modules. One device.**\n\nEvil-M5Project 2.0.0 is a full rewrite on a brand new modular foundation. One firmware, every board, every radio. Scan, capture, crack, spoof, sniff and own, from a tool that fits in your pocket.\n\n### \u26a1 What it does\n- **WiFi**: Evil Twin, Karma, captive portals, deauth/CSA, on-device WEP/WPA/WPA3 cracking, wardriving with offline maps\n- **Network**: MITM proxy, Responder + NTLMv2 capture & crack, SMB explorer, rogue DHCP, fast scanners\n- **BLE**: GATT explorer, spam, LED-B-GONE, BitChat mesh, skimmer detect\n- **NFC / RFID**: read, clone and emulate, Chameleon Ultra, amiibo, DESFire\n- **Sub-GHz & RF**: capture/replay, decoders, nRF24, LoRa mesh tooling\n- **USB / HID**: BadUSB, NTLM-over-USB, plus a full web + serial admin\n\n### \ud83d\udd25 New in 2.0.0\n- One modular codebase for **every device**, no more a separate fork per board\n- **5 GHz** on the C5 boards, and **full headless control over serial** (scriptable, AI-drivable)\n- Rebuilt UI, more free RAM, 19 device targets\n\n\u26a0\ufe0f SD files must sit in a folder named **evil** at the root of the card. Grab the latest SD-Card-File from GitHub first.\n\n**Flash in your browser:** https://7h30th3r0n3.github.io/Evil-Flasher/\nGithub: https://github.com/7h30th3r0n3/Evil-M5Project \u00b7 Wiki: https://github.com/7h30th3r0n3/Evil-M5Project/wiki \u00b7 Discord: https://discord.gg/Xfr23xAm\n\nAuthorized use only, on your own gear and networks.",
     "cover": "https://m5burner-cdn.m5stack.com/cover/20f9cdf75870d9c364b1a80b4b2b515f.jpg",
     "category": "fire",
     "tags": [
@@ -79473,7 +79471,7 @@
     "_id": "1897200000000003477",
     "fid": "1897200000000003477",
     "name": "Evil-M5Core2",
-    "description": "Note : Fore core and fire check Evil-Fire/Core.\nEvil-M5Core2 is an innovative tool developed for ethical testing and exploration of WiFi networks. It harnesses the power of the M5Core2 device to scan, monitor, and interact with WiFi networks in a controlled environment. This project is designed for educational purposes, aiding in understanding network security and vulnerabilities. I recommend using arduino compilation to change passwords otherwise you will have default passwords ( default pass :7h30th3r0n3). You need to donwload SD files on github to place it on SDCard.\n\nFeatures:\n- WiFi Network Scanning: Identify and display nearby WiFi networks.\n- Network Cloning: Check information and replicate networks for in-depth analysis.\n- Captive Portal Management: Create and operate a captive portal to prompt users with a page upon connection.\n- Credential Handling: Capture and manage portal credentials.\n- Remote Web Server: Monitor the device remotely via a simple web interface that can provide credentials and upload portal that store file on SD card.\n- Sniffing probes: Sniff and store on SD near probes.\n- Karma Attack: Try a simple Karma Attack on a captured probe.\n- Automated Karma Attack: Try Karma Attack on near probe automatically.\n- Bluetooth Serial Control: You can control it with bluetooth.\n- Wardriving: Wardriving with Wigle format output on SD.\n- Beacon Spam: Generate mutliple SSIDs arround you.\n- Deauth detect: deauthentification and pwnagotchi detection",
+    "description": "**The all-in-one offensive and defensive security firmware. WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. 117 modules. One device.**\n\nEvil-M5Project 2.0.0 is a full rewrite on a brand new modular foundation. One firmware, every board, every radio. Scan, capture, crack, spoof, sniff and own, from a tool that fits in your pocket.\n\n### \u26a1 What it does\n- **WiFi**: Evil Twin, Karma, captive portals, deauth/CSA, on-device WEP/WPA/WPA3 cracking, wardriving with offline maps\n- **Network**: MITM proxy, Responder + NTLMv2 capture & crack, SMB explorer, rogue DHCP, fast scanners\n- **BLE**: GATT explorer, spam, LED-B-GONE, BitChat mesh, skimmer detect\n- **NFC / RFID**: read, clone and emulate, Chameleon Ultra, amiibo, DESFire\n- **Sub-GHz & RF**: capture/replay, decoders, nRF24, LoRa mesh tooling\n- **USB / HID**: BadUSB, NTLM-over-USB, plus a full web + serial admin\n\n### \ud83d\udd25 New in 2.0.0\n- One modular codebase for **every device**, no more a separate fork per board\n- **5 GHz** on the C5 boards, and **full headless control over serial** (scriptable, AI-drivable)\n- Rebuilt UI, more free RAM, 19 device targets\n\n\u26a0\ufe0f SD files must sit in a folder named **evil** at the root of the card. Grab the latest SD-Card-File from GitHub first.\n\n**Flash in your browser:** https://7h30th3r0n3.github.io/Evil-Flasher/\nGithub: https://github.com/7h30th3r0n3/Evil-M5Project \u00b7 Wiki: https://github.com/7h30th3r0n3/Evil-M5Project/wiki \u00b7 Discord: https://discord.gg/Xfr23xAm\n\nAuthorized use only, on your own gear and networks.",
     "cover": "https://m5burner-cdn.m5stack.com/cover/892ee1216d1233401a8545304d4fa03a.jpg",
     "category": "core2",
     "tags": [
@@ -79611,7 +79609,7 @@
     "_id": "1897200000000001223",
     "fid": "1897200000000001223",
     "name": "Evil-M5CoreS3",
-    "description": "Evil-M5Core3 is a portage of Evil-M5Core2 is an innovative tool developed for ethical testing and exploration of WiFi networks. It harnesses the power of the M5Core2 device to scan, monitor, and interact with WiFi networks in a controlled environment. This project is designed for educational purposes, aiding in understanding network security and vulnerabilities. !!!  I recommend using arduino compilation to change passwords otherwise you will have default passwords ( default pass :7h30th3r0n3). You need to donwload SD files on github to place it on SDCard. !!!",
+    "description": "**The all-in-one offensive and defensive security firmware. WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. 117 modules. One device.**\n\nEvil-M5Project 2.0.0 is a full rewrite on a brand new modular foundation. One firmware, every board, every radio. Scan, capture, crack, spoof, sniff and own, from a tool that fits in your pocket.\n\n### \u26a1 What it does\n- **WiFi**: Evil Twin, Karma, captive portals, deauth/CSA, on-device WEP/WPA/WPA3 cracking, wardriving with offline maps\n- **Network**: MITM proxy, Responder + NTLMv2 capture & crack, SMB explorer, rogue DHCP, fast scanners\n- **BLE**: GATT explorer, spam, LED-B-GONE, BitChat mesh, skimmer detect\n- **NFC / RFID**: read, clone and emulate, Chameleon Ultra, amiibo, DESFire\n- **Sub-GHz & RF**: capture/replay, decoders, nRF24, LoRa mesh tooling\n- **USB / HID**: BadUSB, NTLM-over-USB, plus a full web + serial admin\n\n### \ud83d\udd25 New in 2.0.0\n- One modular codebase for **every device**, no more a separate fork per board\n- **5 GHz** on the C5 boards, and **full headless control over serial** (scriptable, AI-drivable)\n- Rebuilt UI, more free RAM, 19 device targets\n\n\u26a0\ufe0f SD files must sit in a folder named **evil** at the root of the card. Grab the latest SD-Card-File from GitHub first.\n\n**Flash in your browser:** https://7h30th3r0n3.github.io/Evil-Flasher/\nGithub: https://github.com/7h30th3r0n3/Evil-M5Project \u00b7 Wiki: https://github.com/7h30th3r0n3/Evil-M5Project/wiki \u00b7 Discord: https://discord.gg/Xfr23xAm\n\nAuthorized use only, on your own gear and networks.",
     "cover": "https://m5burner-cdn.m5stack.com/cover/f76ffca4a02411e87621131ee7b75d60.jpg",
     "category": "cores3",
     "tags": [
@@ -79687,7 +79685,7 @@
     "_id": "2121871437058752513",
     "fid": "2121871437058752513",
     "name": "Evil-M5Tab5",
-    "description": "Advanced WiFi, Network and Bluetooth Attack plateform, now on the M5Stack Tab5 (ESP32-P4, 1280x720).\n80+ features, same as Evil-Cardputer. Check the Wiki for more informations.\nOne USB flash does both chips : on first boot the P4 reflashes the ESP32-C6 WiFi/BLE coprocessor by itself over SDIO. First boot takes about 30 seconds, do not unplug.\n\u26a0\ufe0f the SD-Card-Folder files need to be in a folder named evil at root of the sd card \u26a0\ufe0f \u2b07\ufe0fmore below\u2b07\ufe0f\nDiscord : https://discord.gg/Xfr23xAm\nGithub : https://github.com/7h30th3r0n3/Evil-M5Project/\nWiki : https://github.com/7h30th3r0n3/Evil-M5Project/wiki\nYouTube : https://www.youtube.com/@Evil-M5project\n\nUpdate your SD files on the github before running the project There is plenty of files !",
+    "description": "**The all-in-one offensive and defensive security firmware. WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. 117 modules. One device.**\n\nEvil-M5Project 2.0.0 is a full rewrite on a brand new modular foundation. One firmware, every board, every radio. Scan, capture, crack, spoof, sniff and own, from a tool that fits in your pocket.\n\n### \u26a1 What it does\n- **WiFi**: Evil Twin, Karma, captive portals, deauth/CSA, on-device WEP/WPA/WPA3 cracking, wardriving with offline maps\n- **Network**: MITM proxy, Responder + NTLMv2 capture & crack, SMB explorer, rogue DHCP, fast scanners\n- **BLE**: GATT explorer, spam, LED-B-GONE, BitChat mesh, skimmer detect\n- **NFC / RFID**: read, clone and emulate, Chameleon Ultra, amiibo, DESFire\n- **Sub-GHz & RF**: capture/replay, decoders, nRF24, LoRa mesh tooling\n- **USB / HID**: BadUSB, NTLM-over-USB, plus a full web + serial admin\n\n### \ud83d\udd25 New in 2.0.0\n- One modular codebase for **every device**, no more a separate fork per board\n- **5 GHz** on the C5 boards, and **full headless control over serial** (scriptable, AI-drivable)\n- Rebuilt UI, more free RAM, 19 device targets\n\n\u26a0\ufe0f SD files must sit in a folder named **evil** at the root of the card. Grab the latest SD-Card-File from GitHub first.\n\n**Flash in your browser:** https://7h30th3r0n3.github.io/Evil-Flasher/\nGithub: https://github.com/7h30th3r0n3/Evil-M5Project \u00b7 Wiki: https://github.com/7h30th3r0n3/Evil-M5Project/wiki \u00b7 Discord: https://discord.gg/Xfr23xAm\n\nAuthorized use only, on your own gear and networks.",
     "cover": "",
     "category": "tab5",
     "tags": [
@@ -79979,7 +79977,7 @@
     "_id": "1897200000000003284",
     "fid": "1897200000000003284",
     "name": "Evil-StickC",
-    "description": "Advanced WiFi, Network and Bluetooth Attack plateform.\n70+ features. Check the Wiki for more informations. Compatible ADV !\nCapturing and cracking NTLMv2 directly on the device !\nNo SD card needed ! \n\u2b07\ufe0fmore below\u2b07\ufe0f \nDiscord : https://discord.gg/Xfr23xAm\nGithub : https://github.com/7h30th3r0n3/Evil-M5Project/\nWiki : https://github.com/7h30th3r0n3/Evil-M5Project/wiki\nYouTube : https://www.youtube.com/@Evil-M5project\n\nUpdate your SD files on the github before running the project There is plenty of files !",
+    "description": "**The all-in-one offensive and defensive security firmware. WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. 117 modules. One device.**\n\nEvil-M5Project 2.0.0 is a full rewrite on a brand new modular foundation. One firmware, every board, every radio. Scan, capture, crack, spoof, sniff and own, from a tool that fits in your pocket.\n\n### \u26a1 What it does\n- **WiFi**: Evil Twin, Karma, captive portals, deauth/CSA, on-device WEP/WPA/WPA3 cracking, wardriving with offline maps\n- **Network**: MITM proxy, Responder + NTLMv2 capture & crack, SMB explorer, rogue DHCP, fast scanners\n- **BLE**: GATT explorer, spam, LED-B-GONE, BitChat mesh, skimmer detect\n- **NFC / RFID**: read, clone and emulate, Chameleon Ultra, amiibo, DESFire\n- **Sub-GHz & RF**: capture/replay, decoders, nRF24, LoRa mesh tooling\n- **USB / HID**: BadUSB, NTLM-over-USB, plus a full web + serial admin\n\n### \ud83d\udd25 New in 2.0.0\n- One modular codebase for **every device**, no more a separate fork per board\n- **5 GHz** on the C5 boards, and **full headless control over serial** (scriptable, AI-drivable)\n- Rebuilt UI, more free RAM, 19 device targets\n\n\u26a0\ufe0f SD files must sit in a folder named **evil** at the root of the card. Grab the latest SD-Card-File from GitHub first.\n\n**Flash in your browser:** https://7h30th3r0n3.github.io/Evil-Flasher/\nGithub: https://github.com/7h30th3r0n3/Evil-M5Project \u00b7 Wiki: https://github.com/7h30th3r0n3/Evil-M5Project/wiki \u00b7 Discord: https://discord.gg/Xfr23xAm\n\nAuthorized use only, on your own gear and networks.",
     "cover": "https://m5burner-cdn.m5stack.com/cover/61b2b0fe34a7f55ab834a7341a0de928.jpg",
     "category": "stickc",
     "tags": [
@@ -80117,7 +80115,7 @@
     "_id": "1897200000000001204",
     "fid": "1897200000000001204",
     "name": "Evil-StickC2",
-    "description": "Advanced WiFi, Network and Bluetooth Attack plateform.\n70+ features. Check the Wiki for more informations. Compatible ADV !\nCapturing and cracking NTLMv2 directly on the device !\nNo SD card needed ! \n\u2b07\ufe0fmore below\u2b07\ufe0f \nDiscord : https://discord.gg/Xfr23xAm\nGithub : https://github.com/7h30th3r0n3/Evil-M5Project/\nWiki : https://github.com/7h30th3r0n3/Evil-M5Project/wiki\nYouTube : https://www.youtube.com/@Evil-M5project",
+    "description": "**The all-in-one offensive and defensive security firmware. WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. 117 modules. One device.**\n\nEvil-M5Project 2.0.0 is a full rewrite on a brand new modular foundation. One firmware, every board, every radio. Scan, capture, crack, spoof, sniff and own, from a tool that fits in your pocket.\n\n### \u26a1 What it does\n- **WiFi**: Evil Twin, Karma, captive portals, deauth/CSA, on-device WEP/WPA/WPA3 cracking, wardriving with offline maps\n- **Network**: MITM proxy, Responder + NTLMv2 capture & crack, SMB explorer, rogue DHCP, fast scanners\n- **BLE**: GATT explorer, spam, LED-B-GONE, BitChat mesh, skimmer detect\n- **NFC / RFID**: read, clone and emulate, Chameleon Ultra, amiibo, DESFire\n- **Sub-GHz & RF**: capture/replay, decoders, nRF24, LoRa mesh tooling\n- **USB / HID**: BadUSB, NTLM-over-USB, plus a full web + serial admin\n\n### \ud83d\udd25 New in 2.0.0\n- One modular codebase for **every device**, no more a separate fork per board\n- **5 GHz** on the C5 boards, and **full headless control over serial** (scriptable, AI-drivable)\n- Rebuilt UI, more free RAM, 19 device targets\n\n\u26a0\ufe0f SD files must sit in a folder named **evil** at the root of the card. Grab the latest SD-Card-File from GitHub first.\n\n**Flash in your browser:** https://7h30th3r0n3.github.io/Evil-Flasher/\nGithub: https://github.com/7h30th3r0n3/Evil-M5Project \u00b7 Wiki: https://github.com/7h30th3r0n3/Evil-M5Project/wiki \u00b7 Discord: https://discord.gg/Xfr23xAm\n\nAuthorized use only, on your own gear and networks.",
     "cover": "https://m5burner-cdn.m5stack.com/cover/aa22333b743acafe62eae1779004da8d.jpg",
     "category": "stickc-plus2",
     "tags": [
@@ -80254,7 +80252,7 @@
     "_id": "1897200000000003468",
     "fid": "1897200000000003468",
     "name": "Evil-StickS3",
-    "description": "Advanced WiFi, Network and Bluetooth Attack plateform.\n70+ features. Check the Wiki for more informations. Compatible ADV !\nCapturing and cracking NTLMv2 directly on the device !\nNo SD card needed ! \n\u2b07\ufe0fmore below\u2b07\ufe0f \nDiscord : https://discord.gg/Xfr23xAm\nGithub : https://github.com/7h30th3r0n3/Evil-M5Project/\nWiki : https://github.com/7h30th3r0n3/Evil-M5Project/wiki\nYouTube : https://www.youtube.com/@Evil-M5project",
+    "description": "**The all-in-one offensive and defensive security firmware. WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. 117 modules. One device.**\n\nEvil-M5Project 2.0.0 is a full rewrite on a brand new modular foundation. One firmware, every board, every radio. Scan, capture, crack, spoof, sniff and own, from a tool that fits in your pocket.\n\n### \u26a1 What it does\n- **WiFi**: Evil Twin, Karma, captive portals, deauth/CSA, on-device WEP/WPA/WPA3 cracking, wardriving with offline maps\n- **Network**: MITM proxy, Responder + NTLMv2 capture & crack, SMB explorer, rogue DHCP, fast scanners\n- **BLE**: GATT explorer, spam, LED-B-GONE, BitChat mesh, skimmer detect\n- **NFC / RFID**: read, clone and emulate, Chameleon Ultra, amiibo, DESFire\n- **Sub-GHz & RF**: capture/replay, decoders, nRF24, LoRa mesh tooling\n- **USB / HID**: BadUSB, NTLM-over-USB, plus a full web + serial admin\n\n### \ud83d\udd25 New in 2.0.0\n- One modular codebase for **every device**, no more a separate fork per board\n- **5 GHz** on the C5 boards, and **full headless control over serial** (scriptable, AI-drivable)\n- Rebuilt UI, more free RAM, 19 device targets\n\n\u26a0\ufe0f SD files must sit in a folder named **evil** at the root of the card. Grab the latest SD-Card-File from GitHub first.\n\n**Flash in your browser:** https://7h30th3r0n3.github.io/Evil-Flasher/\nGithub: https://github.com/7h30th3r0n3/Evil-M5Project \u00b7 Wiki: https://github.com/7h30th3r0n3/Evil-M5Project/wiki \u00b7 Discord: https://discord.gg/Xfr23xAm\n\nAuthorized use only, on your own gear and networks.",
     "cover": "https://m5burner-cdn.m5stack.com/cover/d3d110025f1f7438b5c7604db4591c1e.jpg",
     "category": "sticks3",
     "tags": [
@@ -82006,7 +82004,7 @@
     ],
     "author": "DrDavid",
     "github": "",
-    "download": 12,
+    "download": 13,
     "versions": [
       {
         "version": "v1.0.0",
@@ -82633,7 +82631,7 @@
     ],
     "author": "\u8428\u8428\u5f88\u51f6.",
     "github": "",
-    "download": 84,
+    "download": 85,
     "versions": [
       {
         "version": "0.75",
@@ -83131,7 +83129,7 @@
     ],
     "author": "\u8428\u8428\u5f88\u51f6.",
     "github": "",
-    "download": 84,
+    "download": 85,
     "versions": [
       {
         "version": "0.75",
@@ -83618,11 +83616,11 @@
         "published_at": "2026-12-23",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2108123077749796865/2130232245486518273/2135311827963908098/bin/2135311827963908099.bin",
         "Fs": 3013120,
+        "as": 2947584,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 2947584,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -85975,7 +85973,7 @@
     "_id": "2134544967588810754",
     "fid": "2134544967588810754",
     "name": "Fritillo \u2014 Dice Roller & Liar\u2019s Dice",
-    "description": "**Everyone\u2019s an angel until someone counts the fives.**\n\nTurn your StickS3 into a free, offline dice roller for family game night. Shake to hear the dice tumble, then stop to watch them settle on green felt. Hold A to rearm. Tilt toward a die and tap A to keep it for the next roll.\n\nHold B, say \u201ctwo dee twenty\u201d or \u201cfireball,\u201d then release. Choose from D4, D6, D8, D10, D12, D20 and D100.\n\n**Two StickS3s? Play Liar\u2019s Dice.** Install this version on both. Say \u201cPair up\u201d on each, bump the cases together twice and confirm matching codes with A. Say \u201cLiar\u2019s Dice\u201d on one. Roll in secret, say \u201cthree fours\u201d and press A to send. Your opponent checks the wording, then raises or calls your bluff.\n\nStickS3 only. Back up first. Installation replaces existing firmware and settings. No phone or Wi-Fi needed to play.",
+    "description": "<p><strong>Everyone\u2019s an angel until someone counts the fives.</strong></p>\n<p>Free offline dice for family game night. Shake to roll. Stop to let the dice settle.</p>\n<p><strong>Blue A (front)</strong></p>\n<ul>\n<li>Tap to roll when you see F.</li>\n<li>Tilt to select a die. Tap to lock or unlock it.</li>\n<li>Hold for 0.6 seconds, then release to rearm. Tap or shake to reroll unlocked dice.</li>\n</ul>\n<p><strong>Charcoal B (side)</strong></p>\n<ul>\n<li>Hold until LISTENING, say \u201ctwo dee twenty,\u201d then release.</li>\n<li>In free roll, tap for one or two D6s. Double-tap to toggle sound.</li>\n<li>Hold B and immediately tap A to switch colors.</li>\n</ul>\n<p><a href=\"https://github.com/Doncuppjr/Fritillo/blob/main/docs/voice.md\">All 142 voice commands</a></p>\n<p><strong>Liar\u2019s Dice for two</strong></p>\n<p>Install the same release on both. Say \u201cPair up\u201d and tap A on each. Bump twice and confirm matching codes with A. Say \u201cLiar\u2019s Dice\u201d and tap A. Roll in secret. Say \u201cthree fours\u201d and tap A to send. Tap A to accept the wording or B for a retry.</p>\n<p>StickS3 only. Back up first. Installation replaces firmware and settings.</p>",
     "cover": "https://m5burner-cdn.m5stack.com/community/2134544332382441473/2134544967588810754/2134544967593005057/cover/2134544967593005059.png",
     "category": "sticks3",
     "tags": [
@@ -89292,7 +89290,7 @@
     ],
     "author": "geo_tp",
     "github": "https://github.com/geo-tp/Cardputer-Game-Station-Emulators",
-    "download": 15867,
+    "download": 15868,
     "versions": [
       {
         "version": "0.1",
@@ -90501,7 +90499,7 @@
     ],
     "author": "MrPaul",
     "github": "https://github.com/Mr-PauI/Gameboy-Enhanced-Firmware-m5stack-cardputer-",
-    "download": 23025,
+    "download": 23026,
     "versions": [
       {
         "version": "0.79.68",
@@ -90806,7 +90804,7 @@
     ],
     "author": "MrPaul",
     "github": "https://github.com/Mr-PauI/Gameboy-Enhanced-Firmware-m5stack-cardputer-",
-    "download": 23025,
+    "download": 23026,
     "versions": [
       {
         "version": "0.79.68",
@@ -91900,8 +91898,8 @@
   {
     "_id": "1897200000000000952:cardputer",
     "fid": "1897200000000000952",
-    "name": "GhostBLE_Cardputer",
-    "description": "GhostBLE is a BLE privacy scanner for the M5Stack Cardputer + ADV. It detects nearby devices, inspects GATT services, and provides a fast, lightweight interface for exploring Bluetooth Low Energy environments.\n\nFeature: Xiao Biscuit, Meta Glasses / Drone>250g / Flipper / Cathack / LightBlueApp / Tesla / Skimmer detection, Wardrive (LoRa, Grove), GATT devices (HR/Battery), Research mode, SD-Card Logs ....\n\nScanner web ui for phone browser (hard for StampS3 insufficient CPU power)\n\nLong press BtnG0 (2s)    Toggle BLE scanning on/off\nFN\t                                  Toggle WiFi AP and web server\nTab\t                                  Toggle wardriving mode\nDel\t                                  Switch GPS source (Grove / LoRa)\nF                                         BLE device finder\nI                                          Image/Screenshot\nM                                        Main Menu\nP                                         Pointer in log file\nR                                         Research Mode\nS                                         SCAN Mode",
+    "name": "GhostBLE Cardputer + Adv",
+    "description": "GhostBLE is a BLE privacy scanner for the M5Stack Cardputer + ADV. It detects nearby devices, inspects GATT services, and provides a fast, lightweight interface for exploring Bluetooth Low Energy environments.\n\nFeature: Xiao Biscuit, Meta Glasses / Drone>250g / Flipper / Cathack / LightBlueApp / Tesla / Skimmer detection, Wardrive (LoRa, Grove), GATT devices (HR/Battery), Research mode, SD-Card Logs ....\n\nLong press BtnG0 (2s)    Toggle BLE scanning on/off\nTab\t                                   Toggle wardriving mode\nDel\t                                   Switch GPS source (Grove / LoRa)\nF                                         BLE device finder\nI                                          Image/Screenshot\nM                                        Main Menu\nP                                         Pointer in log file\nR                                         Research Mode\nS                                         SCAN Mode",
     "cover": "https://m5burner-cdn.m5stack.com/cover/0ea0b56641c06fd1e202bc33a33c753f.png",
     "category": "cardputer",
     "tags": [
@@ -92147,8 +92145,8 @@
   {
     "_id": "1897200000000000952:cardputer-adv",
     "fid": "1897200000000000952",
-    "name": "GhostBLE_Cardputer",
-    "description": "GhostBLE is a BLE privacy scanner for the M5Stack Cardputer + ADV. It detects nearby devices, inspects GATT services, and provides a fast, lightweight interface for exploring Bluetooth Low Energy environments.\n\nFeature: Xiao Biscuit, Meta Glasses / Drone>250g / Flipper / Cathack / LightBlueApp / Tesla / Skimmer detection, Wardrive (LoRa, Grove), GATT devices (HR/Battery), Research mode, SD-Card Logs ....\n\nScanner web ui for phone browser (hard for StampS3 insufficient CPU power)\n\nLong press BtnG0 (2s)    Toggle BLE scanning on/off\nFN\t                                  Toggle WiFi AP and web server\nTab\t                                  Toggle wardriving mode\nDel\t                                  Switch GPS source (Grove / LoRa)\nF                                         BLE device finder\nI                                          Image/Screenshot\nM                                        Main Menu\nP                                         Pointer in log file\nR                                         Research Mode\nS                                         SCAN Mode",
+    "name": "GhostBLE Cardputer + Adv",
+    "description": "GhostBLE is a BLE privacy scanner for the M5Stack Cardputer + ADV. It detects nearby devices, inspects GATT services, and provides a fast, lightweight interface for exploring Bluetooth Low Energy environments.\n\nFeature: Xiao Biscuit, Meta Glasses / Drone>250g / Flipper / Cathack / LightBlueApp / Tesla / Skimmer detection, Wardrive (LoRa, Grove), GATT devices (HR/Battery), Research mode, SD-Card Logs ....\n\nLong press BtnG0 (2s)    Toggle BLE scanning on/off\nTab\t                                   Toggle wardriving mode\nDel\t                                   Switch GPS source (Grove / LoRa)\nF                                         BLE device finder\nI                                          Image/Screenshot\nM                                        Main Menu\nP                                         Pointer in log file\nR                                         Research Mode\nS                                         SCAN Mode",
     "cover": "https://m5burner-cdn.m5stack.com/cover/0ea0b56641c06fd1e202bc33a33c753f.png",
     "category": "cardputer-adv",
     "tags": [
@@ -92394,8 +92392,8 @@
   {
     "_id": "1897200000000000974",
     "fid": "1897200000000000974",
-    "name": "GhostBLE_StickS3",
-    "description": "GhostBLE is a BLE privacy scanner for the M5Stack Cardputer + ADV. It detects nearby devices, inspects GATT services, and provides a fast, lightweight interface for exploring Bluetooth Low Energy environments.\n\nFeature: Xiao Biscuit, Meta Glasses / Drone>250g / Flipper / Cathack / LightBlueApp / Tesla detection, Wardrive (LoRa, Grove), GATT devices (HR/Battery), Research mode, SD-Card Logs ....\n\nScanner web ui for phone browser \n\nBtnA short press          Navigate down in Main Menu\nBtnA long press (3s)   Toggle BLE scanning on/off\nBtnB short press          Select / toggle item in Main Menu\nBtnB long press (3s)   Open / close Main Menu",
+    "name": "GhostBLE StickS3",
+    "description": "GhostBLE is a BLE privacy scanner for the M5Stack Stick S3. It detects nearby devices, inspects GATT services, and provides a fast, lightweight interface for exploring Bluetooth Low Energy environments.\n\nFeature: Xiao Biscuit, Meta Glasses / Drone>250g / Flipper / Cathack / LightBlueApp / Tesla detection, Wardrive (LoRa, Grove), GATT devices (HR/Battery), Research mode, SD-Card Logs ....\n\nBtnA short press          Navigate down in Main Menu\nBtnA long press (3s)   Toggle BLE scanning on/off\nBtnB short press          Select / toggle item in Main Menu\nBtnB long press (3s)   Open / close Main Menu",
     "cover": "https://m5burner-cdn.m5stack.com/cover/4e80b0ed96fa0b71e6171ed88436e132.png",
     "category": "sticks3",
     "tags": [
@@ -103440,7 +103438,7 @@
     ],
     "author": "linclip",
     "github": "https://github.com/linclip/chain-dualkey-kagiya",
-    "download": 2,
+    "download": 3,
     "versions": [
       {
         "version": "0.17.0",
@@ -103707,7 +103705,7 @@
     "_id": "2131180859222294529",
     "fid": "2131180859222294529",
     "name": "Kamerton",
-    "description": "**Kamerton: \u043a\u0430\u0440\u043c\u0430\u043d\u043d\u044b\u0439 \u0434\u0438\u0430\u0433\u043d\u043e\u0441\u0442 \u0434\u043b\u044f \u0441\u0443\u0434\u043e\u0432\u044b\u0445 \u043c\u0435\u0445\u0430\u043d\u0438\u043a\u043e\u0432.**\n\n\u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u0430\u044f \u043f\u0440\u043e\u0448\u0438\u0432\u043a\u0430 \u0434\u043b\u044f M5StickS3. \u0421\u0442\u0438\u043a \u0444\u0438\u043a\u0441\u0438\u0440\u0443\u0435\u0442\u0441\u044f \u043d\u0430 \u043a\u043e\u0440\u043f\u0443\u0441\u0435 \u043f\u043e\u0434\u0448\u0438\u043f\u043d\u0438\u043a\u0430 \u0438 \u0438\u0437\u043c\u0435\u0440\u044f\u0435\u0442 \u0432\u0438\u0431\u0440\u0430\u0446\u0438\u044e \u043d\u0430\u0441\u043e\u0441\u0430 \u0438 \u043e\u0431\u043e\u0440\u0443\u0434\u043e\u0432\u0430\u043d\u0438\u044f: \u0441\u043a\u043e\u0440\u043e\u0441\u0442\u044c (\u043c\u043c/\u0441) \u0441 \u0437\u043e\u043d\u0430\u043c\u0438 ISO 10816-3, \u0441\u043f\u0435\u043a\u0442\u0440, \u0442\u0440\u0438 \u043e\u0441\u0438, \u043e\u0431\u043e\u0440\u043e\u0442\u043e\u043c\u0435\u0440 \u043f\u043e \u0418\u041a-\u043c\u0435\u0442\u043a\u0435 \u043d\u0430 \u0432\u0430\u043b\u0443, \u0437\u0432\u0443\u043a\u043e\u043c\u0435\u0440 (\u0434\u0411(\u0410), \u043a\u0430\u0432\u0438\u0442\u0430\u0446\u0438\u044f, \u043f\u043e\u0434\u0448\u0438\u043f\u043d\u0438\u043a\u0438). \u0413\u0440\u0430\u0444\u0438\u043a\u0438 \u043e\u0442\u043a\u0440\u044b\u0432\u0430\u044e\u0442\u0441\u044f \u0432 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0435 \u0442\u0435\u043b\u0435\u0444\u043e\u043d\u0430, \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u043d\u0435 \u043d\u0443\u0436\u043d\u043e.\n\n\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430: \u0447\u0435\u0440\u0435\u0437 \u0431\u0440\u0430\u0443\u0437\u0435\u0440 (Chrome \u0438\u043b\u0438 Edge, USB) \u0438\u043b\u0438 \u0447\u0435\u0440\u0435\u0437 M5Launcher.\n\u0421\u0430\u0439\u0442 \u0438 \u0438\u043d\u0441\u0442\u0440\u0443\u043a\u0446\u0438\u044f: https://chemobook.github.io/Kamerton/\n\u0418\u0441\u0445\u043e\u0434\u043d\u044b\u0439 \u043a\u043e\u0434 (MIT): https://github.com/chemobook/Kamerton\n\n\u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u043e, \u043a\u0430\u043a \u043f\u043e\u0434\u0430\u0440\u043e\u043a \u0441\u0443\u0434\u043e\u0432\u044b\u043c \u043c\u0435\u0445\u0430\u043d\u0438\u043a\u0430\u043c. \u0417\u0430\u043c\u0435\u0440\u044b \u043f\u043e ISO 10816 \u043d\u0435 \u0437\u0430\u043c\u0435\u043d\u044f\u044e\u0442 \u043f\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u0439 \u043f\u0440\u0438\u0431\u043e\u0440: \u0441\u0432\u0435\u0440\u043a\u0430 \u0441 \u043f\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u043c \u043f\u0440\u0438\u0431\u043e\u0440\u043e\u043c \u0435\u0449\u0451 \u043d\u0435 \u043f\u0440\u043e\u0432\u0435\u0434\u0435\u043d\u0430 (\u0441\u043c. Known issues \u0432 \u0440\u0435\u043f\u043e\u0437\u0438\u0442\u043e\u0440\u0438\u0438).\n\n---\n\n**Kamerton: a pocket diagnostic tool for marine engineers.**\n\nFree firmware for the M5StickS3. The stick is fixed to a bearing housing and measures pump and machinery vibration: velocity RMS (mm/s) with ISO 10816-3 zones, spectrum, three axes, a tachometer with an IR mark on the shaft, and a sound meter (dB(A), cavitation and bearing bars). Charts open in a phone browser; no app is needed.\n\nInstall from the browser (Chrome or Edge over USB) or through M5Launcher.\nSite and guide: https://chemobook.github.io/Kamerton/\nSource code (MIT): https://github.com/chemobook/Kamerton\n\nFree, as a gift to marine engineers. The readings follow ISO 10816 but are not a substitute for a calibrated instrument; a check against one is not yet done (see Known issues in the repository).\n\nDevice: M5StickS3.",
+    "description": "Kamerton \u2014 Marine Machinery Diagnostics with M5StickS3\n\nFree firmware for measuring vibration, rotational speed and noise levels of marine machinery.\n\n\u2022 Vibration velocity (RMS, mm/s), ISO 10816-3 severity assessment and three-axis spectral analysis.\n\u2022 Non-contact RPM measurement using an IR mark.\n\u2022 Sound level measurement in dB(A), detection of cavitation and bearing wear indicators.\n\u2022 Ship roll and hull vibration measurement.\n\nBrowser-based monitoring over Wi-Fi. No additional software required. Measurement reports can be sent to a Telegram bot for AI-assisted machinery diagnostics.\n\nInstallation via USB (Chrome, Edge) or M5Launcher. Updates over Wi-Fi.\n\nLimitations. Measurements have not been verified against a calibrated vibration meter. Results are indicative only.\n\nInstallation and documentation:\nhttps://chemobook.github.io/Kamerton/\n\nSource code (MIT):\nhttps://github.com/chemobook/Kamerton\n\nDevice: M5StickS3",
     "cover": "https://m5burner-cdn.m5stack.com/community/2131180262611910658/2131180859222294529/2134981628386775041/cover/2134981628386775043.png",
     "category": "sticks3",
     "tags": [
@@ -103909,9 +103907,7 @@
         }
       }
     ],
-    "esp": "s3",
-    "description_en": "**Kamerton: pocket diagnostic tool for ship mechanics.**\n\nFree firmware for M5StickS3. The stick is fixed on the bearing housing and measures the vibration of the pump and equipment: speed (mm/s) with zones ISO 10816-3, spectrum, three axes, revolution meter using an IR mark on the shaft, sound meter (dB(A), cavitation, bearings). Charts open in your phone's browser; no app is needed.\n\nInstallation: via browser (Chrome or Edge, USB) or via M5Launcher.\nSite and instruction: https://chemobook.github.io/Kamerton/\nSource code (MIT): https://github.com/chemobook/Kamerton\n\nFree, as a gift to ship mechanics. Measurements according to ISO 10816 do not replace a verified instrument: verification with a verified instrument has not yet been carried out (see Known issues in the repository).\n\n---\n\n**Kamerton: a pocket diagnostic tool for marine engineers.**\nFree firmware for the M5StickS3. The stick is fixed to a bearing housing and measures pump and machinery vibration: velocity RMS (mm/s) with ISO 10816-3 zones, spectrum, three axes, a tachometer with an IR mark on the shaft, and a sound meter (dB(A), cavitation and bearing bars). Charts open in a phone browser; no app is needed.\n\nInstall from the browser (Chrome or Edge over USB) or through M5Launcher.\nSite and guide: https://chemobook.github.io/Kamerton/\nSource code (MIT): https://github.com/chemobook/Kamerton\n\nFree, as a gift to marine engineers. The readings follow ISO 10816 but are not a substitute for a calibrated instrument; a check against one is not yet done (see Known issues in the repository).\n\nDevice: M5StickS3.",
-    "description_src": "**Kamerton: \u043a\u0430\u0440\u043c\u0430\u043d\u043d\u044b\u0439 \u0434\u0438\u0430\u0433\u043d\u043e\u0441\u0442 \u0434\u043b\u044f \u0441\u0443\u0434\u043e\u0432\u044b\u0445 \u043c\u0435\u0445\u0430\u043d\u0438\u043a\u043e\u0432.**\n\n\u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u0430\u044f \u043f\u0440\u043e\u0448\u0438\u0432\u043a\u0430 \u0434\u043b\u044f M5StickS3. \u0421\u0442\u0438\u043a \u0444\u0438\u043a\u0441\u0438\u0440\u0443\u0435\u0442\u0441\u044f \u043d\u0430 \u043a\u043e\u0440\u043f\u0443\u0441\u0435 \u043f\u043e\u0434\u0448\u0438\u043f\u043d\u0438\u043a\u0430 \u0438 \u0438\u0437\u043c\u0435\u0440\u044f\u0435\u0442 \u0432\u0438\u0431\u0440\u0430\u0446\u0438\u044e \u043d\u0430\u0441\u043e\u0441\u0430 \u0438 \u043e\u0431\u043e\u0440\u0443\u0434\u043e\u0432\u0430\u043d\u0438\u044f: \u0441\u043a\u043e\u0440\u043e\u0441\u0442\u044c (\u043c\u043c/\u0441) \u0441 \u0437\u043e\u043d\u0430\u043c\u0438 ISO 10816-3, \u0441\u043f\u0435\u043a\u0442\u0440, \u0442\u0440\u0438 \u043e\u0441\u0438, \u043e\u0431\u043e\u0440\u043e\u0442\u043e\u043c\u0435\u0440 \u043f\u043e \u0418\u041a-\u043c\u0435\u0442\u043a\u0435 \u043d\u0430 \u0432\u0430\u043b\u0443, \u0437\u0432\u0443\u043a\u043e\u043c\u0435\u0440 (\u0434\u0411(\u0410), \u043a\u0430\u0432\u0438\u0442\u0430\u0446\u0438\u044f, \u043f\u043e\u0434\u0448\u0438\u043f\u043d\u0438\u043a\u0438). \u0413\u0440\u0430\u0444\u0438\u043a\u0438 \u043e\u0442\u043a\u0440\u044b\u0432\u0430\u044e\u0442\u0441\u044f \u0432 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0435 \u0442\u0435\u043b\u0435\u0444\u043e\u043d\u0430, \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u043d\u0435 \u043d\u0443\u0436\u043d\u043e.\n\n\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430: \u0447\u0435\u0440\u0435\u0437 \u0431\u0440\u0430\u0443\u0437\u0435\u0440 (Chrome \u0438\u043b\u0438 Edge, USB) \u0438\u043b\u0438 \u0447\u0435\u0440\u0435\u0437 M5Launcher.\n\u0421\u0430\u0439\u0442 \u0438 \u0438\u043d\u0441\u0442\u0440\u0443\u043a\u0446\u0438\u044f: https://chemobook.github.io/Kamerton/\n\u0418\u0441\u0445\u043e\u0434\u043d\u044b\u0439 \u043a\u043e\u0434 (MIT): https://github.com/chemobook/Kamerton\n\n\u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u043e, \u043a\u0430\u043a \u043f\u043e\u0434\u0430\u0440\u043e\u043a \u0441\u0443\u0434\u043e\u0432\u044b\u043c \u043c\u0435\u0445\u0430\u043d\u0438\u043a\u0430\u043c. \u0417\u0430\u043c\u0435\u0440\u044b \u043f\u043e ISO 10816 \u043d\u0435 \u0437\u0430\u043c\u0435\u043d\u044f\u044e\u0442 \u043f\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u0439 \u043f\u0440\u0438\u0431\u043e\u0440: \u0441\u0432\u0435\u0440\u043a\u0430 \u0441 \u043f\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u043c \u043f\u0440\u0438\u0431\u043e\u0440\u043e\u043c \u0435\u0449\u0451 \u043d\u0435 \u043f\u0440\u043e\u0432\u0435\u0434\u0435\u043d\u0430 (\u0441\u043c. Known issues \u0432 \u0440\u0435\u043f\u043e\u0437\u0438\u0442\u043e\u0440\u0438\u0438).\n\n---\n\n**Kamerton: a pocket diagnostic tool for marine engineers.**\n\nFree firmware for the M5StickS3. The stick is fixed to a bearing housing and measures pump and machinery vibration: velocity RMS (mm/s) with ISO 10816-3 zones, spectrum, three axes, a tachometer with an IR mark on the shaft, and a sound meter (dB(A), cavitation and bearing bars). Charts open in a phone browser; no app is needed.\n\nInstall from the browser (Chrome or Edge over USB) or through M5Launcher.\nSite and guide: https://chemobook.github.io/Kamerton/\nSource code (MIT): https://github.com/chemobook/Kamerton\n\nFree, as a gift to marine engineers. The readings follow ISO 10816 but are not a substitute for a calibrated instrument; a check against one is not yet done (see Known issues in the repository).\n\nDevice: M5StickS3."
+    "esp": "s3"
   },
   {
     "_id": "2135109869487427585",
@@ -103927,7 +103923,7 @@
     ],
     "author": "chemobook",
     "github": "https://github.com/chemobook/Kamerton",
-    "download": 0,
+    "download": 1,
     "versions": [
       {
         "version": "0.4.4",
@@ -114617,7 +114613,7 @@
     ],
     "author": "Emil39",
     "github": "https://github.com/emilnier/M5Cardputer-IR-Tool",
-    "download": 138,
+    "download": 139,
     "versions": [
       {
         "version": "2.7",
@@ -139201,8 +139197,8 @@
     "_id": "2124462548377878529",
     "fid": "2124462548377878529",
     "name": "MatteDay",
-    "description": "**MatteDay \u2014 \u653e\u4e0b\uff0c\u770b\u4eca\u5929\u3002\u62ff\u8d77\uff0c\u63a5\u7740\u8bfb\u3002**\n\n\u4e13\u4e3a **M5Stack PaperS3** \u6253\u9020\u7684\u6781\u7b80\u7535\u5b50\u58a8\u6c34\u5c4f\u684c\u9762\u4f34\u4fa3\u4e0e\u968f\u8eab\u9605\u8bfb\u5668\u3002\u5e73\u65f6\u5982\u7eb8\u5f20\u822c\u9759\u9ed8\u5f85\u673a\uff0c\u96f6\u84dd\u5149\u3001\u8d85\u4f4e\u529f\u8017\u3001\u6570\u5468\u7eed\u822a\uff1b\u6309\u7535\u6e90\u952e\u7ea6 1.5 \u79d2\u5373\u53ef\u5524\u9192\uff0c\u76f4\u63a5\u56de\u5230\u4f11\u7720\u524d\u6b63\u5728\u9605\u8bfb\u7684\u4e66\u9875\u6216\u529f\u80fd\u9875\u2014\u2014\u684c\u4e0a\u62ac\u5934\u770b\u65e5\u7a0b\u3001\u52fe\u5f85\u529e\u3001\u76ef\u884c\u60c5\u3001\u756a\u8304\u4e13\u6ce8\uff0c\u95f2\u6687\u62ff\u8d77\u8bfb\u81ea\u5df1\u7684 EPUB / TXT \u7535\u5b50\u4e66\u4e0e RSS \u8ba2\u9605\u3002\n\n\ud83c\udf10 \u5b98\u7f51\uff1a[https://matteday.com](https://matteday.com) \uff5c \u6d4f\u89c8\u5668\u5728\u7ebf\u70e7\u5f55\uff1a[matteday.com/flash](https://matteday.com/flash) \uff5c \u66f4\u65b0\u8bf4\u660e\uff1a[matteday.com/changelog](https://matteday.com/changelog) \uff5c \u4f7f\u7528\u5e2e\u52a9\uff1a[matteday.com/help](https://matteday.com/help)\n\n### \u6838\u5fc3\u7279\u6027\n\n- **\u672c\u5730\u4e66\u67b6\u4e0e\u65e0\u7ebf\u4f20\u4e66\uff08v5.0 \u65b0\u589e\uff09**\uff1a\u79bb\u7ebf\u9605\u8bfb microSD \u5361 `/books` \u4e2d\u7684 **EPUB \u4e0e TXT** \u7535\u5b50\u4e66\uff0c\u652f\u6301\u76ee\u5f55\u4e0e\u4e66\u7b7e\uff08\u672a\u63d2\u5361\u5185\u7f6e\u300a\u9605\u8bfb\u8bf4\u660e\u300b\u53ef\u8bd5\u8bfb\uff09\uff1b\u6d4f\u89c8\u5668\u5c40\u57df\u7f51\u6216\u8bbe\u5907\u70ed\u70b9\u65e0\u7ebf\u4f20\u4e66\u3001\u4e0a\u4f20\u81ea\u5b9a\u4e49 `.ttf` \u5b57\u4f53\uff0c\u63d0\u4f9b **4 \u6863\u7cbe\u9009\u5b57\u53f7\uff0826 / 30 / 34 / 40\uff09\u30013 \u6863\u9875\u8fb9\u8ddd\u30012 \u79cd\u6bb5\u843d\u7248\u5f0f\u4e0e 5 / 10 / 20 \u9875\u81ea\u52a8\u5168\u5237**\uff0c\u91cd\u6392\u81ea\u52a8\u951a\u5b9a\u539f\u53e5\u3002\n- **\u6781\u7b80 3\u00d73 \u684c\u9762\u4e0e\u5524\u9192\u7eed\u8bfb**\uff1a\u9996\u9875\u5448\u73b0\u5927\u53f7\u65e5\u671f\u3001\u5b9e\u65f6\u5929\u6c14\u4e0e\u4e5d\u5bab\u683c\u5165\u53e3\uff0c\u672a\u8bfb\u6570\u4e0e\u5f85\u529e\u6570\u4e00\u76ee\u4e86\u7136\uff1b\u5f85\u673a\u5524\u9192\u4ec5\u7ea6 1.5 \u79d2\uff0c**\u6309\u952e\u5524\u9192\u76f4\u63a5\u56de\u5230\u4f11\u7720\u524d\u6b63\u5728\u9605\u8bfb\u7684\u4e66\u7c4d\u3001\u6587\u7ae0\u6216\u6a21\u5757**\uff1b\u5185\u7f6e\u5b8c\u6574 **English / \u7b80\u4f53\u4e2d\u6587 / \u65e5\u672c\u8a9e** \u4e09\u8bed\u5b57\u5e93\uff08\u65e0\u9700\u63d2\u5361\uff09\uff0c\u968f\u65f6\u5207\u6362\u3002\n- **14 \u5929\u591a\u65e5\u5386\u805a\u5408\u4e0e\u667a\u80fd\u63d0\u9192**\uff1a\u652f\u6301\u76f4\u63a5\u7ed1\u5b9a **Apple iCloud\u3001\u4f01\u4e1a\u5fae\u4fe1\u3001\u9489\u9489\u3001\u98de\u4e66\u3001Lark\uff08LarkSuite\uff09\u3001Fastmail\u3001Nextcloud** \u7b49\u79c1\u5bc6 CalDAV \u65e5\u5386\uff08\u4e13\u7528\u5bc6\u7801 AES-GCM \u52a0\u5bc6\u4fdd\u5b58\uff09\uff0c\u4e5f\u652f\u6301 Google / \u516c\u5171\u5047\u671f ICS \u8ba2\u9605\uff1b\u652f\u6301\u5230\u70b9\u5f39\u7a97\u3001\u9876\u90e8\u6807\u9898\u95ea\u70c1\u63d0\u793a\u4e0e\u514d\u6253\u6270\u65f6\u6bb5\u3002\n- **Todoist / \u6ef4\u7b54\u6e05\u5355 / TickTick \u53cc\u5411\u540c\u6b65**\uff1a\u652f\u6301 API \u4ee4\u724c\u76f4\u8fde\u4e0e\u6e05\u5355\u7b5b\u9009\uff0c\u4e5f\u53ef\u901a\u8fc7\u624b\u673a\u5feb\u6377\u9762\u677f\u3001Webhook \u6216 Apple \u63d0\u9192\u4e8b\u9879\u6dfb\u52a0\u4efb\u52a1\uff1b\u58a8\u6c34\u5c4f\u76f4\u63a5\u67e5\u770b\u8be6\u60c5\u5e76\u52fe\u9009/\u64a4\u9500\uff0c\u5373\u65f6\u56de\u5199\u539f\u5e94\u7528\uff08\u79bb\u7ebf\u64cd\u4f5c\u8054\u7f51\u540e\u81ea\u52a8\u540c\u6b65\uff09\u3002\n- **\u8ba2\u9605\uff08Feeds\uff09\u4e0e\u7f8e\u80a1\u884c\u60c5**\uff1a\u652f\u6301\u6700\u591a 10 \u4e2a\u81ea\u5b9a\u4e49 RSS/Atom \u8ba2\u9605\u6e90\u3001microSD \u79bb\u7ebf\u7f13\u5b58\u3001\u9876\u680f\u4e00\u952e\u300c\u5168\u90e8\u5df2\u8bfb\u300d\u3001\u5217\u8868\u6a2a\u6ed1\u7ffb\u9875\u4e0e\u4e91\u7aef\u751f\u50fb\u5b57\u515c\u5e95\uff1b\u5185\u7f6e 3 \u53ea\u7f8e\u80a1\u6307\u6570 ETF\uff08`SPY / QQQ / DIA`\uff09\u4e0e\u6700\u591a 10 \u53ea\u81ea\u9009\u80a1\uff0c\u4f11\u5e02\u9759\u6001\u5c55\u793a\u66f4\u7701\u7535\u3002\n- **\u756a\u8304\u4e13\u6ce8\u4e0e\u5168\u5c4f\u72b6\u6001\u724c**\uff1a\u652f\u6301 15 / 25 / 45 / 60 \u5206\u949f\u4e13\u6ce8\u5faa\u73af\u4e0e\u4efb\u52a1\u5173\u8054\uff1b\u4e00\u952e\u5c55\u793a\u300c\u4e13\u6ce8\u4e2d / \u5f00\u4f1a\u4e2d / \u6682\u79bb / \u6b22\u8fce\u4ea4\u6d41\u300d\u5168\u5c4f\u684c\u9762\u72b6\u6001\u724c\uff0c\u6709\u65e5\u7a0b\u4f1a\u8bae\u65f6\u53ef\u81ea\u52a8\u5207\u4e3a\u300c\u5f00\u4f1a\u4e2d\u300d\u3002\n- **5 \u79cd\u81ea\u5b9a\u4e49\u5f85\u673a\u753b\u9762**\uff1a\u4f11\u7720\u5e38\u9a7b\u300c\u4eca\u65e5\u6982\u89c8 / \u4eca\u65e5\u53f0\u5386 / \u65e5\u7a0b / \u884c\u60c5 / \u81ea\u5b9a\u4e49\u58c1\u7eb8\u300d\uff08microSD \u5361\u653e\u5165 `/matteday/background.jpg` \u6216 `.png`\uff0c\u63a8\u8350 `540\u00d7960` \u7ad6\u56fe\uff0c\u81ea\u52a8 4 \u7ea7\u7070\u9636\u6296\u52a8\uff09\u3002\n- **\u96f6\u547d\u4ee4\u884c\u914d\u7f6e\u3001\u53cc\u5411\u540c\u6b65\u4e0e\u65e0\u7ebf OTA**\uff1a\u652f\u6301\u624b\u673a\u626b\u7801\u6216\u7535\u8111\u6253\u5f00 `matteday.com/pair` \u8f93\u5165 8 \u4f4d\u914d\u5bf9\u7801\u5b8c\u6210\u5168\u90e8\u914d\u7f6e\uff0c\u8bbe\u5907\u4e0e\u624b\u673a\u7aef\u8bbe\u7f6e\u81ea\u52a8\u53cc\u5411\u540c\u6b65\uff1b\u652f\u6301\u540c SSID Mesh Wi-Fi \u5f3a\u4fe1\u53f7\u6f2b\u6e38\u30014 \u4f4d\u9501\u5c4f\u5bc6\u7801\u4e0e\u65e0\u7ebf OTA \u5347\u7ea7\u3002\n\n> \u5347\u7ea7\u63d0\u793a\uff1a\u9996\u6b21\u5b89\u88c5\u6216\u5168\u65b0\u5237\u673a\u53ef\u76f4\u63a5\u4f7f\u7528 M5Burner \u70e7\u5f55\u672c 16 MB \u5b8c\u6574\u5305\u3002\u5df2\u5728 **MatteDay v4.x** \u7684\u7528\u6237\u63a8\u8350\u5728\u8bbe\u5907\u300c\u8bbe\u7f6e \u2192 \u8f6f\u4ef6\u66f4\u65b0\u300d\u65e0\u7ebf OTA \u5347\u7ea7\uff0c\u6216\u524d\u5f80 `matteday.com/flash` \u4f7f\u7528\u300c\u6807\u51c6\u5347\u7ea7\u300d\uff0c\u53ef **100% \u4fdd\u7559\u539f\u6709 Wi-Fi \u4e0e\u5168\u90e8\u914d\u7f6e**\uff08\u5982\u901a\u8fc7 M5Burner \u8986\u76d6\u5237\u673a\uff0c\u5efa\u8bae\u5148\u5728 `/setup` \u751f\u6210\u914d\u7f6e\u8fc1\u79fb\u7801\u5907\u4efd\uff09\u3002\n\n---\n\n**MatteDay \u2014 Your day in view. Your book at hand.**\n\nA minimalist e-ink desk companion and pocket reader built for **M5Stack PaperS3**. Silent and paper-like in standby with weeks-long battery life\u2014wake in ~1.5 seconds right back to the book page, article, or screen you left open. Check your schedule, cross off tasks, track markets, and pick up your own EPUB & TXT books anytime.\n\n\ud83c\udf10 Website: [https://matteday.com](https://matteday.com) | Web Flasher: [matteday.com/flash](https://matteday.com/flash) | Changelog: [matteday.com/changelog](https://matteday.com/changelog) | Help: [matteday.com/help](https://matteday.com/help)\n\n### Highlights\n\n- **Local Books & Wi-Fi Transfer (New in v5.0)**: Read local **EPUB & TXT** e-books offline from microSD (`/books`) with chapter TOC & bookmarks (includes a built-in reading guide even without an SD card). Send books and custom `.ttf` fonts from any browser over LAN or device hotspot, with **4 curated font sizes (26 / 30 / 34 / 40), 3 margins, 2 paragraph styles, and 5 / 10 / 20-page auto full refresh** with smart sentence re-anchoring.\n- **Minimal 3\u00d73 Desktop & Wake Resume**: Giant date & live weather hero with a 3\u00d73 launcher and live unread/task badges. Wakes in ~1.5s and **resumes your active book page, feed article, or screen** directly; includes a complete built-in **English / \u7b80\u4f53\u4e2d\u6587 / \u65e5\u672c\u8a9e** font pack with instant language switching (no SD card required).\n- **14-Day Calendar & Smart Alerts**: Private CalDAV sync for **Apple iCloud, Fastmail, Nextcloud, WeCom, DingTalk, Feishu & Lark (LarkSuite)** (AES-GCM encrypted app passwords) plus Google / ICS feeds, quiet hours, and subtle flashing reminder headers.\n- **Todoist / TickTick / Dida365 Two-Way Sync**: Connect via API token with list filtering, or add tasks via Phone Quick Panel, webhooks, and Apple Reminders; inspect details and check off / undo directly on e-ink with instant writeback (queued offline).\n- **Feeds (RSS) & US Markets**: Subscribe to up to 10 custom RSS/Atom feeds with optional microSD offline caching, one-tap *Mark all read*, horizontal swipe paging, and cloud rare-CJK glyph fallback\u2014plus 3 US index ETFs (`SPY / QQQ / DIA`) and up to 10 custom stocks.\n- **Pomodoro Focus & Desk Status Sign**: 15 / 25 / 45 / 60-min focus sessions with task linking, plus one-tap full-screen status signs (*Deep Work / In a Meeting / Be Right Back / Available*) with automatic meeting detection.\n- **5 Standby Modes**: *Today Overview, Today Calendar, Schedule, Markets,* or a custom microSD wallpaper (`/matteday/background.jpg` or `.png`, `540\u00d7960` portrait, 4-level Floyd-Steinberg dithering).\n- **Phone & PC Setup, Two-Way Sync & OTA**: QR phone setup & 8-digit computer pairing at `matteday.com/pair`, automatic two-way device/phone settings sync, same-SSID Mesh Wi-Fi roaming, 4-digit passcode lock, and wireless OTA updates.\n\n> Upgrade Note: First-time users can flash this 16 MB full image directly via M5Burner. Existing **MatteDay v4.x** users are recommended to update wirelessly via **Settings \u2192 Software Update** or use *Standard Upgrade* at `matteday.com/flash` to keep **100% of Wi-Fi and settings** intact (if flashing over M5Burner, generate a migration code in `/setup` first).",
-    "cover": "https://m5burner-cdn.m5stack.com/community/333577/2124462548377878529/2124462548377878530/cover/2124462548377878532.png",
+    "description": "Calendar \u00b7 Tasks \u00b7 EPUB \u00b7 RSS \u00b7 Stocks | \u58a8\u6c34\u5c4f\u65e5\u7a0b\u00b7\u5f85\u529e\u00b7\u7535\u5b50\u4e66\u00b7\u884c\u60c5\uff0c\u626b\u7801\u5373\u7528\n\n**MatteDay \u2014 \u653e\u4e0b\uff0c\u770b\u4eca\u5929\u3002\u62ff\u8d77\uff0c\u63a5\u7740\u8bfb\u3002**\n\n\u4e13\u4e3a **M5Stack PaperS3** \u6253\u9020\u7684\u6781\u7b80\u7535\u5b50\u58a8\u6c34\u5c4f\u684c\u9762\u4f34\u4fa3\u4e0e\u968f\u8eab\u9605\u8bfb\u5668\u3002\u5e73\u65f6\u5982\u7eb8\u5f20\u822c\u9759\u9ed8\u5f85\u673a\uff0c\u96f6\u84dd\u5149\u3001\u8d85\u4f4e\u529f\u8017\u3001\u6570\u5468\u7eed\u822a\uff1b\u6309\u7535\u6e90\u952e\u7ea6 1.5 \u79d2\u5373\u53ef\u5524\u9192\uff0c\u76f4\u63a5\u56de\u5230\u4f11\u7720\u524d\u6b63\u5728\u9605\u8bfb\u7684\u4e66\u9875\u6216\u529f\u80fd\u9875\u2014\u2014\u684c\u4e0a\u62ac\u5934\u770b\u65e5\u7a0b\u3001\u52fe\u5f85\u529e\u3001\u76ef\u884c\u60c5\u3001\u756a\u8304\u4e13\u6ce8\uff0c\u95f2\u6687\u62ff\u8d77\u8bfb\u81ea\u5df1\u7684 EPUB / TXT \u7535\u5b50\u4e66\u4e0e RSS \u8ba2\u9605\u3002\n\n\ud83c\udf10 \u5b98\u7f51\uff1a[https://matteday.com](https://matteday.com) \uff5c \u6d4f\u89c8\u5668\u5728\u7ebf\u70e7\u5f55\uff1a[matteday.com/flash](https://matteday.com/flash) \uff5c \u66f4\u65b0\u8bf4\u660e\uff1a[matteday.com/changelog](https://matteday.com/changelog) \uff5c \u4f7f\u7528\u5e2e\u52a9\uff1a[matteday.com/help](https://matteday.com/help)\n\n### \u6838\u5fc3\u7279\u6027\n\n- **\u672c\u5730\u4e66\u67b6\u4e0e\u65e0\u7ebf\u4f20\u4e66\uff08v5.0 \u65b0\u589e\uff09**\uff1a\u79bb\u7ebf\u9605\u8bfb microSD \u5361 `/books` \u4e2d\u7684 **EPUB \u4e0e TXT** \u7535\u5b50\u4e66\uff0c\u652f\u6301\u76ee\u5f55\u4e0e\u4e66\u7b7e\uff08\u672a\u63d2\u5361\u5185\u7f6e\u300a\u9605\u8bfb\u8bf4\u660e\u300b\u53ef\u8bd5\u8bfb\uff09\uff1b\u6d4f\u89c8\u5668\u5c40\u57df\u7f51\u6216\u8bbe\u5907\u70ed\u70b9\u65e0\u7ebf\u4f20\u4e66\u3001\u4e0a\u4f20\u81ea\u5b9a\u4e49 `.ttf` \u5b57\u4f53\uff0c\u63d0\u4f9b **4 \u6863\u7cbe\u9009\u5b57\u53f7\uff0826 / 30 / 34 / 40\uff09\u30013 \u6863\u9875\u8fb9\u8ddd\u30012 \u79cd\u6bb5\u843d\u7248\u5f0f\u4e0e 5 / 10 / 20 \u9875\u81ea\u52a8\u5168\u5237**\uff0c\u91cd\u6392\u81ea\u52a8\u951a\u5b9a\u539f\u53e5\u3002\n- **\u6781\u7b80 3\u00d73 \u684c\u9762\u4e0e\u5524\u9192\u7eed\u8bfb**\uff1a\u9996\u9875\u5448\u73b0\u5927\u53f7\u65e5\u671f\u3001\u5b9e\u65f6\u5929\u6c14\u4e0e\u4e5d\u5bab\u683c\u5165\u53e3\uff0c\u672a\u8bfb\u6570\u4e0e\u5f85\u529e\u6570\u4e00\u76ee\u4e86\u7136\uff1b\u5f85\u673a\u5524\u9192\u4ec5\u7ea6 1.5 \u79d2\uff0c**\u6309\u952e\u5524\u9192\u76f4\u63a5\u56de\u5230\u4f11\u7720\u524d\u6b63\u5728\u9605\u8bfb\u7684\u4e66\u7c4d\u3001\u6587\u7ae0\u6216\u6a21\u5757**\uff1b\u5185\u7f6e\u5b8c\u6574 **English / \u7b80\u4f53\u4e2d\u6587 / \u65e5\u672c\u8a9e** \u4e09\u8bed\u5b57\u5e93\uff08\u65e0\u9700\u63d2\u5361\uff09\uff0c\u968f\u65f6\u5207\u6362\u3002\n- **14 \u5929\u591a\u65e5\u5386\u805a\u5408\u4e0e\u667a\u80fd\u63d0\u9192**\uff1a\u652f\u6301\u76f4\u63a5\u7ed1\u5b9a **Apple iCloud\u3001\u4f01\u4e1a\u5fae\u4fe1\u3001\u9489\u9489\u3001\u98de\u4e66\u3001Lark\uff08LarkSuite\uff09\u3001Fastmail\u3001Nextcloud** \u7b49\u79c1\u5bc6 CalDAV \u65e5\u5386\uff08\u4e13\u7528\u5bc6\u7801 AES-GCM \u52a0\u5bc6\u4fdd\u5b58\uff09\uff0c\u4e5f\u652f\u6301 Google / \u516c\u5171\u5047\u671f ICS \u8ba2\u9605\uff1b\u652f\u6301\u5230\u70b9\u5f39\u7a97\u3001\u9876\u90e8\u6807\u9898\u95ea\u70c1\u63d0\u793a\u4e0e\u514d\u6253\u6270\u65f6\u6bb5\u3002\n- **Todoist / \u6ef4\u7b54\u6e05\u5355 / TickTick \u53cc\u5411\u540c\u6b65**\uff1a\u652f\u6301 API \u4ee4\u724c\u76f4\u8fde\u4e0e\u6e05\u5355\u7b5b\u9009\uff0c\u4e5f\u53ef\u901a\u8fc7\u624b\u673a\u5feb\u6377\u9762\u677f\u3001Webhook \u6216 Apple \u63d0\u9192\u4e8b\u9879\u6dfb\u52a0\u4efb\u52a1\uff1b\u58a8\u6c34\u5c4f\u76f4\u63a5\u67e5\u770b\u8be6\u60c5\u5e76\u52fe\u9009/\u64a4\u9500\uff0c\u5373\u65f6\u56de\u5199\u539f\u5e94\u7528\uff08\u79bb\u7ebf\u64cd\u4f5c\u8054\u7f51\u540e\u81ea\u52a8\u540c\u6b65\uff09\u3002\n- **\u8ba2\u9605\uff08Feeds\uff09\u4e0e\u7f8e\u80a1\u884c\u60c5**\uff1a\u652f\u6301\u6700\u591a 10 \u4e2a\u81ea\u5b9a\u4e49 RSS/Atom \u8ba2\u9605\u6e90\u3001microSD \u79bb\u7ebf\u7f13\u5b58\u3001\u9876\u680f\u4e00\u952e\u300c\u5168\u90e8\u5df2\u8bfb\u300d\u3001\u5217\u8868\u6a2a\u6ed1\u7ffb\u9875\u4e0e\u4e91\u7aef\u751f\u50fb\u5b57\u515c\u5e95\uff1b\u5185\u7f6e 3 \u53ea\u7f8e\u80a1\u6307\u6570 ETF\uff08`SPY / QQQ / DIA`\uff09\u4e0e\u6700\u591a 10 \u53ea\u81ea\u9009\u80a1\uff0c\u4f11\u5e02\u9759\u6001\u5c55\u793a\u66f4\u7701\u7535\u3002\n- **\u756a\u8304\u4e13\u6ce8\u4e0e\u5168\u5c4f\u72b6\u6001\u724c**\uff1a\u652f\u6301 15 / 25 / 45 / 60 \u5206\u949f\u4e13\u6ce8\u5faa\u73af\u4e0e\u4efb\u52a1\u5173\u8054\uff1b\u4e00\u952e\u5c55\u793a\u300c\u4e13\u6ce8\u4e2d / \u5f00\u4f1a\u4e2d / \u6682\u79bb / \u6b22\u8fce\u4ea4\u6d41\u300d\u5168\u5c4f\u684c\u9762\u72b6\u6001\u724c\uff0c\u6709\u65e5\u7a0b\u4f1a\u8bae\u65f6\u53ef\u81ea\u52a8\u5207\u4e3a\u300c\u5f00\u4f1a\u4e2d\u300d\u3002\n- **5 \u79cd\u81ea\u5b9a\u4e49\u5f85\u673a\u753b\u9762**\uff1a\u4f11\u7720\u5e38\u9a7b\u300c\u4eca\u65e5\u6982\u89c8 / \u4eca\u65e5\u53f0\u5386 / \u65e5\u7a0b / \u884c\u60c5 / \u81ea\u5b9a\u4e49\u58c1\u7eb8\u300d\uff08microSD \u5361\u653e\u5165 `/matteday/background.jpg` \u6216 `.png`\uff0c\u63a8\u8350 `540\u00d7960` \u7ad6\u56fe\uff0c\u81ea\u52a8 4 \u7ea7\u7070\u9636\u6296\u52a8\uff09\u3002\n- **\u96f6\u547d\u4ee4\u884c\u914d\u7f6e\u3001\u53cc\u5411\u540c\u6b65\u4e0e\u65e0\u7ebf OTA**\uff1a\u652f\u6301\u624b\u673a\u626b\u7801\u6216\u7535\u8111\u6253\u5f00 `matteday.com/pair` \u8f93\u5165 8 \u4f4d\u914d\u5bf9\u7801\u5b8c\u6210\u5168\u90e8\u914d\u7f6e\uff0c\u8bbe\u5907\u4e0e\u624b\u673a\u7aef\u8bbe\u7f6e\u81ea\u52a8\u53cc\u5411\u540c\u6b65\uff1b\u652f\u6301\u540c SSID Mesh Wi-Fi \u5f3a\u4fe1\u53f7\u6f2b\u6e38\u30014 \u4f4d\u9501\u5c4f\u5bc6\u7801\u4e0e\u65e0\u7ebf OTA \u5347\u7ea7\u3002\n\n> \u5347\u7ea7\u63d0\u793a\uff1a\u9996\u6b21\u5b89\u88c5\u6216\u5168\u65b0\u5237\u673a\u53ef\u76f4\u63a5\u4f7f\u7528 M5Burner \u70e7\u5f55\u672c 16 MB \u5b8c\u6574\u5305\u3002\u5df2\u5728 **MatteDay v4.x** \u7684\u7528\u6237\u63a8\u8350\u5728\u8bbe\u5907\u300c\u8bbe\u7f6e \u2192 \u8f6f\u4ef6\u66f4\u65b0\u300d\u65e0\u7ebf OTA \u5347\u7ea7\uff0c\u6216\u524d\u5f80 `matteday.com/flash` \u4f7f\u7528\u300c\u6807\u51c6\u5347\u7ea7\u300d\uff0c\u53ef **100% \u4fdd\u7559\u539f\u6709 Wi-Fi \u4e0e\u5168\u90e8\u914d\u7f6e**\uff08\u5982\u901a\u8fc7 M5Burner \u8986\u76d6\u5237\u673a\uff0c\u5efa\u8bae\u5148\u5728 `/setup` \u751f\u6210\u914d\u7f6e\u8fc1\u79fb\u7801\u5907\u4efd\uff09\u3002\n\n---\n\n**MatteDay \u2014 Your day in view. Your book at hand.**\n\nA minimalist e-ink desk companion and pocket reader built for **M5Stack PaperS3**. Silent and paper-like in standby with weeks-long battery life\u2014wake in ~1.5 seconds right back to the book page, article, or screen you left open. Check your schedule, cross off tasks, track markets, and pick up your own EPUB & TXT books anytime.\n\n\ud83c\udf10 Website: [https://matteday.com](https://matteday.com) | Web Flasher: [matteday.com/flash](https://matteday.com/flash) | Changelog: [matteday.com/changelog](https://matteday.com/changelog) | Help: [matteday.com/help](https://matteday.com/help)\n\n### Highlights\n\n- **Local Books & Wi-Fi Transfer (New in v5.0)**: Read local **EPUB & TXT** e-books offline from microSD (`/books`) with chapter TOC & bookmarks (includes a built-in reading guide even without an SD card). Send books and custom `.ttf` fonts from any browser over LAN or device hotspot, with **4 curated font sizes (26 / 30 / 34 / 40), 3 margins, 2 paragraph styles, and 5 / 10 / 20-page auto full refresh** with smart sentence re-anchoring.\n- **Minimal 3\u00d73 Desktop & Wake Resume**: Giant date & live weather hero with a 3\u00d73 launcher and live unread/task badges. Wakes in ~1.5s and **resumes your active book page, feed article, or screen** directly; includes a complete built-in **English / \u7b80\u4f53\u4e2d\u6587 / \u65e5\u672c\u8a9e** font pack with instant language switching (no SD card required).\n- **14-Day Calendar & Smart Alerts**: Private CalDAV sync for **Apple iCloud, Fastmail, Nextcloud, WeCom, DingTalk, Feishu & Lark (LarkSuite)** (AES-GCM encrypted app passwords) plus Google / ICS feeds, quiet hours, and subtle flashing reminder headers.\n- **Todoist / TickTick Two-Way Sync**: Connect via API token with list filtering, or add tasks via Phone Quick Panel, webhooks, and Apple Reminders; inspect details and check off / undo directly on e-ink with instant writeback (queued offline).\n- **Feeds (RSS) & US Markets**: Subscribe to up to 10 custom RSS/Atom feeds with optional microSD offline caching, one-tap *Mark all read*, horizontal swipe paging, and cloud rare-CJK glyph fallback\u2014plus 3 US index ETFs (`SPY / QQQ / DIA`) and up to 10 custom stocks.\n- **Pomodoro Focus & Desk Status Sign**: 15 / 25 / 45 / 60-min focus sessions with task linking, plus one-tap full-screen status signs (*Deep Work / In a Meeting / Be Right Back / Available*) with automatic meeting detection.\n- **5 Standby Modes**: *Today Overview, Today Calendar, Schedule, Markets,* or a custom microSD wallpaper (`/matteday/background.jpg` or `.png`, `540\u00d7960` portrait, 4-level Floyd-Steinberg dithering).\n- **Phone & PC Setup, Two-Way Sync & OTA**: QR phone setup & 8-digit computer pairing at `matteday.com/pair`, automatic two-way device/phone settings sync, same-SSID Mesh Wi-Fi roaming, 4-digit passcode lock, and wireless OTA updates.\n\n> Upgrade Note: First-time users can flash this 16 MB full image directly via M5Burner. Existing **MatteDay v4.x** users are recommended to update wirelessly via **Settings \u2192 Software Update** or use *Standard Upgrade* at `matteday.com/flash` to keep **100% of Wi-Fi and settings** intact (if flashing over M5Burner, generate a migration code in `/setup` first).",
+    "cover": "https://m5burner-cdn.m5stack.com/community/333577/2124462548377878529/2134616989987672065/cover/2134664237127733250.png",
     "category": "paper-s3",
     "tags": [
       "Tools",
@@ -157390,7 +157386,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 977,
+    "download": 978,
     "versions": [
       {
         "version": "v0.7.3",
@@ -157693,7 +157689,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 977,
+    "download": 978,
     "versions": [
       {
         "version": "v0.7.3",
@@ -158225,6 +158221,71 @@
     "esp": "32"
   },
   {
+    "_id": "2135441530846613505",
+    "fid": "2135441530846613505",
+    "name": "O-NAV PocketPilot Offline Satnav",
+    "description": "O-NAVIGATION \u2014 PocketPilot turns an M5Stack Cardputer ADV into a complete offline GPS navigator. No phone, no mobile data, no cloud.\n \n- Offline street maps with zoom Z2\u2013Z19 on the SD card\n- Offline place search, Near me, Home, Work, saved places, and recents\n- Walking, cycling, and driving modes\n- Spoken turn-by-turn prompts and hands-free pocket use\n- Auto-sleep, dim wake before a manoeuvre, and pocket double-tap to repeat the prompt\n- Companion O-NAV-Sync app downloads map tiles, places, and roads over WiFi to the same SD card\n \n**Hardware:** M5Stack Cardputer ADV with the Cap LoRa-1262 GNSS cap, a FAT32 microSD card, and a 2.4 GHz WiFi network for the Sync download step.\n \n**Extra files:** This download is the main O-NAV app only. Download `O-NAV-Sync.bin` and `voice.pak` from the [release page](https://github.com/1Captain101/pocketpilot/releases/tag/v1.0.0).\n \n**First start:**\n1. Copy `voice.pak` to `/map/voice.pak` on the SD card.\n2. Install and run O-NAV-Sync. Download map tiles, places, and roads for your area.\n3. Install and run O-NAV. Go outside, wait for a GPS fix, and pick a place.\n \nMap data is not included. O-NAV-Sync downloads only the area you choose. O-NAV does not need WiFi after that. Open source under the MIT licence.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2135435338439102465/2135441530846613505/2135441530850807809/cover/2135441530850807811.png",
+    "category": "cardputer-adv",
+    "tags": [
+      "Navigation & Tracking"
+    ],
+    "author": "Captain O",
+    "github": "https://github.com/1Captain101/pocketpilot",
+    "download": 2,
+    "versions": [
+      {
+        "version": "v1.0.0",
+        "version_id": "2135441530850807809",
+        "published_at": "2026-12-23",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2135435338439102465/2135441530846613505/2135441530850807809/bin/2135441530850807810.bin",
+        "Fs": 1026512,
+        "as": 1026512,
+        "ao": 0,
+        "s": 0,
+        "nb": true,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "app",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 0,
+            "image_size": 1026512,
+            "partition_size": 1026512,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1026512,
+              "source_offset": 0,
+              "copy_size": 1026512,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "file_size",
+            "confidence": "partial",
+            "warnings": [
+              "No partition table found; manifest generated from file size and detected app offset."
+            ],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-22T18:38:55Z",
+            "etag": "\"15F18E53E97A58ACE0BDFFE2291E06DC\"",
+            "last_modified": "Tue, 22 Dec 2026 18:25:10 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
     "_id": "2135447842921811969",
     "fid": "2135447842921811969",
     "name": "O-NAV Sync WiFi Map Downloader",
@@ -158283,71 +158344,6 @@
             "analyzed_at": "2026-12-22T18:54:19Z",
             "etag": "\"42B5EA98BB293B7ED14630756F7477AB\"",
             "last_modified": "Tue, 22 Dec 2026 18:50:15 GMT"
-          }
-        }
-      }
-    ],
-    "esp": "s3"
-  },
-  {
-    "_id": "2135441530846613505",
-    "fid": "2135441530846613505",
-    "name": "O-NAVIGATION PocketPilot \u2014 Offline GPS for Cardputer ADV",
-    "description": "O-NAVIGATION \u2014 PocketPilot turns an M5Stack Cardputer ADV into a complete offline GPS navigator. No phone, no mobile data, no cloud.\n \n- Offline street maps with zoom Z2\u2013Z19 on the SD card\n- Offline place search, Near me, Home, Work, saved places, and recents\n- Walking, cycling, and driving modes\n- Spoken turn-by-turn prompts and hands-free pocket use\n- Auto-sleep, dim wake before a manoeuvre, and pocket double-tap to repeat the prompt\n- Companion O-NAV-Sync app downloads map tiles, places, and roads over WiFi to the same SD card\n \n**Hardware:** M5Stack Cardputer ADV with the Cap LoRa-1262 GNSS cap, a FAT32 microSD card, and a 2.4 GHz WiFi network for the Sync download step.\n \n**Extra files:** This download is the main O-NAV app only. Download `O-NAV-Sync.bin` and `voice.pak` from the [release page](https://github.com/1Captain101/pocketpilot/releases/tag/v1.0.0).\n \n**First start:**\n1. Copy `voice.pak` to `/map/voice.pak` on the SD card.\n2. Install and run O-NAV-Sync. Download map tiles, places, and roads for your area.\n3. Install and run O-NAV. Go outside, wait for a GPS fix, and pick a place.\n \nMap data is not included. O-NAV-Sync downloads only the area you choose. O-NAV does not need WiFi after that. Open source under the MIT licence.",
-    "cover": "https://m5burner-cdn.m5stack.com/community/2135435338439102465/2135441530846613505/2135441530850807809/cover/2135441530850807811.png",
-    "category": "cardputer-adv",
-    "tags": [
-      "Navigation & Tracking"
-    ],
-    "author": "Captain O",
-    "github": "https://github.com/1Captain101/pocketpilot",
-    "download": 2,
-    "versions": [
-      {
-        "version": "v1.0.0",
-        "version_id": "2135441530850807809",
-        "published_at": "2026-12-23",
-        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2135435338439102465/2135441530846613505/2135441530850807809/bin/2135441530850807810.bin",
-        "Fs": 1026512,
-        "as": 1026512,
-        "ao": 0,
-        "s": 0,
-        "nb": true,
-        "f": 0,
-        "f2": 0,
-        "install": {
-          "schema": 1,
-          "format": "app",
-          "target": "cardputer-adv",
-          "app": {
-            "source_offset": 0,
-            "image_size": 1026512,
-            "partition_size": 1026512,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 1026512,
-              "source_offset": 0,
-              "copy_size": 1026512,
-              "required": true
-            }
-          ],
-          "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-22T18:38:55Z",
-            "etag": "\"15F18E53E97A58ACE0BDFFE2291E06DC\"",
-            "last_modified": "Tue, 22 Dec 2026 18:25:10 GMT"
           }
         }
       }
@@ -165019,7 +165015,7 @@
     ],
     "author": "jlors26",
     "github": "https://github.com/Evil0ctopus/poseidon_adv",
-    "download": 39,
+    "download": 40,
     "versions": [
       {
         "version": "0.8.0",
@@ -165983,7 +165979,7 @@
     ],
     "author": "zephray",
     "github": "",
-    "download": 458,
+    "download": 459,
     "versions": [
       {
         "version": "0.3",
@@ -166461,7 +166457,7 @@
     "_id": "2095059328183689217",
     "fid": "2095059328183689217",
     "name": "PaperColor eInk Desk Terminal",
-    "description": "\ud83d\udd25 \u628a M5Stack PaperColor 4\" Spectra 6 \u5168\u5f69\u58a8\u6c34\u5c4f\u53d8\u6210\u684c\u9762\u300c\u7b2c\u4e09\u5c4f\u300d\u2014\u2014\u9ec4\u5386\u5929\u6c14 \u00b7 \u79d1\u6280\u65e9\u62a5 \u00b7 Anki \u8003\u70b9\u95ea\u5361 \u00b7 \u756a\u8304\u949f \u00b7 \u8bed\u97f3\u5f85\u529e \u00b7 \u73af\u5883\u4eea\u8868\u76d8\uff0c7 \u9875\u4e00\u5c4f\u638c\u63a7\uff01\r\n\r\n## \u529f\u80fd\u4eae\u70b9\r\n- \ud83d\uddd3\ufe0f **\u65e5\u5386\u9ec4\u5386**\uff1a\u519c\u5386/\u5e72\u652f/\u5b9c\u5fcc + \u5927\u5b57\u6708\u5386 + \u5b9e\u65f6\u5929\u6c14\r\n- \ud83d\udcf0 **\u8d44\u8baf\u65e9\u62a5**\uff1aIT\u4e4b\u5bb6 RSS \u79d1\u6280\u7cbe\u9009\uff0c\u6bcf\u65e5 10 \u6761\r\n- \ud83e\udde0 **\u8003\u70b9\u95ea\u5361**\uff1aAnki \u95f4\u9694\u8bb0\u5fc6\u7b97\u6cd5\uff0c\u6389\u7535\u4e0d\u4e22\u8fdb\u5ea6\r\n- \ud83c\udf45 **\u756a\u8304\u949f**\uff1a\u58a8\u6c34\u5c4f\u4f4e\u9891\u5237\u65b0\uff0c\u7edd\u4e0d\u95ea\u773c\r\n- \ud83c\udf99\ufe0f **\u8bed\u97f3\u5f85\u529e**\uff1a\u79bb\u7ebf\u4e2d\u6587 TTS + \u4e91\u7aef ASR\uff0c\u8bf4\u53e5\u8bdd\u5c31\u8bb0\u4e0b\r\n- \ud83d\udcca **\u4eea\u8868\u76d8**\uff1a\u6e29\u6e7f\u5ea6 / \u8bbe\u5907\u72b6\u6001 / \u5907\u8003\u5012\u8ba1\u65f6\r\n\r\n\ud83c\udf99 \u5168\u5c40\u8bed\u97f3\u52a9\u624b\u300c\u5c0f\u5f69\u300d\uff1a\u4efb\u610f\u9875\u957f\u6309 C\uff0c\u300c\u6253\u5f00\u65e5\u5386\u300d\u300c\u5f00\u59cb\u756a\u8304\u300d\u4e00\u53e5\u8bdd\u76f4\u8fbe\u3002\r\n\ud83c\udf19 \u771f\u00b72mA \u5f85\u673a\uff0c\u7eed\u822a 25~50 \u5929\uff1b\u58a8\u6c34\u5c4f\u4e0d\u95ea\u70c1\u3001\u4e0d\u70e7\u5c4f\uff0c\u5e38\u4eae\u4e00\u6574\u5e74\u3002\r\n\r\nEnglish: Turn your 4\" Spectra 6 full-color eInk into an all-in-one desk terminal \u2014 lunar calendar & weather, tech news RSS, spaced-repetition flashcards, Pomodoro, voice memos & dashboard. Fully offline Chinese TTS + voice assistant (long-press C), ~2mA ultra-low-power standby. Burn once, enjoy for years.\r\n\r\n\u26a1 \u9996\u6b21\u4f7f\u7528\uff1a\u5411 SD \u5361\u5199\u5165 `/config.ini`\uff08WiFi + token\uff09\uff0c\u8be6\u89c1 GitHub README\u3002",
+    "description": "\ud83d\udd25 \u628a M5Stack PaperColor 4\" Spectra 6 \u5168\u5f69\u58a8\u6c34\u5c4f\u53d8\u6210\u684c\u9762\u300c\u7b2c\u4e09\u5c4f\u300d\u2014\u2014\u9ec4\u5386\u5929\u6c14 \u00b7 \u79d1\u6280\u65e9\u62a5 \u00b7 Anki \u8003\u70b9\u95ea\u5361 \u00b7 \u756a\u8304\u949f \u00b7 \u8bed\u97f3\u5f85\u529e \u00b7 \u73af\u5883\u4eea\u8868\u76d8\uff0c7 \u9875\u4e00\u5c4f\u638c\u63a7\uff01\n\n## \u529f\u80fd\u4eae\u70b9\n- \ud83d\uddd3\ufe0f **\u65e5\u5386\u9ec4\u5386**\uff1a\u519c\u5386/\u5e72\u652f/\u5b9c\u5fcc + \u5927\u5b57\u6708\u5386 + \u5b9e\u65f6\u5929\u6c14\n- \ud83d\udcf0 **\u8d44\u8baf\u65e9\u62a5**\uff1aIT\u4e4b\u5bb6 RSS \u79d1\u6280\u7cbe\u9009\uff0c\u6bcf\u65e5 10 \u6761\n- \ud83e\udde0 **\u8003\u70b9\u95ea\u5361**\uff1aAnki \u95f4\u9694\u8bb0\u5fc6\u7b97\u6cd5\uff0c\u6389\u7535\u4e0d\u4e22\u8fdb\u5ea6\n- \ud83c\udf45 **\u756a\u8304\u949f**\uff1a\u58a8\u6c34\u5c4f\u4f4e\u9891\u5237\u65b0\uff0c\u7edd\u4e0d\u95ea\u773c\n- \ud83c\udf99\ufe0f **\u8bed\u97f3\u5f85\u529e**\uff1a\u79bb\u7ebf\u4e2d\u6587 TTS + \u4e91\u7aef ASR\uff0c\u8bf4\u53e5\u8bdd\u5c31\u8bb0\u4e0b\n- \ud83d\udcca **\u4eea\u8868\u76d8**\uff1a\u6e29\u6e7f\u5ea6 / \u8bbe\u5907\u72b6\u6001 / \u5907\u8003\u5012\u8ba1\u65f6\n\n\ud83c\udf99 \u5168\u5c40\u8bed\u97f3\u52a9\u624b\u300c\u5c0f\u5f69\u300d\uff1a\u4efb\u610f\u9875\u957f\u6309 C\uff0c\u300c\u6253\u5f00\u65e5\u5386\u300d\u300c\u5f00\u59cb\u756a\u8304\u300d\u4e00\u53e5\u8bdd\u76f4\u8fbe\u3002\n\ud83c\udf19 \u771f\u00b72mA \u5f85\u673a\uff0c\u7eed\u822a 25~50 \u5929\uff1b\u58a8\u6c34\u5c4f\u4e0d\u95ea\u70c1\u3001\u4e0d\u70e7\u5c4f\uff0c\u5e38\u4eae\u4e00\u6574\u5e74\u3002\n\nEnglish: Turn your 4\" Spectra 6 full-color eInk into an all-in-one desk terminal \u2014 lunar calendar & weather, tech news RSS, spaced-repetition flashcards, Pomodoro, voice memos & dashboard. Fully offline Chinese TTS + voice assistant (long-press C), ~2mA ultra-low-power standby. Burn once, enjoy for years.\n\n\u26a1 \u9996\u6b21\u4f7f\u7528\uff1a\u5411 SD \u5361\u5199\u5165 `/config.ini`\uff08WiFi + token\uff09\uff0c\u8be6\u89c1 GitHub README\u3002\n\n---\n**Author / \u4f5c\u8005**\uff1a\u5c0f\u7ea2\u4e66\uff1a**AI\u5c0f\u540c\u5b66** (RedNote: `AI\u5c0f\u540c\u5b66`)",
     "cover": "https://m5burner-cdn.m5stack.com/community/2095044650204258306/2095059328183689217/2095059328183689218/cover/2095059328183689220.jpg",
     "category": "paper-color",
     "tags": [
@@ -166534,9 +166530,7 @@
         }
       }
     ],
-    "esp": "s3",
-    "description_en": "\ud83d\udd25 Turn the M5Stack PaperColor 4\" Spectra 6 full-color ink screen into the desktop \"third screen\" - almanac weather \u00b7 Science and Technology Morning News \u00b7 Anki test flashcards \u00b7 Pomodoro \u00b7 Voice to-do \u00b7 Environmental dashboard, 7 pages of one-screen control!\n\r\n## Feature Highlights\n- \ud83d\uddd3\ufe0f **Calendar**: Lunar Calendar/Roads and Branches/Taboos + Large Character Monthly Calendar + Real-time Weather\n- \ud83d\udcf0 **Information Morning News**: IT House RSS technology selection, 10 items per day\n- \ud83e\udde0 **Test point flashcards**: Anki interval memory algorithm, no progress will be lost when the power is turned off\n- \ud83c\udf45 **Pomodoro**: The ink screen refreshes at a low frequency, never dazzling\n- \ud83c\udf99\ufe0f **Voice To-Do**: Offline Chinese TTS + Cloud ASR, write down what you say\n- \ud83d\udcca **Dashboard**: Temperature and humidity/Equipment status/Exam preparation countdown\n\r\n\ud83c\udf99 Global voice assistant \"Xiao Cai\": long press C on any page, \"Open Calendar\" and \"Start Pomodoro\" can be accessed directly in one sentence.\n\ud83c\udf19 True 2mA standby, 25~50 days of battery life; the ink screen does not flicker or burn out, and stays on for a whole year.\n\r\nEnglish: Turn your 4\" Spectra 6 full-color eInk into an all-in-one desk terminal \u2014 lunar calendar & weather, tech news RSS, spaced-repetition flashcards, Pomodoro, voice memos & dashboard. Fully offline Chinese TTS + voice assistant (long-press C), ~2mA ultra-low-power standby. Burn once, enjoy for years.\r\n\r\n\u26a1 First time use: Write `/config.ini` (WiFi + token) to the SD card, see GitHub README for details.",
-    "description_src": "\ud83d\udd25 \u628a M5Stack PaperColor 4\" Spectra 6 \u5168\u5f69\u58a8\u6c34\u5c4f\u53d8\u6210\u684c\u9762\u300c\u7b2c\u4e09\u5c4f\u300d\u2014\u2014\u9ec4\u5386\u5929\u6c14 \u00b7 \u79d1\u6280\u65e9\u62a5 \u00b7 Anki \u8003\u70b9\u95ea\u5361 \u00b7 \u756a\u8304\u949f \u00b7 \u8bed\u97f3\u5f85\u529e \u00b7 \u73af\u5883\u4eea\u8868\u76d8\uff0c7 \u9875\u4e00\u5c4f\u638c\u63a7\uff01\r\n\r\n## \u529f\u80fd\u4eae\u70b9\r\n- \ud83d\uddd3\ufe0f **\u65e5\u5386\u9ec4\u5386**\uff1a\u519c\u5386/\u5e72\u652f/\u5b9c\u5fcc + \u5927\u5b57\u6708\u5386 + \u5b9e\u65f6\u5929\u6c14\r\n- \ud83d\udcf0 **\u8d44\u8baf\u65e9\u62a5**\uff1aIT\u4e4b\u5bb6 RSS \u79d1\u6280\u7cbe\u9009\uff0c\u6bcf\u65e5 10 \u6761\r\n- \ud83e\udde0 **\u8003\u70b9\u95ea\u5361**\uff1aAnki \u95f4\u9694\u8bb0\u5fc6\u7b97\u6cd5\uff0c\u6389\u7535\u4e0d\u4e22\u8fdb\u5ea6\r\n- \ud83c\udf45 **\u756a\u8304\u949f**\uff1a\u58a8\u6c34\u5c4f\u4f4e\u9891\u5237\u65b0\uff0c\u7edd\u4e0d\u95ea\u773c\r\n- \ud83c\udf99\ufe0f **\u8bed\u97f3\u5f85\u529e**\uff1a\u79bb\u7ebf\u4e2d\u6587 TTS + \u4e91\u7aef ASR\uff0c\u8bf4\u53e5\u8bdd\u5c31\u8bb0\u4e0b\r\n- \ud83d\udcca **\u4eea\u8868\u76d8**\uff1a\u6e29\u6e7f\u5ea6 / \u8bbe\u5907\u72b6\u6001 / \u5907\u8003\u5012\u8ba1\u65f6\r\n\r\n\ud83c\udf99 \u5168\u5c40\u8bed\u97f3\u52a9\u624b\u300c\u5c0f\u5f69\u300d\uff1a\u4efb\u610f\u9875\u957f\u6309 C\uff0c\u300c\u6253\u5f00\u65e5\u5386\u300d\u300c\u5f00\u59cb\u756a\u8304\u300d\u4e00\u53e5\u8bdd\u76f4\u8fbe\u3002\r\n\ud83c\udf19 \u771f\u00b72mA \u5f85\u673a\uff0c\u7eed\u822a 25~50 \u5929\uff1b\u58a8\u6c34\u5c4f\u4e0d\u95ea\u70c1\u3001\u4e0d\u70e7\u5c4f\uff0c\u5e38\u4eae\u4e00\u6574\u5e74\u3002\r\n\r\nEnglish: Turn your 4\" Spectra 6 full-color eInk into an all-in-one desk terminal \u2014 lunar calendar & weather, tech news RSS, spaced-repetition flashcards, Pomodoro, voice memos & dashboard. Fully offline Chinese TTS + voice assistant (long-press C), ~2mA ultra-low-power standby. Burn once, enjoy for years.\r\n\r\n\u26a1 \u9996\u6b21\u4f7f\u7528\uff1a\u5411 SD \u5361\u5199\u5165 `/config.ini`\uff08WiFi + token\uff09\uff0c\u8be6\u89c1 GitHub README\u3002"
+    "esp": "s3"
   },
   {
     "_id": "1897200000000000148",
@@ -167613,7 +167607,7 @@
     "_id": "2128425323526402049",
     "fid": "2128425323526402049",
     "name": "PaperGraphCalc",
-    "description": "# PaperGraphCalc\n\nA graphing calculator firmware for the M5Stack PaperS3. Ported from my own project *Plotter-Z*\n\n## Modules\n\n- **Main** \u2014 Calculator with an 8-slot history. Expressions are typeset with fractions, roots, powers, integrals, sums and products; results are evaluated by the Plotter-Z formula core.\n- **Graph** \u2014 2D plotter with four function slots, Cartesian and polar modes, pan/zoom gestures, and axis/grid toggles.\n- **3D Graph** \u2014 Wireframe surface plotter with Cartesian `z=f(x,y)` or parametric `x/y/z(u,v)` definitions, touch camera controls, and box/axis/projection toggles.\n- **Implicit** \u2014 Implicit function plotting with interval arithmetic on a 160\u00d7160 canvas.\n- **Window** \u2014 Editor for the sampling ranges and grid counts of X/Y/Z/U/V.\n- **Menu / Info / Settings** \u2014 App launcher, device and battery information,\n    history clearing, saved-state deletion, and power-off.",
+    "description": "# PaperGraphCalc\n\nA graphing calculator firmware for the M5Stack PaperS3. Ported from my own project *Plotter-Z*\n\n## Modules\n\n- **Main** \u2014 Calculator with an 8-slot history. Expressions are typeset with fractions, roots, powers, integrals, sums and products; results are evaluated by the Plotter-Z formula core.\n- **Graph** \u2014 2D plotter with four function slots, Cartesian and polar modes, pan/zoom gestures, and axis/grid toggles.\n- **3D Graph** \u2014 Wireframe surface plotter with Cartesian `z=f(x,y)` or parametric `x/y/z(u,v)` definitions, touch camera controls, and box/axis/projection toggles.\n- **Implicit** \u2014 Implicit function plotting with interval arithmetic on a 160\u00d7160 canvas.\n- **Window** \u2014 Editor for the sampling ranges and grid counts of X/Y/Z/U/V.\n- **Program** \u2014 Interpreter-Z editor and runner. Open, create and save .iz programs on the SD card, edit them on-screen, and run them on a 160\u00d7160 canvas with Run/Stop. \n- **Menu / Info / Settings** \u2014 App launcher, device and battery information,\n    history clearing, saved-state deletion, and power-off.",
     "cover": "https://m5burner-cdn.m5stack.com/community/2128392455244787713/2128425323526402049/2128425323526402050/cover/2128425323526402052.png",
     "category": "paper-s3",
     "tags": [
@@ -172102,7 +172096,7 @@
     "_id": "2134228818061856769",
     "fid": "2134228818061856769",
     "name": "Pip-Boy 3000 Companion & Watch",
-    "description": "\u2622\ufe0f **Turn your M5Stack StopWatch (`C152`) into a glowing 466\u00d7466 AMOLED Pip-Boy 3000** \u2014 featuring the **classic blue-yellow color Vault Boy** (5 live animations), real RTC clock, IMU pedometer & `200 Hz` haptics that also pairs **wirelessly offline** with our **Fallout 1 CE Tab5** handheld!\n\n\u2622\ufe0f **\u628a M5Stack StopWatch \u5706\u8868\u53d8\u6210\u4f1a\u9707\u52a8\u7684\u5b9e\u4f53\u54d4\u54d4\u5c0f\u5b50\uff01** \u642d\u8f7d**\u7ecf\u5178\u84dd\u9ec4\u5f69\u8272\u54d4\u54d4\u5c0f\u5b50\uff085 \u7ec4\u7ecf\u5178\u56fa\u5b9a\u52a8\u753b\uff09**\u2014\u2014\u5355\u6234\u662f\u989c\u503c\u7206\u8868\u7684\u5e9f\u571f\u98ce\u65e5\u5e38\u8155\u8868\uff08\u771f\u65f6\u949f/\u8ba1\u6b65/4\u5957\u8367\u5149\u4e3b\u9898/\u606f\u5c4f `0 mA` \u7701\u7535\uff09\uff0c\u642d\u914d Tab5\u300a\u8f90\u5c04 1\u300b\u56fa\u4ef6\u66f4\u53ef\u7eaf\u79bb\u7ebf\u79d2\u8fde\uff0c\u62ac\u624b\u6309\u5b9e\u4f53\u952e\u76f4\u63a5\u65e0\u7ebf\u6253\u6cbb\u7597\u9488\u4e0e\u6362\u67aa\uff01\n\n---\n\n## \u2728 Works Great Solo \u2014 Legendary Paired with Tab5\n- \u231a **Standalone Daily Wristwatch (No Tab5 Needed)**:\n  - **6 swipeable 466\u00d7466 AMOLED CRT tabs**: Status Vitals, Medkit, Geiger Radar, Skilldex, Quest/Chrono, System.\n  - **Classic Color Vault Boy** with 5 smooth animated poses + **4 phosphor themes** (`Green` / `Amber` / `Blue` / `Emerald`) + instant **EN / \u7b80\u4f53\u4e2d\u6587** switch.\n  - Real **RTC clock**, daily **IMU pedometer**, and **142-day Water Chip countdown**.\n- \ud83d\udd0b **Symmetrical Ultra-Low-Power Wi-Fi**:\n  - Screen-off sleep completely shuts down Wi-Fi & ESP-NOW (**`0 mA` RF draw**).\n  - Awake-offline uses `WIFI_PS_MIN_MODEM` + tiered `3s \u2192 10s \u2192 20s` backoff; wake or any button press snaps back to instant `3s` fast-link!\n- \ud83d\udc89 **Live Offline Wireless Tab5 Companion (Zero Phone / Zero Router)**:\n  - Tap the Watch Switch **once** on our Tab5 **`Fallout 1 CE (BYO-DAT) \u2014 Tab5 HD`** firmware \u2192 auto-connects over direct SoftAP in `1\u20132s` (`WIFI_PS_NONE`, `<10 ms` latency).\n  - Real-time HP / AP / Rads / Ammo telemetry + **`200 Hz` physical Geiger counter & low-HP heartbeat vibrations**.\n  - **Top-Left Yellow Button (`BtnA`)**: 1-press wireless **Stimpak inject** (long-press `0.6s`: **RadAway**).\n  - **Top-Right Blue Button (`BtnB`)**: 1-press wireless **Swap Weapon Hand**.\n  - **Bottom-Right Red Button (`BtnC`)**: Short-press sleep / double-tap hardware power-off.\n\n---\n\n### \ud83c\udde8\ud83c\uddf3 \u7b80\u4f53\u4e2d\u6587 30 \u79d2\u4e0a\u624b\n1. M5Burner \u4e00\u952e\u70e7\u5f55\u672c\u56fa\u4ef6\u5230 **M5Stack StopWatch (`C152`)**\uff0c\u5f00\u673a\u5373\u53ef\u72ec\u7acb\u4f53\u9a8c\u7ecf\u5178\u84dd\u9ec4\u5f69\u8272\u54d4\u54d4\u5c0f\u5b50 6 \u9875\u8868\u76d8\u3001\u771f\u5b9e\u65f6\u949f\u4e0e\u8ba1\u6b65\uff1b\n2. \u642d\u914d Tab5 \u70e7\u5f55\u6211\u4eec\u7684 **`Fallout 1 CE (BYO-DAT) \u2014 Tab5 HD`** \u56fa\u4ef6\uff0c\u5728 Tab5 \u5de6\u4e0a\u72b6\u6001\u5361\u70b9\u5f00\u4e00\u6b21\u300c\u624b\u8868\u5f00\u5173\u300d\uff0c\u4e24\u53f0\u8bbe\u5907 1\u20132 \u79d2\u7eaf\u79bb\u7ebf\u81ea\u52a8\u79d2\u8fde\uff1b\n3. \u6b8b\u8840\u76f4\u63a5\u6309\u8868**\u5de6\u4e0a\u9ec4\u952e**\u65e0\u7ebf\u6253\u9488\u3001**\u53f3\u4e0a\u84dd\u952e**\u6362\u526f\u624b\u67aa\uff0c\u8fdb\u8f90\u5c04\u533a\u4f53\u9a8c\u771f\u5b9e **`200 Hz` \u76d6\u9769\u9707\u52a8**\uff01",
+    "description": "\u2622\ufe0f **Turn your M5Stack StopWatch (`C152`) into a glowing 466\u00d7466 AMOLED Pip-Boy 3000** \u2014 featuring the **classic blue-yellow color Vault Boy** (5 live animations), real RTC clock, IMU pedometer & `200 Hz` haptics that also pairs **wirelessly offline** with our **Fallout 1 CE Tab5** handheld!\n\n\u2622\ufe0f **\u628a M5Stack StopWatch \u5706\u8868\u53d8\u6210\u4f1a\u9707\u52a8\u7684\u5b9e\u4f53\u54d4\u54d4\u5c0f\u5b50\uff01** \u642d\u8f7d**\u7ecf\u5178\u84dd\u9ec4\u5f69\u8272\u54d4\u54d4\u5c0f\u5b50\uff085 \u7ec4\u7ecf\u5178\u56fa\u5b9a\u52a8\u753b\uff09**\u2014\u2014\u5355\u6234\u662f\u989c\u503c\u7206\u8868\u7684\u5e9f\u571f\u98ce\u65e5\u5e38\u8155\u8868\uff08\u771f\u65f6\u949f/\u8ba1\u6b65/4\u5957\u8367\u5149\u4e3b\u9898/\u606f\u5c4f `0 mA` \u7701\u7535\uff09\uff0c\u642d\u914d Tab5\u300a\u8f90\u5c04 1\u300b\u56fa\u4ef6\u66f4\u53ef\u7eaf\u79bb\u7ebf\u79d2\u8fde\uff0c\u62ac\u624b\u6309\u5b9e\u4f53\u952e\u76f4\u63a5\u65e0\u7ebf\u6253\u6cbb\u7597\u9488\u4e0e\u6362\u67aa\uff01\n\n---\n\n## \u2728 Works Great Solo \u2014 Legendary Paired with Tab5\n- \u231a **Standalone Daily Wristwatch (No Tab5 Needed)**:\n  - **6 swipeable 466\u00d7466 AMOLED CRT tabs**: Status Vitals, Medkit, Geiger Radar, Skilldex, Quest/Chrono, System.\n  - **Classic Color Vault Boy** with 5 smooth animated poses + **4 phosphor themes** (`Green` / `Amber` / `Blue` / `Emerald`) + instant **EN / \u7b80\u4f53\u4e2d\u6587** switch.\n  - Real **RTC clock**, daily **IMU pedometer**, and **142-day Water Chip countdown**.\n- \ud83d\udd0b **Symmetrical Ultra-Low-Power Wi-Fi**:\n  - Screen-off sleep completely shuts down Wi-Fi & ESP-NOW (**`0 mA` RF draw**).\n  - Awake-offline uses `WIFI_PS_MIN_MODEM` + tiered `3s \u2192 10s \u2192 20s` backoff; wake or any button press snaps back to instant `3s` fast-link!\n- \ud83d\udc89 **Live Offline Wireless Tab5 Companion (Zero Phone / Zero Router)**:\n  - Tap the Watch Switch **once** on our Tab5 **`Fallout 1 CE (BYO-DAT) \u2014 Tab5 HD`** firmware \u2192 auto-connects over direct SoftAP in `1\u20132s` (`WIFI_PS_NONE`, `<10 ms` latency).\n  - Real-time HP / AP / Rads / Ammo telemetry + **`200 Hz` physical Geiger counter & low-HP heartbeat vibrations**.\n  - **Top-Left Yellow Button (`BtnA`)**: 1-press wireless **Stimpak inject** (long-press `0.6s`: **RadAway**).\n  - **Top-Right Blue Button (`BtnB`)**: 1-press wireless **Swap Weapon Hand**.\n  - **Bottom-Right Red Button (`BtnC`)**: Short-press sleep / double-tap hardware power-off.\n\n---\n\n### \ud83c\udde8\ud83c\uddf3 \u7b80\u4f53\u4e2d\u6587 30 \u79d2\u4e0a\u624b\n1. M5Burner \u4e00\u952e\u70e7\u5f55\u672c\u56fa\u4ef6\u5230 **M5Stack StopWatch (`C152`)**\uff0c\u5f00\u673a\u5373\u53ef\u72ec\u7acb\u4f53\u9a8c\u7ecf\u5178\u84dd\u9ec4\u5f69\u8272\u54d4\u54d4\u5c0f\u5b50 6 \u9875\u8868\u76d8\u3001\u771f\u5b9e\u65f6\u949f\u4e0e\u8ba1\u6b65\uff1b\n2. \u642d\u914d Tab5 \u70e7\u5f55\u6211\u4eec\u7684 **`Fallout 1 CE (BYO-DAT) \u2014 Tab5 HD`** \u56fa\u4ef6\uff0c\u5728 Tab5 \u5de6\u4e0a\u72b6\u6001\u5361\u70b9\u5f00\u4e00\u6b21\u300c\u624b\u8868\u5f00\u5173\u300d\uff0c\u4e24\u53f0\u8bbe\u5907 1\u20132 \u79d2\u7eaf\u79bb\u7ebf\u81ea\u52a8\u79d2\u8fde\uff1b\n3. \u6b8b\u8840\u76f4\u63a5\u6309\u8868**\u5de6\u4e0a\u9ec4\u952e**\u65e0\u7ebf\u6253\u9488\u3001**\u53f3\u4e0a\u84dd\u952e**\u6362\u526f\u624b\u67aa\uff0c\u8fdb\u8f90\u5c04\u533a\u4f53\u9a8c\u771f\u5b9e **`200 Hz` \u76d6\u9769\u9707\u52a8**\uff01\n\n---\n**Author / \u4f5c\u8005**\uff1a\u5c0f\u7ea2\u4e66\uff1a**AI\u5c0f\u540c\u5b66** (RedNote: `AI\u5c0f\u540c\u5b66`)",
     "cover": "https://m5burner-cdn.m5stack.com/community/2095044650204258306/2134228818061856769/2134228818061856770/cover/2134228818061856772.gif",
     "category": "stopwatch",
     "tags": [
@@ -172160,9 +172154,7 @@
         }
       }
     ],
-    "esp": "s3",
-    "description_en": "\u2622\ufe0f **Turn your M5Stack StopWatch (`C152`) into a glowing 466\u00d7466 AMOLED Pip-Boy 3000** \u2014 featuring the **classic blue-yellow color Vault Boy** (5 live animations), real RTC clock, IMU pedometer & `200 Hz` haptics that also pairs **wirelessly offline** with our **Fallout 1 CE Tab5** handheld!\n\n\u2622\ufe0f **Turn the M5Stack StopWatch round watch into a vibrating physical Pip-Boy! ** Equipped with **classic blue and yellow color Pip-Boy (5 sets of classic fixed animations)** - when worn alone, it is a wasteland-style daily watch with outstanding appearance (real clock/pedometer/4 sets of fluorescent themes/snap screen `0 mA` power saving). With Tab5 \"Fallout 1\" firmware, it can be connected in seconds offline, and you can press the physical button to directly inject medical needles and change guns wirelessly!\n\n---\n\n## \u2728 Works Great Solo \u2014 Legendary Paired with Tab5\n- \u231a **Standalone Daily Wristwatch (No Tab5 Needed)**:\n  - **6 swipeable 466\u00d7466 AMOLED CRT tabs**: Status Vitals, Medkit, Geiger Radar, Skilldex, Quest/Chrono, System.\n- **Classic Color Vault Boy** with 5 smooth animated poses + **4 phosphor themes** (`Green` / `Amber` / `Blue` / `Emerald`) + instant **EN / \u7b80\u4f53\u4e2d\u6587** switch.\n  - Real **RTC clock**, daily **IMU pedometer**, and **142-day Water Chip countdown**.\n- \ud83d\udd0b **Symmetrical Ultra-Low-Power Wi-Fi**:\n- Screen-off sleep completely shuts down Wi-Fi & ESP-NOW (**`0 mA` RF draw**).\n  - Awake-offline uses `WIFI_PS_MIN_MODEM` + tiered `3s \u2192 10s \u2192 20s` backoff; wake or any button press snaps back to instant `3s` fast-link!\n- \ud83d\udc89 **Live Offline Wireless Tab5 Companion (Zero Phone / Zero Router)**:\n  - Tap the Watch Switch **once** on our Tab5 **`Fallout 1 CE (BYO-DAT) \u2014 Tab5 HD`** firmware \u2192 auto-connects over direct SoftAP in `1\u20132s` (`WIFI_PS_NONE`, `<10 ms` latency).\n  - Real-time HP / AP / Rads / Ammo telemetry + **`200 Hz` physical Geiger counter & low-HP heartbeat vibrations**.\n  - **Top-Left Yellow Button (`BtnA`)**: 1-press wireless **Stimpak inject** (long-press `0.6s`: **RadAway**).\n  - **Top-Right Blue Button (`BtnB`)**: 1-press wireless **Swap Weapon Hand**.\n  - **Bottom-Right Red Button (`BtnC`)**: Short-press sleep / double-tap hardware power-off.\n\n---\n\n### \ud83c\udde8\ud83c\uddf3 Simplified Chinese 30 seconds to get started\n1. M5Burner burns this firmware to **M5Stack StopWatch (`C152`)** with one click, and you can independently experience the classic blue and yellow color Pip-Boy 6-page watch face, real clock and step counting after booting;\n2. Use Tab5 to burn our **`Fallout 1 CE (BYO-DAT) \u2014 Tab5 HD`** firmware, click on the \"watch switch\" on the upper left status card of Tab5, and the two devices will connect automatically in 1-2 seconds purely offline;\n3. Directly press the **upper left yellow button** for wireless injection when the remaining blood is on the table, **the upper right blue button** to change the secondary pistol, and enter the radiation zone to experience the real **`200 Hz` Geiger vibration**!",
-    "description_src": "\u2622\ufe0f **Turn your M5Stack StopWatch (`C152`) into a glowing 466\u00d7466 AMOLED Pip-Boy 3000** \u2014 featuring the **classic blue-yellow color Vault Boy** (5 live animations), real RTC clock, IMU pedometer & `200 Hz` haptics that also pairs **wirelessly offline** with our **Fallout 1 CE Tab5** handheld!\n\n\u2622\ufe0f **\u628a M5Stack StopWatch \u5706\u8868\u53d8\u6210\u4f1a\u9707\u52a8\u7684\u5b9e\u4f53\u54d4\u54d4\u5c0f\u5b50\uff01** \u642d\u8f7d**\u7ecf\u5178\u84dd\u9ec4\u5f69\u8272\u54d4\u54d4\u5c0f\u5b50\uff085 \u7ec4\u7ecf\u5178\u56fa\u5b9a\u52a8\u753b\uff09**\u2014\u2014\u5355\u6234\u662f\u989c\u503c\u7206\u8868\u7684\u5e9f\u571f\u98ce\u65e5\u5e38\u8155\u8868\uff08\u771f\u65f6\u949f/\u8ba1\u6b65/4\u5957\u8367\u5149\u4e3b\u9898/\u606f\u5c4f `0 mA` \u7701\u7535\uff09\uff0c\u642d\u914d Tab5\u300a\u8f90\u5c04 1\u300b\u56fa\u4ef6\u66f4\u53ef\u7eaf\u79bb\u7ebf\u79d2\u8fde\uff0c\u62ac\u624b\u6309\u5b9e\u4f53\u952e\u76f4\u63a5\u65e0\u7ebf\u6253\u6cbb\u7597\u9488\u4e0e\u6362\u67aa\uff01\n\n---\n\n## \u2728 Works Great Solo \u2014 Legendary Paired with Tab5\n- \u231a **Standalone Daily Wristwatch (No Tab5 Needed)**:\n  - **6 swipeable 466\u00d7466 AMOLED CRT tabs**: Status Vitals, Medkit, Geiger Radar, Skilldex, Quest/Chrono, System.\n  - **Classic Color Vault Boy** with 5 smooth animated poses + **4 phosphor themes** (`Green` / `Amber` / `Blue` / `Emerald`) + instant **EN / \u7b80\u4f53\u4e2d\u6587** switch.\n  - Real **RTC clock**, daily **IMU pedometer**, and **142-day Water Chip countdown**.\n- \ud83d\udd0b **Symmetrical Ultra-Low-Power Wi-Fi**:\n  - Screen-off sleep completely shuts down Wi-Fi & ESP-NOW (**`0 mA` RF draw**).\n  - Awake-offline uses `WIFI_PS_MIN_MODEM` + tiered `3s \u2192 10s \u2192 20s` backoff; wake or any button press snaps back to instant `3s` fast-link!\n- \ud83d\udc89 **Live Offline Wireless Tab5 Companion (Zero Phone / Zero Router)**:\n  - Tap the Watch Switch **once** on our Tab5 **`Fallout 1 CE (BYO-DAT) \u2014 Tab5 HD`** firmware \u2192 auto-connects over direct SoftAP in `1\u20132s` (`WIFI_PS_NONE`, `<10 ms` latency).\n  - Real-time HP / AP / Rads / Ammo telemetry + **`200 Hz` physical Geiger counter & low-HP heartbeat vibrations**.\n  - **Top-Left Yellow Button (`BtnA`)**: 1-press wireless **Stimpak inject** (long-press `0.6s`: **RadAway**).\n  - **Top-Right Blue Button (`BtnB`)**: 1-press wireless **Swap Weapon Hand**.\n  - **Bottom-Right Red Button (`BtnC`)**: Short-press sleep / double-tap hardware power-off.\n\n---\n\n### \ud83c\udde8\ud83c\uddf3 \u7b80\u4f53\u4e2d\u6587 30 \u79d2\u4e0a\u624b\n1. M5Burner \u4e00\u952e\u70e7\u5f55\u672c\u56fa\u4ef6\u5230 **M5Stack StopWatch (`C152`)**\uff0c\u5f00\u673a\u5373\u53ef\u72ec\u7acb\u4f53\u9a8c\u7ecf\u5178\u84dd\u9ec4\u5f69\u8272\u54d4\u54d4\u5c0f\u5b50 6 \u9875\u8868\u76d8\u3001\u771f\u5b9e\u65f6\u949f\u4e0e\u8ba1\u6b65\uff1b\n2. \u642d\u914d Tab5 \u70e7\u5f55\u6211\u4eec\u7684 **`Fallout 1 CE (BYO-DAT) \u2014 Tab5 HD`** \u56fa\u4ef6\uff0c\u5728 Tab5 \u5de6\u4e0a\u72b6\u6001\u5361\u70b9\u5f00\u4e00\u6b21\u300c\u624b\u8868\u5f00\u5173\u300d\uff0c\u4e24\u53f0\u8bbe\u5907 1\u20132 \u79d2\u7eaf\u79bb\u7ebf\u81ea\u52a8\u79d2\u8fde\uff1b\n3. \u6b8b\u8840\u76f4\u63a5\u6309\u8868**\u5de6\u4e0a\u9ec4\u952e**\u65e0\u7ebf\u6253\u9488\u3001**\u53f3\u4e0a\u84dd\u952e**\u6362\u526f\u624b\u67aa\uff0c\u8fdb\u8f90\u5c04\u533a\u4f53\u9a8c\u771f\u5b9e **`200 Hz` \u76d6\u9769\u9707\u52a8**\uff01"
+    "esp": "s3"
   },
   {
     "_id": "1897200000000000814",
@@ -172969,7 +172961,7 @@
     "name": "PoE CAM Web Camera",
     "description": "Use Serial Monitor to get the device IP (DHCP)\r\nUse a browser to access the URL to get the picture\r\nCapture URL: 192.168.xxx.xxx\r\nStream URL: 192.168.xxx.xxx/stream",
     "cover": "https://m5burner-cdn.m5stack.com/cover/5d61734b9104b1d89bb3ed18518d78b4.jpg",
-    "category": "timercam",
+    "category": "unit-poe-cam",
     "tags": [
       "Camera & Vision"
     ],
@@ -172991,7 +172983,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "timercam",
+          "target": "unit-poe-cam",
           "app": {
             "source_offset": 65536,
             "image_size": 1167440,
@@ -182153,7 +182145,7 @@
     ],
     "author": "shinemoon",
     "github": "https://github.com/shinemoon/M5ReadPaper",
-    "download": 1712,
+    "download": 1713,
     "versions": [
       {
         "version": "V1.7.7.7",
@@ -207185,6 +207177,83 @@
     "esp": "s3"
   },
   {
+    "_id": "2135558589307850754",
+    "fid": "2135558589307850754",
+    "name": "StickS3 AI Quota Stocks Monitor",
+    "description": "StickS3 AI \u989d\u5ea6\u76d1\u63a7 \u2014 \u591a\u5382\u5546 AI \u989d\u5ea6 / Token + \u80a1\u7968\u52a8\u6001 + ECO \u8282\u80fd + Web \u540e\u53f0\u7ba1\u7406\uff08\u76f4\u8fde\uff0c\u65e0\u9700\u7f51\u5173\uff09\n\n\u9762\u5411 M5Stack StickS3\uff08ESP32-S3 / 8MB Flash + 8MB PSRAM / ST7789P3 135\u00d7240 \u5c4f\uff09\u7684\u72ec\u7acb\u56fa\u4ef6\uff1a\u8bbe\u5907\u81ea\u5df1\u8fde WiFi\u3001\u81ea\u5df1\u8d70 HTTPS \u5411\u5382\u5546\u67e5\u8be2\u989d\u5ea6\u3001\u62c9\u53d6\u80a1\u7968\u884c\u60c5\uff0cAPI Key / \u65e5\u5fd7 / \u8d8b\u52bf / \u81ea\u9009\u80a1\u5168\u90e8\u5b58\u5728\u8bbe\u5907\u672c\u5730 LittleFS\uff0c\u4e0d\u4f9d\u8d56\u5c40\u57df\u7f51\u6865\u63a5\u3002\n\n\u3010\u652f\u6301\u7684 AI \u5382\u5546\u3011 \u00b7 MiniMax \u8ba2\u9605 Key\uff08sk-cp-\uff09\uff1a5 \u5c0f\u65f6\u9650\u989d + \u5468\u9650\u989d \u4e24\u5f20\u73af\u5f62\u5361\u7247\uff08\u5df2\u7528%\u3001\u5269\u4f59%\u3001\u91cd\u7f6e\u65f6\u95f4\u4e0e\u5012\u8ba1\u65f6\uff09 \u00b7 MiniMax \u6309\u91cf Key\uff08sk-api-\uff09\u3001DeepSeek\u3001Kimi\u3001\u7845\u57fa\u6d41\u52a8\u3001OpenRouter\uff1a\u4f59\u989d / \u8d60\u91d1 \u00b7 \u8c46\u5305\u65b9\u821f\uff08Volcengine Ark\uff09\uff1a\u4ec5\u4fdd\u5b58 Key\uff08\u6682\u65e0\u516c\u5f00\u4f59\u989d\u63a5\u53e3\uff09 \u6700\u591a\u4fdd\u5b58 8 \u4e2a\u8d26\u53f7\uff0c\u53ef\u81ea\u5b9a\u4e49\u663e\u793a\u540d\u4e0e\u533a\u57df\uff08\u56fd\u5185 / \u56fd\u9645\uff09\u3002\n\n\u3010\u5c0f\u5c4f\u4eea\u8868\u76d8\u3011 \u00b7 1:1 \u50cf\u7d20\u70b9\u9635\u5b57\u4f53\uff08Fusion Pixel 10px \u542b GB2312 \u5168\u91cf + Ark Pixel 12px\uff0cSIL OFL 1.1\uff09\uff0c6 \u4e3b\u9898\u96f6\u504f\u8272\uff1aAurora / Ocean / Amber / Violet / Mono / Paper \u00b7 \u6447\u4e00\u6447\uff08IMU\uff09\u5207\u6362\u4e3b\u9898\uff1bKEY1 \u77ed\u6309\u7ffb\u9875 / \u957f\u6309\u56de\u9996\u9875\uff1bKEY2 \u77ed\u6309\u7acb\u5373\u5237\u65b0 / \u957f\u6309\u8fdb\u5165\u914d\u7f51 \u00b7 \u8d26\u53f7\u9875\uff085H / \u5468\u53cc\u73af + \u5e95\u90e8\u884c\u60c5\u8f6e\u64ad\u6761\uff09\u00b7 \u4e2a\u80a1\u8be6\u60c5\u9875\uff08\u73b0\u4ef7\u3001\u6da8\u8dcc\u3001\u5206\u65f6\u9762\u79ef\u56fe\u3001\u4eca\u5f00/\u6700\u9ad8/\u6700\u4f4e/\u6628\u6536/\u6362\u624b/\u6210\u4ea4\uff09\u00b7 \u81ea\u9009\u5217\u8868 \u00b7 \u8d8b\u52bf\u9875\uff0824h \u6298\u7ebf + 7 \u65e5\u5cf0\u503c\u67f1\u72b6\u56fe\uff09\u00b7 \u660e\u7ec6\u9875 \u00b7 ECO \u8282\u80fd\u9875 \u00b7 \u8bbe\u5907\u9875 \u00b7 \u914d\u7f51\u9875\uff08\u4e8c\u7ef4\u7801 + \u8bbf\u95ee\u7801\uff09 \u00b7 \u9875\u6570 = N \u4e2a\u8d26\u53f7\u9875 + M \u652f\u4e2a\u80a1\u9875 + \u81ea\u9009/\u8d8b\u52bf/\u660e\u7ec6/ECO/\u8bbe\u5907 5 \u9875\uff08\u6700\u591a 8+8+5 = 21 \u9875\uff0c\u9ed8\u8ba4 1 \u8d26\u53f7 + 4 \u81ea\u9009\u5171 10 \u9875\uff09\n\n\u3010\u80a1\u7968\u52a8\u6001\u3011 \u00b7 \u81ea\u9009\u6700\u591a 8 \u652f\uff1aA\u80a1\uff08sh/sz + 6 \u4f4d\uff0c\u7eaf 6 \u4f4d\u81ea\u52a8\u5224\u522b\uff09\u3001\u6e2f\u80a1\uff08hk + 4\\~5 \u4f4d\u8865\u9f50\uff09\u3001\u7f8e\u80a1\uff08us + \u4ee3\u7801\uff09 \u00b7 \u817e\u8baf\u884c\u60c5\u6279\u91cf\u5feb\u7167\uff08GBK\u2192UTF-8\uff09+ \u817e\u8baf\u5206\u65f6\u4e3a\u4e3b\u6e90\uff08\u7f8e\u80a1\u8d70 usMinute\uff09\uff0c\u5931\u8d25\u56de\u9000\u4e1c\u65b9\u8d22\u5bcc\uff0c\u518d\u5931\u8d25\u4fdd\u7559\u65e7\u503c\u6807\u300c\u65e7\u6570\u636e\u300d \u00b7 \u4ea4\u6613\u65f6\u6bb5 30s \u5237\u65b0\u3001\u4f11\u5e02 5 \u5206\u949f\uff1b\u7ea2\u6da8\u7eff\u8dcc\uff1b\u5f02\u52a8\u8702\u9e23\uff08\u9ed8\u8ba4 |\u6da8\u8dcc\u5e45| \u2265 3%\uff0c22:00\u201308:00 \u9759\u9ed8\uff09\n\n\u3010ECO-S3 \u8282\u80fd\u72b6\u6001\u673a\u3011 \u00b7 ACTIVE\uff08200 \u4eae\u5ea6 / 240MHz / WiFi \u5e38\u8fde\uff09\u2192 15s \u65e0\u64cd\u4f5c\u4e14\u4ea4\u6613\u65f6\u6bb5 ECO\uff0890 \u4eae\u5ea6 / 80MHz / WiFi modem sleep\uff09\u2192 \u767d\u5929\u975e\u4ea4\u6613 DOZE\uff08\u7184\u5c4f 80MHz\uff09\u2192 23:00\u201307:00 \u975e\u4ea4\u6613 HIBERNATE\uff08\u7184\u5c4f\u8f7b\u7761\uff0cKEY1/KEY2 \u6216\u5b9a\u65f6\u5668\u5524\u9192\uff09 \u00b7 \u5145\u7535\u6216\u64cd\u4f5c\u65f6\u4fdd\u6301 ACTIVE\uff1b\u72b6\u6001\u5207\u6362 2.5s \u9632\u6296 + 15s \u5145\u7535\u7c98\u6ede\uff0c\u907f\u514d\u6beb\u79d2\u7ea7\u632f\u8361\n\n\u3010\u914d\u7f51\u4e0e Web \u540e\u53f0\u7ba1\u7406\u3011 \u00b7 \u9996\u6b21\u4f7f\u7528\u6216\u5df2\u4fdd\u5b58 WiFi \u627e\u4e0d\u5230\u65f6\uff0c2\\~3 \u79d2\u5185\u81ea\u52a8\u8fdb\u5165\u914d\u7f51\u70ed\u70b9\u5e76\u5728\u5c4f\u5e55\u663e\u793a\u4e8c\u7ef4\u7801\uff1b\u957f\u6309 KEY2 \u4e5f\u53ef\u624b\u52a8\u8fdb\u5165 \u00b7 \u624b\u673a\u626b\u63cf\u5c4f\u5e55\u4e8c\u7ef4\u7801\u8fde\u63a5 MMX-Setup-xxxx \u70ed\u70b9 \u2192 \u6d4f\u89c8\u5668\u6253\u5f00 <http://192.168.4.1/> \u2192 \u8f93\u5165 8 \u4f4d\u8bbf\u95ee\u7801 \u00b7 \u95e8\u6237 5 \u4e2a\u6807\u7b7e\uff1a\u8d26\u53f7 / \u80a1\u7968 / WiFi / \u65e5\u5fd7 / \u8bbe\u5907 \u2014\u2014 \u626b\u63cf\u5e76\u8fde\u63a5 2.4GHz WiFi\u3001\u589e\u5220\u6539\u591a\u5382\u5546 API Key\uff08\u5bc6\u94a5\u8131\u654f\u53ea\u56de\u663e\u5c3e\u53f7\uff09\u3001\u80a1\u7968\u81ea\u9009\u589e\u5220\u4e0e\u4e0a\u4e0b\u6392\u5e8f\u3001\u67e5\u770b/\u4e0b\u8f7d/\u6e05\u7a7a\u65e5\u5fd7\u3001\u8bbe\u7f6e\u4e3b\u9898 / \u8f6e\u8be2\u95f4\u9694 / IMU / \u8702\u9e23 / ECO \u8282\u80fd / \u80a1\u7968\u5f02\u52a8\u63d0\u9192\u9608\u503c\u3001\u8fdb\u5165\u914d\u7f51\u70ed\u70b9 / \u91cd\u542f / \u6062\u590d\u51fa\u5382 \u00b7 STA \u6a21\u5f0f\u4e0b\u6d4f\u89c8\u5668\u8bbf\u95ee http\\://<\u8bbe\u5907IP>/ \u7ee7\u7eed\u7ba1\u7406\uff08PIN \u6bcf\u6b21\u91cd\u542f\u968f\u673a\uff0c\u89c1\u8bbe\u5907\u300c\u8bbe\u5907\u300d\u9875\u6216\u4e32\u53e3 pin \u547d\u4ee4\uff09\n\n\u3010\u9996\u6b21\u4f7f\u7528\u3011\n\n1. \u70e7\u5f55\u5b8c\u6210\u540e\u8bbe\u5907\u8fdb\u5165\u914d\u7f51\u70ed\u70b9\u6a21\u5f0f\uff08\u5c4f\u5e55\u663e\u793a\u70ed\u70b9\u4e8c\u7ef4\u7801\u4e0e 8 \u4f4d\u8bbf\u95ee\u7801\uff09\n1. \u624b\u673a\u626b\u7801\u8fde\u63a5 MMX-Setup-xxxx \u2192 \u6d4f\u89c8\u5668\u6253\u5f00 <http://192.168.4.1/> \u2192 \u8f93\u5165\u8bbf\u95ee\u7801\n1. \u300cWiFi\u300d\u9875\u626b\u63cf\u5e76\u8fde\u63a5 2.4GHz \u7f51\u7edc \u2192 \u300c\u8d26\u53f7\u300d\u9875\u9009\u62e9\u5382\u5546\u5e76\u7c98\u8d34 API Key \u2192 \u4fdd\u5b58\n1. \u8bbe\u5907\u81ea\u52a8\u91cd\u542f\u8fdb\u5165\u4eea\u8868\u76d8\u6a21\u5f0f\uff1b\u300c\u80a1\u7968\u300d\u9875\u53ef\u589e\u5220/\u6392\u5e8f\u81ea\u9009\n\n\u3010\u8bf4\u660e\u3011 \u00b7 \u70e7\u5f55\u6587\u4ef6\u4e3a\u5408\u5e76\u56fa\u4ef6\uff080x0 \u8d77\uff0c8MB Flash\uff09\uff0cM5Burner \u76f4\u63a5\u9009\u62e9\u672c\u56fa\u4ef6\u70e7\u5f55\u5373\u53ef \u00b7 \u4ec5\u652f\u6301 2.4GHz WiFi\uff1b\u8bbe\u5907\u9700\u80fd\u8bbf\u95ee\u5bf9\u5e94\u5382\u5546 API \u00b7 \u8c46\u5305\u65b9\u821f\u6682\u65e0\u516c\u5f00\u4f59\u989d\u67e5\u8be2\u63a5\u53e3\uff1b12px \u4e2a\u522b\u751f\u50fb\u5b57\u81ea\u52a8\u56de\u9000 10px \u5b57\u5f62 \u00b7 \u5408\u5e76\u56fa\u4ef6\u70e7\u5f55\u4f1a\u91cd\u7f6e NVS\uff08WiFi / \u4e3b\u9898\u7b49\u8bbe\u7f6e\uff09\uff0cLittleFS \u4e2d\u7684\u8d26\u53f7\u3001Key\u3001\u81ea\u9009\u4e0e\u65e5\u5fd7\u4f4d\u4e8e 0x610000 \u8d77\u7684\u5206\u533a\uff0c\u901a\u5e38\u4fdd\u7559\n\nGitHub\uff08\u6e90\u7801 / \u66f4\u65b0 / \u70e7\u5f55\u8bf4\u660e / \u622a\u56fe\uff09\uff1a<https://github.com/sipjjeo/sticks3-ai-quota-monitor> Release v0.5.1\uff1a<https://github.com/sipjjeo/sticks3-ai-quota-monitor/releases/tag/v0.5.1>",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2127290651136274433/2135558589307850754/2135558589307850755/cover/2135558589307850757.png",
+    "category": "sticks3",
+    "tags": [
+      "Tools",
+      "Productivity",
+      "AI & Assistants",
+      "Utilities"
+    ],
+    "author": "michael wxh",
+    "github": "https://github.com/sipjjeo/sticks3-ai-quota-monitor",
+    "download": 0,
+    "versions": [
+      {
+        "version": "0.5.1",
+        "version_id": "2135558589307850755",
+        "published_at": "2026-12-23",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2127290651136274433/2135558589307850754/2135558589307850755/bin/2135558589307850756.bin",
+        "Fs": 2223040,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 2157504,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "sticks3",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 2157504,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 2157504,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 2031616,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-23T02:39:10Z",
+            "etag": "\"0E7E1F6740581D1FD52B5B39D2758C81\"",
+            "last_modified": "Wed, 23 Dec 2026 02:10:19 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
     "_id": "1897200000000003088",
     "fid": "1897200000000003088",
     "name": "StickS3 Banana Boxing",
@@ -207266,7 +207335,7 @@
     "_id": "2134359212321050626",
     "fid": "2134359212321050626",
     "name": "StickS3 Freedoom",
-    "description": "To our knowledge, this is the first standalone Freedoom port for M5Stack StickS3 with all nine maps of Episode 1.\n\nPlay the first episode of Freedoom: Phase 1 on M5Stack StickS3 (K150). Nine maps fit in the built-in 8 MB flash. No microSD or external controller needed.\n\n- A starts the game and fires.\n- Hold B to walk forward. Tilt left or right to turn.\n- Tap B once to use a door or switch. Tap B four times quickly for the menu.\n- In the menu, tilt to navigate, A to select, B to go back. Hold B then press A in the menu to recenter.\n\nBack up your device before flashing. This full image replaces the partition table, application and flash data.\n\nBased on doomgeneric and M5Doom. [Source code and GPL license](https://github.com/morozovadarya2008-byte/StickS3-Freedoom/tree/v0.2.0) \u00b7 [Freedoom license](https://github.com/morozovadarya2008-byte/StickS3-Freedoom/blob/v0.2.0/Freedoom-LICENSE.txt) \u00b7 [Credits](https://github.com/morozovadarya2008-byte/StickS3-Freedoom/blob/v0.2.0/Freedoom-CREDITS.txt)\n\n[Watch the StickS3 gameplay video (MP4, 1:31)](https://github.com/morozovadarya2008-byte/StickS3-Freedoom/releases/download/v0.2.0/StickS3-Freedoom-demo.mp4)",
+    "description": "To our knowledge, this is the world's first playable port of the DOOM engine for M5StickS3.\n\nPlay the first episode of Freedoom: Phase 1 on M5Stack StickS3 (K150). Nine maps fit in the built-in 8 MB flash. No microSD or external controller needed.\n\n- A starts the game and fires.\n- Hold B to walk forward. Tilt left or right to turn.\n- Tap B once to use a door or switch. Tap B four times quickly for the menu.\n- In the menu, tilt to navigate, A to select, B to go back. Hold B then press A in the menu to recenter.\n\nBack up your device before flashing. This full image replaces the partition table, application and flash data.\n\nBased on doomgeneric and M5Doom. [Source code and GPL license](https://github.com/morozovadarya2008-byte/StickS3-Freedoom/tree/v0.2.0) \u00b7 [Freedoom license](https://github.com/morozovadarya2008-byte/StickS3-Freedoom/blob/v0.2.0/Freedoom-LICENSE.txt) \u00b7 [Credits](https://github.com/morozovadarya2008-byte/StickS3-Freedoom/blob/v0.2.0/Freedoom-CREDITS.txt)\n\n[Watch the StickS3 gameplay video (MP4, 1:31)](https://github.com/morozovadarya2008-byte/StickS3-Freedoom/releases/download/v0.2.0/StickS3-Freedoom-demo.mp4)",
     "cover": "https://m5burner-cdn.m5stack.com/community/2133672597073031170/2134359212321050626/2134359212325244929/cover/2134359212325244931.png",
     "category": "sticks3",
     "tags": [
@@ -215900,11 +215969,11 @@
         "published_at": "2026-12-23",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2135482955936206850/2135486160153776129/2135486160153776130/bin/2135486160153776131.bin",
         "Fs": 2560000,
+        "as": 2428928,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 131072,
-        "as": 2428928,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -262718,7 +262787,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 4602,
+    "download": 4603,
     "versions": [
       {
         "version": "v2.1.4",
@@ -418058,7 +418127,7 @@
     "name": "Unit PoE CAM-W HA Camera",
     "description": "Unit PoE CAM-W HA Camera turns Unit PoE CAM-W into a Home Assistant wired camera. It uses W5500 Ethernet networking and exposes an OV3660 camera, the onboard button and a status LED. Wi-Fi is disabled by default so the device operates as a fixed Ethernet or PoE camera node.\n\nAfter flashing, connect the device to your Ethernet network. Add it to Home Assistant using the ESPHome integration. Wi-Fi is not enabled by default in this firmware; the device is intended to use its W5500 Ethernet interface.",
     "cover": "https://m5burner-cdn.m5stack.com/community/1/2127667893305651202/2127667893305651203/cover/2127667893305651205.png",
-    "category": "timercam",
+    "category": "unit-poe-cam",
     "tags": [
       "Home Assistant",
       "Development & Learning"
@@ -418081,7 +418150,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "timercam",
+          "target": "unit-poe-cam",
           "app": {
             "source_offset": 65536,
             "image_size": 511712,
@@ -418128,7 +418197,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 65,
+    "download": 66,
     "versions": [
       {
         "version": "v1.0.0",
@@ -423435,7 +423504,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/wifi-sapper",
-    "download": 270,
+    "download": 271,
     "versions": [
       {
         "version": "0.1.0",
@@ -423742,7 +423811,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/wifi-sapper",
-    "download": 270,
+    "download": 271,
     "versions": [
       {
         "version": "0.1.0",
@@ -424299,7 +424368,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/wifi-sapper",
-    "download": 141,
+    "download": 142,
     "versions": [
       {
         "version": "0.1.0",
@@ -427775,7 +427844,7 @@
     ],
     "author": "sunwoods",
     "github": "https://github.com/sunwoods",
-    "download": 1430,
+    "download": 1431,
     "versions": [
       {
         "version": "Baseline",
@@ -430519,7 +430588,7 @@
     "_id": "2117663904771964930",
     "fid": "2117663904771964930",
     "name": "ZILLASTICK S3",
-    "description": "ZILLASTICK S3 is a custom offensive security firmware for the M5Stick S3 + Pingequa RF Pack S3 v1. Built from scratch \u2014 not a fork.\n\nFeatures: WiFi attacks (deauth, evil twin, handshake capture), BLE scanning, Sub-GHz RF (CC1101), 2.4GHz (NRF24), Bad USB payloads, file manager, remote control mode, and a web flasher for easy updates.\n\nDesigned for authorized penetration testing and security research only.\n\nAfter first time burning, restart the Stick S3 and wait about 10 seconds for boot to complete. This is a one time delay.",
+    "description": "ZILLASTICK S3 is a custom offensive security firmware for the M5Stick S3 + Pingequa RF Pack (S3 v1 and 924). Built from scratch \u2014 not a fork.\n\nFeatures: WiFi attacks (deauth, evil twin, handshake capture), BLE scanning, Sub-GHz RF (CC1101 \u2014 433/868/915 MHz with manual band select), 2.4GHz (NRF24), Flipper .sub import/export, SD card storage (RF Pack 924), Bad USB payloads, recon sweep, file manager, remote control mode, and a web flasher for easy updates.\n\nDesigned for authorized penetration testing and security research only.\n\nAfter first time burning, restart the Stick S3 and wait about 10 seconds for boot to complete. This is a one time delay.",
     "cover": "https://m5burner-cdn.m5stack.com/community/380614/2117663904771964930/2117663904776159234/cover/2117663904776159236.png",
     "category": "sticks3",
     "tags": [
@@ -458843,7 +458912,7 @@
     "_id": "2134253490711203841",
     "fid": "2134253490711203841",
     "name": "\u300a\u4ed9\u5251\u5947\u4fa0\u4f20 98\u300b\uff5c\u90a3\u4e2a\u590f\u5929 \u00b7 Tab5",
-    "description": "**\u674e\u900d\u9065\u8fd8\u6ca1\u4e0b\u697c\uff0c\u6211\u8fd8\u6709\u4e00\u6574\u4e2a\u6691\u5047\u3002**\n\n\u6211\u7528\u5355\u7247\u673a\uff0c\u505a\u4e86\u53f0\u5c0f\u65f6\u5019\u7684\u7535\u8111\u3002\u5f00\u673a\u5148\u626b\u4e86\u4e24\u628a\u96f7\uff0c\u6253\u5f00\u753b\u56fe\uff0c\u8fd8\u662f\u987a\u624b\u628a\u592a\u9633\u753b\u5728\u4e86\u53f3\u4e0a\u89d2\u3002\n\n\u7136\u540e\u6211\u70b9\u5f00\u4e86\u90a3\u628a\u5251\u3002\n\n\u660e\u660e\u8fde\u7ed3\u5c40\u90fd\u8bb0\u5f97\uff0c\u624b\u6307\u8fd8\u662f\u505c\u5728\u4e86\u300c\u65b0\u7684\u6545\u4e8b\u300d\u3002\n\n### \u5728 Tab5 \u4e0a\uff0c\u91cd\u65b0\u73a9\u300a\u4ed9\u5251\u5947\u4fa0\u4f20 98\u300b\n\n**\u4ed9\u5251\u9700\u8981\u81ea\u5907\u6e38\u620f\u6570\u636e\u548c microSD \u5361\u3002** 16 \u4e2a\u6587\u4ef6\u5373\u53ef\u73a9\u7ecf\u5178\u753b\u9762\u7248\u3002\u514d\u63d2\u5361\u53ef\u4ee5\u901b\u684c\u9762\uff0c\u70b9\u674e\u900d\u9065\u3001\u8d75\u7075\u513f\u804a\u51e0\u53e5\uff0c\u73a9\u626b\u96f7\u3001\u7eb8\u724c\u548c\u753b\u56fe\u3002\n\n- **\u771f\u80fd\u8d70\u4e0b\u697c**\u3000\u89e6\u5c4f\u62d6\u52a8\u8d70\u8def\uff0c\u8f7b\u70b9\u786e\u8ba4\uff0c\u957f\u6309\u53d6\u6d88\u3002\u53f3\u4e0a\u89d2\u5f00\u83dc\u5355\uff0c\u5de6\u4e0a\u89d2\u957f\u6309\u4e00\u79d2\u6682\u505c\u56de\u684c\u9762\u3002\u652f\u6301\u9009\u914d 70 \u952e\u952e\u76d8\u3002\n- **\u8fd9\u6b21\u522b\u8986\u76d6\u90a3\u4e2a\u5b58\u6863**\u3000\u4e94\u5f20\u8f6f\u76d8\u80fd\u5199\u6807\u7b7e\u3001\u8bbe\u5199\u4fdd\u62a4\u3002\u5173\u673a\u524d\u8bb0\u5f97\u5728\u6e38\u620f\u83dc\u5355\u91cc\u5b58\u76d8\u3002\n- **\u7b49\u4e00\u573a\u96e8**\u3000\u6253\u5f00\u663e\u793a\u5c5e\u6027\u6362\u4e2a\u5929\u6c14\uff0c\u653e\u7740 45 \u79d2\uff0c\u56fe\u6807\u4f1a\u9690\u53bb\u3002\n\n### \u4e09\u6b65\u5f00\u73a9\n\n1. \u8bf7\u5148\u5907\u4efd\u539f\u56fa\u4ef6\u4e0e\u6570\u636e\u3002\u9002\u914d Tab5 \u7684 ESP32-P4 rev 1.x\uff08ST7121 \u5c4f\uff09\uff0c\u6574\u673a\u955c\u50cf\u4f1a\u6539\u5199\u95ea\u5b58\u548c\u5206\u533a\u3002\u5176\u4ed6\u786c\u4ef6\u7248\u672c\u8bf7\u52ff\u5237\u5165\u3002\n2. \u51c6\u5907 FAT32 \u5361\uff0c\u5728\u6839\u76ee\u5f55\u5efa `XIAN98` \u6587\u4ef6\u5939\u3002\u4ece\u81ea\u6709 PAL98 HD \u914d\u5957\u7b80\u4f53\u7248\u7684\u6e38\u620f\u76ee\u5f55\u590d\u5236\u4e0b\u5217\u6587\u4ef6\uff0c\u76f4\u63a5\u653e\u5728\u6587\u4ef6\u5939\u91cc\u3002\n3. \u5173\u673a\u63d2\u5361\uff0c\u5f00\u673a\u70b9\u5251\u3002\u7f3a\u6587\u4ef6\u65f6\u4f1a\u63d0\u793a\u6587\u4ef6\u540d\u3002\u70b9\u684c\u9762\u300c\u6691\u5047\u624b\u518c\u300d\u80fd\u518d\u770b\u6e05\u5355\u3002\n\n`Abc.mkf  Ball.mkf  Data.mkf  F.mkf  Fbp.mkf  Fire.mkf  Gop.mkf  Map.mkf`\n\n`Mgo.mkf  MUS.MKF  Pat.mkf  Rgm.mkf  Rng.mkf  Sounds.mkf  Sss.mkf  pal98_chs.msg`\n\n\u5c01\u9762\u542b\u9ad8\u6e05\u6f14\u793a\u7247\u6bb5\uff0c\u9ad8\u6e05\u573a\u666f\u53e6\u9700\u4e13\u7528\u8d44\u6e90\u5305\u3002\u672c\u4e0b\u8f7d\u4e0d\u542b\u5b8c\u6574\u6e38\u620f\u6570\u636e\u6216\u9ad8\u6e05\u5305\u3002\u590d\u53e4\u684c\u9762\u4e3a\u72ec\u7acb\u7a0b\u5e8f\uff0c\u79bb\u7ebf\u8fd0\u884c\uff0c\u754c\u9762\u4e3a\u7b80\u4f53\u4e2d\u6587\u3002\n\n**\u5982\u679c\u53ea\u80fd\u7559\u4e00\u5f20\u5b58\u6863\uff0c\u4f60\u60f3\u628a\u5b83\u7559\u5728\u54ea\u4e00\u523b\uff1f**\n\n### The Legend of Sword and Fairy 98 \u00b7 Summer 98\n\nPlay the classic Chinese RPG on Tab5 with your own matching PAL98 files. Copy the 16 files above to `/XIAN98` on a FAT32 card, boot and tap the sword. No card needed for Minesweeper, Solitaire, Paint or the interactive desktop. Chinese UI. ESP32-P4 rev 1.x with ST7121 only. Back up first. This replaces the flash layout.\n\nBased on SDLPAL and PAL98 HD \u00b7 GPLv3. Source, licenses and optional card checker included. Open the downloaded .bin as ZIP with 7-Zip or run `python -m zipfile -e firmware.bin source` using your downloaded filename. See Summer98/README.md.",
+    "description": "**\u674e\u900d\u9065\u8fd8\u6ca1\u4e0b\u697c\uff0c\u6211\u8fd8\u6709\u4e00\u6574\u4e2a\u6691\u5047\u3002**\n\n\u6211\u7528\u5355\u7247\u673a\uff0c\u505a\u4e86\u53f0\u5c0f\u65f6\u5019\u7684\u7535\u8111\u3002\u5f00\u673a\u5148\u626b\u4e86\u4e24\u628a\u96f7\uff0c\u6253\u5f00\u753b\u56fe\uff0c\u8fd8\u662f\u987a\u624b\u628a\u592a\u9633\u753b\u5728\u4e86\u53f3\u4e0a\u89d2\u3002\n\n\u7136\u540e\u6211\u70b9\u5f00\u4e86\u90a3\u628a\u5251\u3002\n\n\u660e\u660e\u8fde\u7ed3\u5c40\u90fd\u8bb0\u5f97\uff0c\u624b\u6307\u8fd8\u662f\u505c\u5728\u4e86\u300c\u65b0\u7684\u6545\u4e8b\u300d\u3002\n\n### \u5728 Tab5 \u4e0a\uff0c\u91cd\u65b0\u73a9\u300a\u4ed9\u5251\u5947\u4fa0\u4f20 98\u300b\n\n**\u4ed9\u5251\u9700\u8981\u81ea\u5907\u6e38\u620f\u6570\u636e\u548c microSD \u5361\u3002** 16 \u4e2a\u6587\u4ef6\u5373\u53ef\u73a9\u7ecf\u5178\u753b\u9762\u7248\u3002\u514d\u63d2\u5361\u53ef\u4ee5\u901b\u684c\u9762\uff0c\u70b9\u674e\u900d\u9065\u3001\u8d75\u7075\u513f\u804a\u51e0\u53e5\uff0c\u73a9\u626b\u96f7\u3001\u7eb8\u724c\u548c\u753b\u56fe\u3002\n\n- **\u771f\u80fd\u8d70\u4e0b\u697c**\u3000\u89e6\u5c4f\u62d6\u52a8\u8d70\u8def\uff0c\u8f7b\u70b9\u786e\u8ba4\uff0c\u957f\u6309\u53d6\u6d88\u3002\u53f3\u4e0a\u89d2\u5f00\u83dc\u5355\uff0c\u5de6\u4e0a\u89d2\u957f\u6309\u4e00\u79d2\u6682\u505c\u56de\u684c\u9762\u3002\u652f\u6301\u9009\u914d 70 \u952e\u952e\u76d8\u3002\n- **\u8fd9\u6b21\u522b\u8986\u76d6\u90a3\u4e2a\u5b58\u6863**\u3000\u4e94\u5f20\u8f6f\u76d8\u80fd\u5199\u6807\u7b7e\u3001\u8bbe\u5199\u4fdd\u62a4\u3002\u5173\u673a\u524d\u8bb0\u5f97\u5728\u6e38\u620f\u83dc\u5355\u91cc\u5b58\u76d8\u3002\n- **\u7b49\u4e00\u573a\u96e8**\u3000\u6253\u5f00\u663e\u793a\u5c5e\u6027\u6362\u4e2a\u5929\u6c14\uff0c\u653e\u7740 45 \u79d2\uff0c\u56fe\u6807\u4f1a\u9690\u53bb\u3002\n\n### \u4e09\u6b65\u5f00\u73a9\n\n1. \u8bf7\u5148\u5907\u4efd\u539f\u56fa\u4ef6\u4e0e\u6570\u636e\u3002\u9002\u914d Tab5 \u7684 ESP32-P4 rev 1.x\uff08ST7121 \u5c4f\uff09\uff0c\u6574\u673a\u955c\u50cf\u4f1a\u6539\u5199\u95ea\u5b58\u548c\u5206\u533a\u3002\u5176\u4ed6\u786c\u4ef6\u7248\u672c\u8bf7\u52ff\u5237\u5165\u3002\n2. \u51c6\u5907 FAT32 \u5361\uff0c\u5728\u6839\u76ee\u5f55\u5efa `XIAN98` \u6587\u4ef6\u5939\u3002\u4ece\u81ea\u6709 PAL98 HD \u914d\u5957\u7b80\u4f53\u7248\u7684\u6e38\u620f\u76ee\u5f55\u590d\u5236\u4e0b\u5217\u6587\u4ef6\uff0c\u76f4\u63a5\u653e\u5728\u6587\u4ef6\u5939\u91cc\u3002\n3. \u5173\u673a\u63d2\u5361\uff0c\u5f00\u673a\u70b9\u5251\u3002\u7f3a\u6587\u4ef6\u65f6\u4f1a\u63d0\u793a\u6587\u4ef6\u540d\u3002\u70b9\u684c\u9762\u300c\u6691\u5047\u624b\u518c\u300d\u80fd\u518d\u770b\u6e05\u5355\u3002\n\n`Abc.mkf  Ball.mkf  Data.mkf  F.mkf  Fbp.mkf  Fire.mkf  Gop.mkf  Map.mkf`\n\n`Mgo.mkf  MUS.MKF  Pat.mkf  Rgm.mkf  Rng.mkf  Sounds.mkf  Sss.mkf  pal98_chs.msg`\n\n\u5c01\u9762\u542b\u9ad8\u6e05\u6f14\u793a\u7247\u6bb5\uff0c\u9ad8\u6e05\u573a\u666f\u53e6\u9700\u4e13\u7528\u8d44\u6e90\u5305\u3002\u672c\u4e0b\u8f7d\u4e0d\u542b\u5b8c\u6574\u6e38\u620f\u6570\u636e\u6216\u9ad8\u6e05\u5305\u3002\u590d\u53e4\u684c\u9762\u4e3a\u72ec\u7acb\u7a0b\u5e8f\uff0c\u79bb\u7ebf\u8fd0\u884c\uff0c\u754c\u9762\u4e3a\u7b80\u4f53\u4e2d\u6587\u3002\n\n**\u5982\u679c\u53ea\u80fd\u7559\u4e00\u5f20\u5b58\u6863\uff0c\u4f60\u60f3\u628a\u5b83\u7559\u5728\u54ea\u4e00\u523b\uff1f**\n\n### The Legend of Sword and Fairy 98 \u00b7 Summer 98\n\nPlay the classic Chinese RPG on Tab5 with your own matching PAL98 files. Copy the 16 files above to `/XIAN98` on a FAT32 card, boot and tap the sword. No card needed for Minesweeper, Solitaire, Paint or the interactive desktop. Chinese UI. ESP32-P4 rev 1.x with ST7121 only. Back up first. This replaces the flash layout.\n\nBased on SDLPAL and PAL98 HD \u00b7 GPLv3. Source, licenses and optional card checker included. Open the downloaded .bin as ZIP with 7-Zip or run `python -m zipfile -e firmware.bin source` using your downloaded filename. See Summer98/README.md.\n\n---\n**Author / \u4f5c\u8005**\uff1a\u5c0f\u7ea2\u4e66\uff1a**AI\u5c0f\u540c\u5b66** (RedNote: `AI\u5c0f\u540c\u5b66`)",
     "cover": "https://m5burner-cdn.m5stack.com/community/2095044650204258306/2134253490711203841/2134253490715398145/cover/2134253490715398147.gif",
     "category": "tab5",
     "tags": [
@@ -458852,7 +458921,7 @@
     ],
     "author": "DrDavid",
     "github": "",
-    "download": 3,
+    "download": 4,
     "versions": [
       {
         "version": "1.0.0",
@@ -458903,9 +458972,7 @@
     ],
     "esp": "p4",
     "name_en": "\"Legend of Sword and Fairy 98\" | That Summer \u00b7 Tab5",
-    "name_src": "\u300a\u4ed9\u5251\u5947\u4fa0\u4f20 98\u300b\uff5c\u90a3\u4e2a\u590f\u5929 \u00b7 Tab5",
-    "description_en": "**Li Xiaoyao hasn't gone downstairs yet. I still have a whole summer vacation. **\n\nI used a microcontroller to build a computer from my childhood. I turned on the phone and scanned two minefields first, opened Paint, and drew the sun in the upper right corner.\n\nThen I clicked on the sword.\n\nEven though I remember the ending, my fingers still stop at the \"new story\".\n\n### Replay Legend of Sword and Fairy 98 on Tab5\n\n**Xianjian requires your own game data and microSD card. ** 16 files to play the classic graphics version. You can browse the desktop without inserting a card, chat with Li Xiaoyao and Zhao Ling'er, and play Minesweeper, Solitaire and Drawing.\n\n- **Can really walk downstairs** Touch the screen and drag to walk, tap to confirm, long press to cancel. Open the menu in the upper right corner, press and hold the upper left corner for one second to pause and return to the desktop. Supports optional 70-key keyboard.\n- **Don't overwrite that save this time** Five floppy disks can be tagged and write-protected. Remember to save in the game menu before shutting down.\n- **Waiting for a Rain** Open the display properties and change the weather. Leave it for 45 seconds and the icon will disappear.\n\n### Three steps to start playing\n\n1. Please back up the original firmware and data first. Adapted to ESP32-P4 rev 1.x (ST7121 screen) of Tab5, the whole machine image will rewrite the flash memory and partition. Please do not flash other hardware versions.\n2. Prepare the FAT32 card and create the `XIAN98` folder in the root directory. Copy the following files from the game directory of the simplified version of the PAL98 HD package and place them directly in the folder.\n3. Turn off the phone, insert the card, turn it on and click the sword. If a file is missing, the file name will be prompted. Click \"Summer Holiday Handbook\" on the desktop to view the list again.\n\n`Abc.mkf  Ball.mkf  Data.mkf  F.mkf  Fbp.mkf  Fire.mkf  Gop.mkf  Map.mkf`\n\n`Mgo.mkf  MUS.MKF  Pat.mkf  Rgm.mkf  Rng.mkf  Sounds.mkf  Sss.mkf  pal98_chs.msg`\n\nThe cover includes high-definition demonstration clips, and high-definition scenes require a dedicated resource package. This download does not contain full game data or HD packages. Retro Desktop is an independent program, runs offline, and the interface is in Simplified Chinese.\n\n**If you can only keep one save file, at what moment do you want to keep it? **\n\n### The Legend of Sword and Fairy 98 \u00b7 Summer 98\nPlay the classic Chinese RPG on Tab5 with your own matching PAL98 files. Copy the 16 files above to `/XIAN98` on a FAT32 card, boot and tap the sword. No card needed for Minesweeper, Solitaire, Paint or the interactive desktop. Chinese UI. ESP32-P4 rev 1.x with ST7121 only. Back up first. This replaces the flash layout.\n\nBased on SDLPAL and PAL98 HD \u00b7 GPLv3. Source, licenses and optional card checker included. Open the downloaded .bin as ZIP with 7-Zip or run `python -m zipfile -e firmware.bin source` using your downloaded filename. See Summer98/README.md.",
-    "description_src": "**\u674e\u900d\u9065\u8fd8\u6ca1\u4e0b\u697c\uff0c\u6211\u8fd8\u6709\u4e00\u6574\u4e2a\u6691\u5047\u3002**\n\n\u6211\u7528\u5355\u7247\u673a\uff0c\u505a\u4e86\u53f0\u5c0f\u65f6\u5019\u7684\u7535\u8111\u3002\u5f00\u673a\u5148\u626b\u4e86\u4e24\u628a\u96f7\uff0c\u6253\u5f00\u753b\u56fe\uff0c\u8fd8\u662f\u987a\u624b\u628a\u592a\u9633\u753b\u5728\u4e86\u53f3\u4e0a\u89d2\u3002\n\n\u7136\u540e\u6211\u70b9\u5f00\u4e86\u90a3\u628a\u5251\u3002\n\n\u660e\u660e\u8fde\u7ed3\u5c40\u90fd\u8bb0\u5f97\uff0c\u624b\u6307\u8fd8\u662f\u505c\u5728\u4e86\u300c\u65b0\u7684\u6545\u4e8b\u300d\u3002\n\n### \u5728 Tab5 \u4e0a\uff0c\u91cd\u65b0\u73a9\u300a\u4ed9\u5251\u5947\u4fa0\u4f20 98\u300b\n\n**\u4ed9\u5251\u9700\u8981\u81ea\u5907\u6e38\u620f\u6570\u636e\u548c microSD \u5361\u3002** 16 \u4e2a\u6587\u4ef6\u5373\u53ef\u73a9\u7ecf\u5178\u753b\u9762\u7248\u3002\u514d\u63d2\u5361\u53ef\u4ee5\u901b\u684c\u9762\uff0c\u70b9\u674e\u900d\u9065\u3001\u8d75\u7075\u513f\u804a\u51e0\u53e5\uff0c\u73a9\u626b\u96f7\u3001\u7eb8\u724c\u548c\u753b\u56fe\u3002\n\n- **\u771f\u80fd\u8d70\u4e0b\u697c**\u3000\u89e6\u5c4f\u62d6\u52a8\u8d70\u8def\uff0c\u8f7b\u70b9\u786e\u8ba4\uff0c\u957f\u6309\u53d6\u6d88\u3002\u53f3\u4e0a\u89d2\u5f00\u83dc\u5355\uff0c\u5de6\u4e0a\u89d2\u957f\u6309\u4e00\u79d2\u6682\u505c\u56de\u684c\u9762\u3002\u652f\u6301\u9009\u914d 70 \u952e\u952e\u76d8\u3002\n- **\u8fd9\u6b21\u522b\u8986\u76d6\u90a3\u4e2a\u5b58\u6863**\u3000\u4e94\u5f20\u8f6f\u76d8\u80fd\u5199\u6807\u7b7e\u3001\u8bbe\u5199\u4fdd\u62a4\u3002\u5173\u673a\u524d\u8bb0\u5f97\u5728\u6e38\u620f\u83dc\u5355\u91cc\u5b58\u76d8\u3002\n- **\u7b49\u4e00\u573a\u96e8**\u3000\u6253\u5f00\u663e\u793a\u5c5e\u6027\u6362\u4e2a\u5929\u6c14\uff0c\u653e\u7740 45 \u79d2\uff0c\u56fe\u6807\u4f1a\u9690\u53bb\u3002\n\n### \u4e09\u6b65\u5f00\u73a9\n\n1. \u8bf7\u5148\u5907\u4efd\u539f\u56fa\u4ef6\u4e0e\u6570\u636e\u3002\u9002\u914d Tab5 \u7684 ESP32-P4 rev 1.x\uff08ST7121 \u5c4f\uff09\uff0c\u6574\u673a\u955c\u50cf\u4f1a\u6539\u5199\u95ea\u5b58\u548c\u5206\u533a\u3002\u5176\u4ed6\u786c\u4ef6\u7248\u672c\u8bf7\u52ff\u5237\u5165\u3002\n2. \u51c6\u5907 FAT32 \u5361\uff0c\u5728\u6839\u76ee\u5f55\u5efa `XIAN98` \u6587\u4ef6\u5939\u3002\u4ece\u81ea\u6709 PAL98 HD \u914d\u5957\u7b80\u4f53\u7248\u7684\u6e38\u620f\u76ee\u5f55\u590d\u5236\u4e0b\u5217\u6587\u4ef6\uff0c\u76f4\u63a5\u653e\u5728\u6587\u4ef6\u5939\u91cc\u3002\n3. \u5173\u673a\u63d2\u5361\uff0c\u5f00\u673a\u70b9\u5251\u3002\u7f3a\u6587\u4ef6\u65f6\u4f1a\u63d0\u793a\u6587\u4ef6\u540d\u3002\u70b9\u684c\u9762\u300c\u6691\u5047\u624b\u518c\u300d\u80fd\u518d\u770b\u6e05\u5355\u3002\n\n`Abc.mkf  Ball.mkf  Data.mkf  F.mkf  Fbp.mkf  Fire.mkf  Gop.mkf  Map.mkf`\n\n`Mgo.mkf  MUS.MKF  Pat.mkf  Rgm.mkf  Rng.mkf  Sounds.mkf  Sss.mkf  pal98_chs.msg`\n\n\u5c01\u9762\u542b\u9ad8\u6e05\u6f14\u793a\u7247\u6bb5\uff0c\u9ad8\u6e05\u573a\u666f\u53e6\u9700\u4e13\u7528\u8d44\u6e90\u5305\u3002\u672c\u4e0b\u8f7d\u4e0d\u542b\u5b8c\u6574\u6e38\u620f\u6570\u636e\u6216\u9ad8\u6e05\u5305\u3002\u590d\u53e4\u684c\u9762\u4e3a\u72ec\u7acb\u7a0b\u5e8f\uff0c\u79bb\u7ebf\u8fd0\u884c\uff0c\u754c\u9762\u4e3a\u7b80\u4f53\u4e2d\u6587\u3002\n\n**\u5982\u679c\u53ea\u80fd\u7559\u4e00\u5f20\u5b58\u6863\uff0c\u4f60\u60f3\u628a\u5b83\u7559\u5728\u54ea\u4e00\u523b\uff1f**\n\n### The Legend of Sword and Fairy 98 \u00b7 Summer 98\n\nPlay the classic Chinese RPG on Tab5 with your own matching PAL98 files. Copy the 16 files above to `/XIAN98` on a FAT32 card, boot and tap the sword. No card needed for Minesweeper, Solitaire, Paint or the interactive desktop. Chinese UI. ESP32-P4 rev 1.x with ST7121 only. Back up first. This replaces the flash layout.\n\nBased on SDLPAL and PAL98 HD \u00b7 GPLv3. Source, licenses and optional card checker included. Open the downloaded .bin as ZIP with 7-Zip or run `python -m zipfile -e firmware.bin source` using your downloaded filename. See Summer98/README.md."
+    "name_src": "\u300a\u4ed9\u5251\u5947\u4fa0\u4f20 98\u300b\uff5c\u90a3\u4e2a\u590f\u5929 \u00b7 Tab5"
   },
   {
     "_id": "1897200000000003288",
