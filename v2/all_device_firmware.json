@@ -2341,7 +2341,7 @@
     ],
     "author": "ADdev",
     "github": "https://github.com/ADdevx/AD-Arcade-M5StickCPlus2",
-    "download": 237,
+    "download": 238,
     "versions": [
       {
         "version": "1",
@@ -6509,6 +6509,80 @@
     "esp": "s3"
   },
   {
+    "_id": "2135970159485685762",
+    "fid": "2135970159485685762",
+    "name": "AERIS - Home Air Quality Almanac",
+    "description": "Built for **M5Stack CoreInk + Unit ENV-Pro (BME688)**, AERIS replaces the usual scrolling dashboard with seven typographic pages on a 200x200 1-bit e-ink screen: a new reading every hour, and 24-hour trend curves that fill in as the day goes on.\n\n**Seven pages, one dial**\n- **01 Overview** - IAQ with grade, eCO2, TVOC, temperature, humidity, pressure, next refresh; battery level next to the clock in the top bar\n- **02 Air details** - IAQ on a 0-500 scale with grade and advice, plus eCO2 and TVOC level bars\n- **03 IAQ trend** - 24-hour curve with min / avg / max and the quiet band\n- **04 Gas trend** - eCO2 and TVOC over the last 24 hours\n- **05 Climate trend** - temperature and humidity curves\n- **06 Pressure trend** - barometric pressure curve\n- **07 Device & rhythm** - battery, next refresh, the day's sampling timeline, sensor status, quiet window, firmware version\n- **Battery at a glance** - every page shows the battery percentage and a small battery icon next to the clock\n\nFlip pages with the side 3-way switch. A short middle click returns to the overview; long-press the middle key or press the top button to open Settings.\n\n**Quiet by default**\n- One BSEC2-processed sample per hour (19 readings a day out of the box)\n- 01:00-06:00 the device stays in deep sleep and shows a calm night screen\n- Refresh window and quiet window are both editable on the device\n- Deep sleep between readings; the e-ink image stays on screen without power\n- The dial wakes the device through a ULP coprocessor, so a single side-button press works from deep sleep\n\n**On-device settings**\nTop button (GPIO5) or long-press the middle key opens Settings:\n- **Set clock** - year / month / day / hour / minute\n- **Refresh window** - start and end hour, with a 24-hour bar preview\n- **Quiet window** - start and end hour; an all-day or zero-refresh combination is rejected\n\n**Offline and persistent**\nNo Wi-Fi or app required. History, BSEC calibration state and settings live in NVS and survive power loss.\n\n**Hardware**\n- M5Stack CoreInk (ESP32, 200x200 e-ink, BM8563 RTC)\n- Unit ENV-Pro with BME688 on the CoreInk PORT (I2C 0x77, GPIO32/33)\n\n**Good to know**\n- Flashing replaces the firmware and clears stored history and calibration\n- On a brand-new BME688 the first hours of readings are rough while BSEC2 runs its warm-up; accuracy improves as samples accumulate\n- A full 4 MB flash image (DIO / 40 MHz), ready for one-click burning",
+    "cover": "https://m5burner-cdn.m5stack.com/community/277177/2135970159485685762/2135970159485685763/cover/2135970159485685765.png",
+    "category": "coreink",
+    "tags": [
+      "Sensors & Monitoring"
+    ],
+    "author": "cuilingji",
+    "github": "",
+    "download": 0,
+    "versions": [
+      {
+        "version": "1.0",
+        "version_id": "2135970159485685763",
+        "published_at": "2026-12-24",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/277177/2135970159485685762/2135970159485685763/bin/2135970159485685764.bin",
+        "Fs": 795744,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 730208,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "coreink",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 730208,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 730208,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-24T08:23:52Z",
+            "etag": "\"20F8D11686CA0D06424BCE73D36FB991\"",
+            "last_modified": "Thu, 24 Dec 2026 05:25:45 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "32"
+  },
+  {
     "_id": "1897200000000002423",
     "fid": "1897200000000002423",
     "name": "AI Offline Chat ADV+ m5 launcher",
@@ -8749,7 +8823,7 @@
     ],
     "author": "mattranieri",
     "github": "",
-    "download": 1,
+    "download": 2,
     "versions": [
       {
         "version": "0.90",
@@ -8862,6 +8936,63 @@
             "analyzed_at": "2026-12-17T13:35:16Z",
             "etag": "\"35C5FA5440C6684B595647F69F01D8FB\"",
             "last_modified": "Mon, 23 Nov 2026 07:51:56 GMT"
+          }
+        }
+      },
+      {
+        "version": "0,6.0",
+        "version_id": "2136004874666151937",
+        "published_at": "2026-12-24",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2122543815082328065/2122545120110657537/2136004874666151937/bin/2136004874666151938.bin",
+        "Fs": 528832,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 463296,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "atom-lite",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 463296,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 463296,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-24T08:23:52Z",
+            "etag": "\"48B5C332314615C3A3C449561C0C5899\"",
+            "last_modified": "Thu, 24 Dec 2026 07:43:42 GMT"
           }
         }
       }
@@ -13942,7 +14073,7 @@
     ],
     "author": "mirtaksyak02",
     "github": "https://github.com/mirtaksyak02/Anarch-Cardputer-ADV",
-    "download": 14,
+    "download": 15,
     "versions": [
       {
         "version": "v1.01d-f",
@@ -15771,7 +15902,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 277,
+    "download": 278,
     "versions": [
       {
         "version": "2026.10.0",
@@ -28344,7 +28475,7 @@
     ],
     "author": "MiNi_M\u00e8TrE",
     "github": "https://github.com/BruceDevices/firmware/releases/tag/1.13",
-    "download": 67,
+    "download": 68,
     "versions": [
       {
         "version": "1.13",
@@ -28642,7 +28773,7 @@
     ],
     "author": "Apead",
     "github": "https://github.com/BruceDevices",
-    "download": 8104,
+    "download": 8105,
     "versions": [
       {
         "version": "1.15",
@@ -40415,7 +40546,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95403,
+    "download": 95404,
     "versions": [
       {
         "version": "1.16",
@@ -40492,7 +40623,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95403,
+    "download": 95404,
     "versions": [
       {
         "version": "1.16",
@@ -41177,7 +41308,7 @@
     ],
     "author": "snegodick",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 1383,
+    "download": 1385,
     "versions": [
       {
         "version": "1.17",
@@ -51231,7 +51362,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-CardUI",
-    "download": 285,
+    "download": 286,
     "versions": [
       {
         "version": "v2.2",
@@ -51340,7 +51471,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-CardUI",
-    "download": 285,
+    "download": 286,
     "versions": [
       {
         "version": "v2.2",
@@ -56977,7 +57108,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 19526,
+    "download": 19527,
     "versions": [
       {
         "version": "v0.1",
@@ -66282,7 +66413,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/CoreS3-UserDemo",
-    "download": 8039,
+    "download": 8040,
     "versions": [
       {
         "version": "v0.4",
@@ -68901,7 +69032,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 635,
+    "download": 636,
     "versions": [
       {
         "version": "1.0.1",
@@ -73101,7 +73232,7 @@
     ],
     "author": "gaomt",
     "github": "https://github.com/gmingtian/Doudou-OS",
-    "download": 30,
+    "download": 31,
     "versions": [
       {
         "version": "0.2.33",
@@ -78646,7 +78777,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78887,
+    "download": 78888,
     "versions": [
       {
         "version": "v1.5.2",
@@ -79020,7 +79151,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78887,
+    "download": 78888,
     "versions": [
       {
         "version": "v1.5.2",
@@ -79393,7 +79524,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 141,
+    "download": 142,
     "versions": [
       {
         "version": "v1.5.9",
@@ -80659,7 +80790,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project",
-    "download": 2725,
+    "download": 2726,
     "versions": [
       {
         "version": "v1.5.1-beta",
@@ -84511,7 +84642,7 @@
     ],
     "author": "halloween",
     "github": "https://github.com/0xhalloween/Flipper-Zero-ESP32-ADV",
-    "download": 1337,
+    "download": 1338,
     "versions": [
       {
         "version": "0.5",
@@ -84604,7 +84735,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 832,
+    "download": 833,
     "versions": [
       {
         "version": "v1.16",
@@ -93094,7 +93225,7 @@
     ],
     "author": "chinderdelis",
     "github": "https://github.com/chinderdelis/ghostesp-arduino-nesso-n1/tree/main",
-    "download": 0,
+    "download": 1,
     "versions": [
       {
         "version": "v2.2.3",
@@ -93139,6 +93270,52 @@
             "analyzed_at": "2026-12-24T02:23:52Z",
             "etag": "\"D9AED2C484043A297969C151901EEDFA\"",
             "last_modified": "Wed, 23 Dec 2026 10:06:01 GMT"
+          }
+        }
+      },
+      {
+        "version": "2.2.3-pre4",
+        "version_id": "2135957085135474689",
+        "published_at": "2026-12-24",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2111804819045175297/2135678304160223233/2135957085135474689/bin/2135957085135474690.bin",
+        "Fs": 4348528,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 131072,
+        "as": 4217456,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "arduino-nesso-n1",
+          "app": {
+            "source_offset": 131072,
+            "image_size": 4217456,
+            "partition_size": 6291456,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6291456,
+              "source_offset": 131072,
+              "copy_size": 4217456,
+              "required": true,
+              "source": "firmware"
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-24T08:23:52Z",
+            "etag": "\"D213F28DA26F50692DF8B4A0436A005A\"",
+            "last_modified": "Thu, 24 Dec 2026 04:33:48 GMT"
           }
         }
       }
@@ -111645,7 +111822,7 @@
     ],
     "author": "EvilAngel91",
     "github": "https://github.com/bmorcelli/Launcher",
-    "download": 1014,
+    "download": 1015,
     "versions": [
       {
         "version": "v2.6.6",
@@ -112118,7 +112295,7 @@
     ],
     "author": "JerryKeeper",
     "github": "https://github.com/Fangbrbr/M5MusicTab5",
-    "download": 75,
+    "download": 76,
     "versions": [
       {
         "version": "v1.0.4",
@@ -113303,7 +113480,7 @@
     ],
     "author": "d4rkmen",
     "github": "https://github.com/d4rkmen/M5Apps",
-    "download": 8588,
+    "download": 8589,
     "versions": [
       {
         "version": "1.3",
@@ -116927,7 +117104,7 @@
     ],
     "author": "d4rkmen",
     "github": "https://github.com/d4rkmen/M5Gemini",
-    "download": 4447,
+    "download": 4448,
     "versions": [
       {
         "version": "1.0.BURNER",
@@ -118627,7 +118804,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 109231,
+    "download": 109234,
     "versions": [
       {
         "version": "2.4.10",
@@ -119142,7 +119319,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 109231,
+    "download": 109234,
     "versions": [
       {
         "version": "2.4.10",
@@ -125154,7 +125331,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/Launcher",
-    "download": 3375,
+    "download": 3376,
     "versions": [
       {
         "version": "2.7.1",
@@ -130872,7 +131049,7 @@
     ],
     "author": "cparadaa",
     "github": "https://github.com/cparadaa/M5TabOS-sistema",
-    "download": 484,
+    "download": 485,
     "versions": [
       {
         "version": "0.7.0",
@@ -142479,7 +142656,7 @@
     ],
     "author": "chinderdelis",
     "github": "https://github.com/chinderdelis/meshcore-arduino-nesso-n1",
-    "download": 9,
+    "download": 10,
     "versions": [
       {
         "version": "1.19",
@@ -158429,7 +158606,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 66,
+    "download": 67,
     "versions": [
       {
         "version": "v0.1",
@@ -167589,7 +167766,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/M5PaperColor-UserDemo",
-    "download": 292,
+    "download": 293,
     "versions": [
       {
         "version": "v1.0.0",
@@ -176375,7 +176552,7 @@
     ],
     "author": "Withphildev",
     "github": "https://github.com/Withphildev/PocketLab-StickS3",
-    "download": 148,
+    "download": 149,
     "versions": [
       {
         "version": "0.16.0",
@@ -195178,7 +195355,7 @@
     ],
     "author": "michael wxh",
     "github": "https://github.com/sipjjeo/cardputer-g850/releases/tag/v0.18",
-    "download": 30,
+    "download": 32,
     "versions": [
       {
         "version": "0.16",
@@ -195364,7 +195541,7 @@
     ],
     "author": "michael wxh",
     "github": "https://github.com/sipjjeo/cardputer-g850/releases/tag/v0.18",
-    "download": 30,
+    "download": 32,
     "versions": [
       {
         "version": "0.16",
@@ -203489,7 +203666,7 @@
     ],
     "author": "j15marti",
     "github": "https://github.com/j15marti/StackChan-GPT",
-    "download": 354,
+    "download": 355,
     "versions": [
       {
         "version": "1.8.6",
@@ -203970,7 +204147,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 5741,
+    "download": 5744,
     "versions": [
       {
         "version": "V0.4",
@@ -208773,7 +208950,7 @@
     ],
     "author": "Randomsnail",
     "github": "https://github.com/RandomSnail/StickOS",
-    "download": 4,
+    "download": 5,
     "versions": [
       {
         "version": "2.1.1",
@@ -210007,7 +210184,7 @@
     ],
     "author": "Badwordz",
     "github": "https://github.com/Badwordz/StickWatch",
-    "download": 4,
+    "download": 8,
     "versions": [
       {
         "version": "1.0.1",
@@ -212049,7 +212226,7 @@
     ],
     "author": "paolosv",
     "github": "https://github.com/PaoloIU1OLR/TABSdr",
-    "download": 39,
+    "download": 40,
     "versions": [
       {
         "version": "v0.5",
@@ -213932,7 +214109,7 @@
     ],
     "author": "datou",
     "github": "https://github.com/yejun/tab5-fancy-clock",
-    "download": 213,
+    "download": 214,
     "versions": [
       {
         "version": "1.0.0",
@@ -215595,7 +215772,7 @@
     ],
     "author": "airpocket_",
     "github": "https://github.com/airpocket-soundman/Tab5_SSH_Client",
-    "download": 257,
+    "download": 258,
     "versions": [
       {
         "version": "1.0.0",
@@ -215867,7 +216044,7 @@
     ],
     "author": "nullbeing",
     "github": "https://github.com/nullbeing/tab5sa",
-    "download": 12,
+    "download": 13,
     "versions": [
       {
         "version": "1.0.1",
@@ -216057,7 +216234,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 4775,
+    "download": 4776,
     "versions": [
       {
         "version": "v0.1",
@@ -217632,7 +217809,7 @@
     ],
     "author": "zhaoker",
     "github": "https://github.com/zhaoker/M5stack_Tab5_AIO_box",
-    "download": 546,
+    "download": 547,
     "versions": [
       {
         "version": "2026.0623",
@@ -224393,7 +224570,7 @@
     ],
     "author": "halasun",
     "github": "https://github.com/MinoruInachi/tulipcc",
-    "download": 112,
+    "download": 113,
     "versions": [
       {
         "version": "20261012",
@@ -238041,7 +238218,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 42652,
+    "download": 42653,
     "versions": [
       {
         "version": "v2.0.3",
@@ -248316,7 +248493,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 10700,
+    "download": 10701,
     "versions": [
       {
         "version": "v2.0.3",
@@ -290372,7 +290549,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 26121,
+    "download": 26122,
     "versions": [
       {
         "version": "Alpha-29",
@@ -298813,7 +298990,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 18499,
+    "download": 18502,
     "versions": [
       {
         "version": "Alpha-29",
@@ -317804,7 +317981,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 3386,
+    "download": 3387,
     "versions": [
       {
         "version": "v2.0.3",
@@ -339873,7 +340050,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 2016,
+    "download": 2017,
     "versions": [
       {
         "version": "v2.4.4",
@@ -356743,7 +356920,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 66727,
+    "download": 66728,
     "versions": [
       {
         "version": "Alpha-29",
@@ -363347,7 +363524,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 6779,
+    "download": 6780,
     "versions": [
       {
         "version": "v2.2.9",
@@ -388899,7 +389076,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 22887,
+    "download": 22888,
     "versions": [
       {
         "version": "v1.7.5",
@@ -418903,7 +419080,7 @@
     ],
     "author": "lshaf",
     "github": "https://github.com/lshaf/unigeek",
-    "download": 86,
+    "download": 87,
     "versions": [
       {
         "version": "1.8.0",
@@ -426701,7 +426878,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/wifi-sapper",
-    "download": 143,
+    "download": 144,
     "versions": [
       {
         "version": "0.1.0",
@@ -460932,7 +461109,7 @@
     ],
     "author": "caturine",
     "github": "https://github.com/78/xiaozhi-esp32",
-    "download": 863,
+    "download": 864,
     "versions": [
       {
         "version": "v2.2.2",
@@ -460999,7 +461176,7 @@
     ],
     "author": "xiaopanzi",
     "github": "https://github.com/panpanweijie/cardputer-adv-sport-companion.git",
-    "download": 171,
+    "download": 172,
     "versions": [
       {
         "version": "0.14.8",
@@ -461508,7 +461685,7 @@
     ],
     "author": "DrDavid",
     "github": "",
-    "download": 5,
+    "download": 6,
     "versions": [
       {
         "version": "1.0.0",
@@ -467202,7 +467379,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18727,
+    "download": 18728,
     "versions": [
       {
         "version": "3.0.2",
@@ -467402,7 +467579,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18727,
+    "download": 18728,
     "versions": [
       {
         "version": "3.0.2",
@@ -467602,7 +467779,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18727,
+    "download": 18728,
     "versions": [
       {
         "version": "3.0.2",
