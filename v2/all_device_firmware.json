@@ -6528,11 +6528,11 @@
         "published_at": "2026-12-24",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/277177/2135970159485685762/2135970159485685763/bin/2135970159485685764.bin",
         "Fs": 795744,
+        "as": 730208,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 730208,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -8945,11 +8945,11 @@
         "published_at": "2026-12-24",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2122543815082328065/2122545120110657537/2136004874666151937/bin/2136004874666151938.bin",
         "Fs": 528832,
+        "as": 463296,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 463296,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -69032,7 +69032,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 636,
+    "download": 637,
     "versions": [
       {
         "version": "1.0.1",
@@ -82523,6 +82523,80 @@
     "esp": "32"
   },
   {
+    "_id": "2135952960356257793",
+    "fid": "2135952960356257793",
+    "name": "FakeOBD",
+    "description": "**ELM327 OBD-II simulator for the M5Stack Atom Lite. Test your OBD app or gadget at your desk, not in your car.**\n\nThe Atom Lite acts like an OBD dongle in a car that is always driving. Your project gets live data (rpm, speed, throttle, temperatures and more), a fault code with freeze frame data, and battery voltage.\n\n**Three ways to connect, all active at the same time:**\n\n- **Bluetooth Classic (SPP):** name `OBDII`, PIN `1234`\n- **Wi-Fi:** network `WiFi_OBDII` (open), `192.168.0.10:35000`\n- **Bluetooth LE:** name `OBDBLE`, service `FFF0` (`FFF1` notify, `FFF2` write)\n\nThe drive takes about 8 minutes and repeats: engine start, town, country road, motorway, traffic jam and a sprint to 215 km/h.\n\n**LED:** green blinking = waiting, green = device connected, white flash = throttle blip.\n\n**Button:** turns fault code P0133 on or off.\n\nFakeOBD only simulates. It does not connect to a car.\n\nSource code, manual and ESP32 version: https://github.com/Badwordz/FakeOBD",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2135770655041949698/2135952960356257793/2135952960360452098/cover/2135952960360452100.png",
+    "category": "atom-lite",
+    "tags": [
+      "Tools"
+    ],
+    "author": "Badwordz",
+    "github": "https://github.com/Badwordz/FakeOBD",
+    "download": 0,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "version_id": "2135952960360452098",
+        "published_at": "2026-12-24",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2135770655041949698/2135952960356257793/2135952960360452098/bin/2135952960360452099.bin",
+        "Fs": 1763024,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1697488,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "atom-lite",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1697488,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1697488,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-24T08:38:56Z",
+            "etag": "\"B8CB488EC07AA980674F0314267427E8\"",
+            "last_modified": "Thu, 24 Dec 2026 04:17:24 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "32"
+  },
+  {
     "_id": "2134228267135832066",
     "fid": "2134228267135832066",
     "name": "Fallout 1 CE (BYO-DAT) \u2014 Tab5 HD",
@@ -85127,7 +85201,7 @@
     ],
     "author": "Elicoft",
     "github": "https://github.com/ElicoftZ/Flipper-Zero-meets-M5Stack-Cardputer",
-    "download": 926,
+    "download": 927,
     "versions": [
       {
         "version": "1.15",
@@ -85464,7 +85538,7 @@
     ],
     "author": "sekibi",
     "github": "",
-    "download": 986,
+    "download": 987,
     "versions": [
       {
         "version": "1.0.0",
@@ -93279,11 +93353,11 @@
         "published_at": "2026-12-24",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2111804819045175297/2135678304160223233/2135957085135474689/bin/2135957085135474690.bin",
         "Fs": 4348528,
+        "as": 4217456,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 131072,
-        "as": 4217456,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -107920,7 +107994,7 @@
     ],
     "author": "Benji_01",
     "github": "https://github.com/BenjaminAddison/launcher_orbit",
-    "download": 356,
+    "download": 357,
     "versions": [
       {
         "version": "v2.10.0-orbit.1",
@@ -107983,7 +108057,7 @@
     ],
     "author": "Benji_01",
     "github": "https://github.com/BenjaminAddison/launcher_orbit",
-    "download": 356,
+    "download": 357,
     "versions": [
       {
         "version": "v2.10.0-orbit.1",
@@ -118804,7 +118878,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 109234,
+    "download": 109236,
     "versions": [
       {
         "version": "2.4.10",
@@ -119319,7 +119393,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 109234,
+    "download": 109236,
     "versions": [
       {
         "version": "2.4.10",
@@ -133359,7 +133433,7 @@
     ],
     "author": "mbogatyr",
     "github": "https://github.com/mbogatyr/M5Mars",
-    "download": 52,
+    "download": 53,
     "versions": [
       {
         "version": "v1.1.0",
@@ -211838,7 +211912,7 @@
     ],
     "author": "yama2010",
     "github": "https://github.com/K-Yama2010/TAB5_Cockpit",
-    "download": 36,
+    "download": 37,
     "versions": [
       {
         "version": "0.0.2",
@@ -217576,7 +217650,7 @@
     ],
     "author": "akpalanaza",
     "github": "https://github.com/Retr0Kr0dy/Tab5-Launchpad",
-    "download": 50,
+    "download": 51,
     "versions": [
       {
         "version": "v1.0.1",
@@ -279460,7 +279534,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 762,
+    "download": 763,
     "versions": [
       {
         "version": "v2.3.5",
@@ -447725,7 +447799,7 @@
     ],
     "author": "\u94f2\u5c4e\u5927\u5b98\u4eba",
     "github": "https://github.com/nongxl/esp32_Navigation",
-    "download": 121,
+    "download": 122,
     "versions": [
       {
         "version": "v0.1",
@@ -448009,6 +448083,120 @@
             "analyzed_at": "2026-12-18T02:08:55Z",
             "etag": "\"0D5D7217BD1E45C7B3DA28156026184E\"",
             "last_modified": "Fri, 18 Dec 2026 01:50:42 GMT"
+          }
+        }
+      },
+      {
+        "version": "v0.7",
+        "version_id": "2135644294981783553",
+        "published_at": "2026-12-24",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/316104/2120061879156645890/2135644294981783553/bin/2135644294981783554.bin",
+        "Fs": 2906688,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 2841152,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "stopwatch",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 2841152,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 2841152,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "ffat",
+              "role": "fat",
+              "size": 10420224,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-24T08:38:56Z",
+            "etag": "\"F73DB85341E8F007197637679A66E128\"",
+            "last_modified": "Wed, 23 Dec 2026 07:50:53 GMT"
+          }
+        }
+      },
+      {
+        "version": "v0.6",
+        "version_id": "2135621265027403777",
+        "published_at": "2026-12-24",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/316104/2120061879156645890/2135621265027403777/bin/2135621265027403778.bin",
+        "Fs": 2900080,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 2834544,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "stopwatch",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 2834544,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 2834544,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "ffat",
+              "role": "fat",
+              "size": 10420224,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-24T08:38:56Z",
+            "etag": "\"D52C1913A40EDB8D56290AC64D8A96EC\"",
+            "last_modified": "Wed, 23 Dec 2026 06:19:22 GMT"
           }
         }
       }
