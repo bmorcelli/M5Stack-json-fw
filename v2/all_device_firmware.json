@@ -12735,15 +12735,15 @@
         "published_at": "2026-12-25",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2136141730129022977/2136149618528522242/2136149618532716546/bin/2136149618532716547.bin",
         "Fs": 8388608,
-        "s": 0,
-        "f": 1,
-        "f2": 1,
-        "ao": 65536,
         "as": 5329040,
-        "fo": 5574656,
+        "ao": 65536,
+        "s": 0,
         "fs": 1048576,
-        "fo2": 6623232,
+        "fo": 5574656,
+        "f": 1,
         "fs2": 1761280,
+        "fo2": 6623232,
+        "f2": 1,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -30055,6 +30055,80 @@
     "description_src": "Bruce \u56fa\u4ef6 \u00b7 M5Stack Cardputer \u7b80\u4f53\u4e2d\u6587\u7248\n\u9879\u76ee\u56fa\u4ef6\u6765\u81eaGitHub\uff1asunshinexk/Bruce-Cardputer-zh\nBruce Cardputer \u7b80\u4f53\u4e2d\u6587\u7248 1.17-zh\n\u57fa\u4e8e BruceDevices/firmware 1.17 \u7684\u7b2c\u4e09\u65b9\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\uff0c\u975e\u5b98\u65b9\u3002\u539f\u7248\u7248\u6743\u5f52 BruceDevices \u4e0e\u8d21\u732e\u8005\uff0cGPL-3.0\u3002"
   },
   {
+    "_id": "2136152753623961601",
+    "fid": "2136152753623961601",
+    "name": "Bruce Custom Ruha Hack Cardputer-Adv",
+    "description": "Bruce Firmware \u2014 Custom UI Edition (M5Stack Cardputer-Adv)\nCustom build of the popular Bruce firmware specifically compiled and adapted for the M5Stack Cardputer-Adv.\nWhat's inside:\n\u2022 Custom Interface: Redesigned menu layout, updated color scheme, and custom visual elements for better readability and style.\n\u2022 Full Bruce Functionality: Includes all standard tools for Wi-Fi, BLE, Infrared (IR), BadUSB, RF/RFID modules, and LittleFS/SD file management.\n\u2022 Cardputer-Adv Support: Fully compatible with the Adv hardware revision (keyboard, display backlight, audio codec, and SD slot).\nInstallation:\nFlash via M5Burner, M5Launcher (OTA / SD), or esptool at address 0x0. Based on the open-source Bruce project by pr3y.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2136150291286495234/2136152753623961601/2136152753628155906/cover/2136152753628155908.png",
+    "category": "cardputer",
+    "tags": [
+      "Security Research"
+    ],
+    "author": "RUHA125",
+    "github": "",
+    "download": 1,
+    "versions": [
+      {
+        "version": "1.17",
+        "version_id": "2136152753628155906",
+        "published_at": "2026-12-25",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2136150291286495234/2136152753623961601/2136152753628155906/bin/2136152753628155907.bin",
+        "Fs": 4560832,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 4495296,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 4495296,
+            "partition_size": 5111808,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 5111808,
+              "source_offset": 65536,
+              "copy_size": 4495296,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 3145728,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-25T01:53:51Z",
+            "etag": "\"041A194F6D1122B2C7F8E7721D802F63\"",
+            "last_modified": "Thu, 24 Dec 2026 17:31:19 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
     "_id": "1897200000000001066",
     "fid": "1897200000000001066",
     "name": "Bruce Firmware - Nextream Version",
@@ -41571,7 +41645,7 @@
     ],
     "author": "snegodick",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 1433,
+    "download": 1434,
     "versions": [
       {
         "version": "1.17",
@@ -53419,7 +53493,7 @@
     ],
     "author": "laolu",
     "github": "https://github.com/weiddlaolu/ADV-PocketOS",
-    "download": 98,
+    "download": 99,
     "versions": [
       {
         "version": "1.1.0",
@@ -67297,7 +67371,7 @@
     "_id": "2136167830980825090",
     "fid": "2136167830980825090",
     "name": "Craft OS",
-    "description": "# CardCraft Studio\n\nMake games and apps for the M5Stack Cardputer by snapping blocks together, like in Scratch. Build in your browser, try it in the preview, then run it on your Cardputer.\n\n> **Experimental:** not yet fully tested on real hardware.\n\n## What you need\n- An M5Stack Cardputer (motion blocks need the ADV)\n- A computer with Chrome or Edge\n- A USB data cable\n- A FAT32 SD card for Craft OS, songs and pictures\n- Internet for flashing from the browser\n\n## Make your first project\n1. Open `index.html`.\n2. Drag blocks into the workspace. Start with **when green flag clicked**.\n3. Press **Run** to try it in the preview.\n4. Press **Save .ccsp** to keep your project. **Open** loads it again.\n\nYou can also pick a starting point from **Examples**.\n\n## Sprites and backdrops\n- **+ Sprite** adds a sprite and **\u2715** deletes it.\n- **Edit look** lets you paint or import costumes and backdrops.\n- Set x, y, size and direction under the preview.\n- x runs from -240 to 240 and y from -180 to 180. The middle is 0, 0.\n\n## Variables and lists\nVariables and lists appear as boxes on the screen. Drag them where you want in the preview, or use the show and hide blocks.\n\n## Sounds\nType one of these into a play sound block:\n`coin`, `jump`, `laser`, `hit`, `win`, `lose`, `powerup`, `alarm`, `click`\n\nFor your own music, type a filename such as `song.mp3` and put the file in the `CraftOS` folder. **Sounds** converts other audio, such as OGG, to WAV. SD card sounds don't play in the preview.\n\n## Put it on your Cardputer\n\n### Flash over USB\nPlug in the Cardputer, press **\u26a1 Flash** and choose:\n- **Install Craft OS**\n- **Flash this project** to run your app on its own\n- **Flash chosen .bin** to install any Cardputer `.bin`\n\nFlashing replaces what's on the device. If it won't connect, hold **G0** while plugging it in.\n\n### Manual download\n- **Craft OS .bin** or **Project .bin:** flash at address `0x0`, or try installing with M5Launcher\n- **UIFlow2 .py:** for UIFlow2. It handles green-flag scripts, basic logic, screen drawing and sounds, but not sprites or lists. Songs must be WAV.\n\n## Craft OS\n1. Install Craft OS.\n2. Make a folder called `CraftOS` on your SD card.\n3. Copy your `.ccsp` projects into it.\n4. Insert the card and turn on the Cardputer.\n\nYour apps are listed on the home screen, with **Settings** at the bottom.\n\n| Key | Action |\n|---|---|\n| `;` | Up |\n| `.` | Down |\n| `/` or Enter | Open |\n| `,` | Back |\n| `` ` `` | Leave an app |\n| G0 | Rotate the screen while an app runs |\n\nYou don't need to hold Fn. If an app uses the G0 block, G0 won't rotate the screen.\n\n### Settings\n- **Wi-Fi network:** pick your network and type the password. It's saved for next time.\n- **Upload over my Wi-Fi:** open the address shown on the Cardputer from a device on the same network.\n- **Upload with hotspot:** join `CraftOS` (password `craftos123`), then open the address shown.\n- **Volume, Brightness and About**\n\n## Not supported yet\nClones, pen blocks, gliding, pointing towards a sprite, custom blocks and the backdrop-switch event.\n\n## Troubleshooting\n- **App won't open:** save it again as `.ccsp` in the latest Studio.\n- **No apps listed:** check the folder name and that the card is FAT32.\n- **Song won't play:** check that the filename matches exactly.\n- **App fails with big pictures:** use smaller images or fewer of them.\n\n## For developers\nThe device firmware is in `firmware/rt.ino`. It uses Arduino ESP32 3.0.7, the M5Cardputer board and the Huge APP partition, with M5Cardputer, M5Unified, M5GFX, ArduinoJson 7 and ESP8266Audio.\n### Github\nhttps://github.com/betabeeswax/CardCraft-Studio\n### CardCraft Studio\nhttps://cardcraft-studio-five.vercel.app/\n\nMade using Claude Code",
+    "description": "# CardCraft Studio\n\n# https://cardcraft-studio-five.vercel.app/\n\nMake games and apps for the M5Stack Cardputer by snapping blocks together, like in Scratch. Build in your browser, try it in the preview, then run it on your Cardputer.\n\n> **Experimental:** not yet fully tested on real hardware.\n\n## What you need\n- An M5Stack Cardputer (motion blocks need the ADV)\n- A computer with Chrome or Edge\n- A USB data cable\n- A FAT32 SD card for Craft OS, songs and pictures\n- Internet for flashing from the browser\n\n## Make your first project\n1. Open `index.html`.\n2. Drag blocks into the workspace. Start with **when green flag clicked**.\n3. Press **Run** to try it in the preview.\n4. Press **Save .ccsp** to keep your project. **Open** loads it again.\n\nYou can also pick a starting point from **Examples**.\n\n## Sprites and backdrops\n- **+ Sprite** adds a sprite and **\u2715** deletes it.\n- **Edit look** lets you paint or import costumes and backdrops.\n- Set x, y, size and direction under the preview.\n- x runs from -240 to 240 and y from -180 to 180. The middle is 0, 0.\n\n## Variables and lists\nVariables and lists appear as boxes on the screen. Drag them where you want in the preview, or use the show and hide blocks.\n\n## Sounds\nType one of these into a play sound block:\n`coin`, `jump`, `laser`, `hit`, `win`, `lose`, `powerup`, `alarm`, `click`\n\nFor your own music, type a filename such as `song.mp3` and put the file in the `CraftOS` folder. **Sounds** converts other audio, such as OGG, to WAV. SD card sounds don't play in the preview.\n\n## Put it on your Cardputer\n\n### Flash over USB\nPlug in the Cardputer, press **\u26a1 Flash** and choose:\n- **Install Craft OS**\n- **Flash this project** to run your app on its own\n- **Flash chosen .bin** to install any Cardputer `.bin`\n\nFlashing replaces what's on the device. If it won't connect, hold **G0** while plugging it in.\n\n### Manual download\n- **Craft OS .bin** or **Project .bin:** flash at address `0x0`, or try installing with M5Launcher\n- **UIFlow2 .py:** for UIFlow2. It handles green-flag scripts, basic logic, screen drawing and sounds, but not sprites or lists. Songs must be WAV.\n\n## Craft OS\n1. Install Craft OS.\n2. Make a folder called `CraftOS` on your SD card.\n3. Copy your `.ccsp` projects into it.\n4. Insert the card and turn on the Cardputer.\n\nYour apps are listed on the home screen, with **Settings** at the bottom.\n\n| Key | Action |\n|---|---|\n| `;` | Up |\n| `.` | Down |\n| `/` or Enter | Open |\n| `,` | Back |\n| `` ` `` | Leave an app |\n| G0 | Rotate the screen while an app runs |\n\nYou don't need to hold Fn. If an app uses the G0 block, G0 won't rotate the screen.\n\n### Settings\n- **Wi-Fi network:** pick your network and type the password. It's saved for next time.\n- **Upload over my Wi-Fi:** open the address shown on the Cardputer from a device on the same network.\n- **Upload with hotspot:** join `CraftOS` (password `craftos123`), then open the address shown.\n- **Volume, Brightness and About**\n\n## Not supported yet\nClones, pen blocks, gliding, pointing towards a sprite, custom blocks and the backdrop-switch event.\n\n## Troubleshooting\n- **App won't open:** save it again as `.ccsp` in the latest Studio.\n- **No apps listed:** check the folder name and that the card is FAT32.\n- **Song won't play:** check that the filename matches exactly.\n- **App fails with big pictures:** use smaller images or fewer of them.\n\n## For developers\nThe device firmware is in `firmware/rt.ino`. It uses Arduino ESP32 3.0.7, the M5Cardputer board and the Huge APP partition, with M5Cardputer, M5Unified, M5GFX, ArduinoJson 7 and ESP8266Audio.\n### Github\nhttps://github.com/betabeeswax/CardCraft-Studio\n### CardCraft Studio\nhttps://cardcraft-studio-five.vercel.app/\n\nMade using Claude Code",
     "cover": "https://m5burner-cdn.m5stack.com/community/2135187499825926145/2136167830980825090/2136167830980825091/cover/2136167830980825093.png",
     "category": "cardputer-adv",
     "tags": [
@@ -79111,7 +79185,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78935,
+    "download": 78936,
     "versions": [
       {
         "version": "v1.5.2",
@@ -79485,7 +79559,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 78935,
+    "download": 78936,
     "versions": [
       {
         "version": "v1.5.2",
@@ -85143,7 +85217,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 850,
+    "download": 851,
     "versions": [
       {
         "version": "v1.16",
@@ -112230,7 +112304,7 @@
     ],
     "author": "EvilAngel91",
     "github": "https://github.com/bmorcelli/Launcher",
-    "download": 1016,
+    "download": 1017,
     "versions": [
       {
         "version": "v2.6.6",
@@ -126972,6 +127046,82 @@
       }
     ],
     "esp": "s3"
+  },
+  {
+    "_id": "2136047234603192322",
+    "fid": "2136047234603192322",
+    "name": "M5QuakeGlobe for CoreInk",
+    "description": "**M5 Quake Globe v1.0.1 (M5Stack CoreInk Edition)** is an ultra-crisp, low-power real-time global earthquake monitor & 1-bit monochrome vector atlas built specifically for **M5Stack CoreInk** (200\u00d7200 1-bit `GDEW0154M09` E-Paper, 3-way dial, green status LED, piezo buzzer, BM8563 RTC, 4MB Flash, zero PSRAM). Driven by a custom bare-metal **JD79653A E-Paper engine** and hand-drawn **1-bit `/efont/` pixel fonts**, it runs **6-source live seismic fusion** and **up-to-8x pure vector cartography** in just a 5 KB framebuffer.\n\n### Key Features\n- **Custom Bare-Metal JD79653A E-Paper Driver (Zero Bleaching, Zero Strobe)**:\n  - Invokes the panel's true factory **OTP full-refresh waveform** (`0x00=0xDF`, ~0.89s) on view switches and periodic cleanups\u2014eliminating upper-screen fading permanently.\n  - **Byte-exact dirty-rect hardware partial refresh** (`0x91/0x90`, ~0.31s, zero black/white flash) updates ONLY changed list rows, clock digits, or alert progress bars, skipping pixel-identical frames via 5 KB diff.\n  - Custom **silent B2B black-keeper pulse (`0x44`)** gently recharges the inverted jet-black top banner every 3 lower partials with zero white flash so the header never turns gray.\n- **Crisp 1-Bit Pixel Fonts, 0.5\u00b0 Hatched Land Mask & Orbital Starfield**:\n  - Pure 1-bit `/efont/` CJK + Latin pixel bitmap fonts (12/14/16px, zero anti-aliasing blur or gray shadows).\n  - Embedded `720\u00d7360` (0.5\u00b0) 1-bit world land mask + **Natural Earth 50m vector coastlines** with 45\u00b0 cartographic hatching, clean twilight terminator, dashed Equator, engraved orbital starfield at `0.7x`, and chord-clamped trilingual city pills at `2x\u20138x` zoom.\n- **6-Source Live Fusion, Live DST Timezone & Calm 60s Equatorial Orbit**:\n  - Combines **EMSC** (WS + REST), **Wolfx EEW / CENC / JMA**, **P2PQuake (Japan)**, **GeoNet (New Zealand)**, and **USGS** with authority-ranked deduplication, zero-alloc main-loop snapshots, **Captive Portal** detection, and an 8-item **Feed Check** latency diagnostic screen.\n  - Live IP geolocation (`ipwho.is`) auto-sets Home city & DST-accurate local timezone (or pick from **9 regions \u00d7 286 trilingual cities**), displaying strictly centered local `HH:MM` in the top banner.\n  - Optional calm **60s equatorial auto-orbit** in Always-On mode (merged with the minute clock tick).\n- **1-Second Hardware-Partial Alert Progress Bar & Silent Green LED**: Incoming alerts flash the green LED (strictly muted by default) and smoothly step the S-wave ETA & progress bar every **1.0s** inside a lower partial window without disturbing the map (unified StopWatch auto-hide: 45s distant, S-wave arrival + 30s nearby, with live footer countdown).\n- **BM8563 RTC Deep-Sleep & Clean Power-Off Placard**: Choose **Always-On / 5m / 15m RTC Sleep** (all 5 physical buttons wake cleanly on USB; RTC timer wakes on battery); hold Power button to clear RTC IRQ, render a crisp `POWER OFF` e-paper placard, and shut down cleanly.\n\n### Physical Controls\n- **Side Dial UP / DOWN**: Cycle earthquakes on Globe | Scroll History / Settings / Cities / Diagnostics\n- **Side Dial PRESS**: Cycle zoom (`1x/2x/4x/8x/0.7x Orbital`) | Focus/Confirm | **2x Press**: Wave alert detail | **Hold**: Go Home\n- **Top Button**: **Click**: Dismiss / Back / Cycle views (`Globe \u2192 List \u2192 Settings`) | **2x Click**: Go Home | **Hold**: Toggle mute\n- **Power Button**: **Click**: Sync all 6 feeds + factory OTP clean refresh | **Hold**: Clear RTC & Power off\n\n> **Disclaimer**: Wave radii, arrival countdowns, and estimated local intensities are model-based approximations for informational use only. Always follow official agencies (CENC, JMA, USGS, EMSC, GeoNet).\n\n### Data & Open-Source Attribution\n- **Seismic Data**: EMSC SeismicPortal (CC BY 4.0), USGS (Public Domain), Wolfx EEW, P2PQuake, GeoNet NZ\n- **Fonts & Maps**: `/efont/` 1-bit Bitmap Fonts (BSD-3-Clause), Natural Earth 50m (Public Domain)\n- **Libraries**: M5Unified, M5GFX, ArduinoJson (MIT), links2004/WebSockets (LGPL-2.1)\n</br></br>\n\n## \u4e2d\u6587\u8bf4\u660e\n**M5 Quake Globe v1.0.1 (CoreInk \u58a8\u6c34\u5c4f\u4e13\u7528\u7248)** \u662f\u4e13\u4e3a **M5Stack CoreInk**\uff08200\u00d7200 1-bit `GDEW0154M09` \u7535\u5b50\u58a8\u6c34\u5c4f + \u4e09\u5411\u62e8\u8f6e + \u7eff\u706f + BM8563 RTC\uff09\u6df1\u5ea6\u6253\u9020\u7684\u8d85\u4f4e\u529f\u8017\u5b9e\u65f6\u5168\u7403\u5730\u9707\u4eea\u3002\u5168\u5c4f 1-bit \u5e27\u7f13\u51b2\u4ec5\u5360 **5 KB** \u5185\u5b58\uff0c\u642d\u914d **\u5b9a\u5236\u76f4\u9a71 JD79653A \u58a8\u6c34\u5c4f\u5f15\u64ce** \u4e0e **\u7eaf\u624b\u5de5 1-bit \u70b9\u9635\u5b57\u5e93**\uff0c\u5728 4MB Flash\u3001\u65e0 PSRAM \u7684 ESP32-PICO-D4 \u4e0a\u6d41\u7545\u8fd0\u884c **6 \u6e90\u5b9e\u65f6\u878d\u5408\u76d1\u6d4b** \u4e0e **\u6700\u9ad8 8x \u9ed1\u767d\u7eaf\u77e2\u91cf\u5730\u56fe**\u3002\n\n### \u6838\u5fc3\u4eae\u70b9\n- **\u76f4\u9a71 JD79653A \u58a8\u6c34\u5c4f\u5f15\u64ce\uff08\u65e0\u53d1\u767d\u3001\u65e0\u9ed1\u95ea\u3001\u9876\u680f\u6c38\u4e0d\u53d1\u7070\uff09**\uff1a\n  - \u5168\u5237\u76f4\u8c03\u82af\u7247\u539f\u5382 **OTP \u6ce2\u5f62**\uff08`0x00=0xDF`\uff0c~0.89s\uff09\uff0c\u5f7b\u5e95\u89e3\u51b3 M5GFX \u9ed8\u8ba4\u5f31 LUT \u5bfc\u81f4\u7684\u5207\u56fe\u53d1\u767d/\u6b8b\u5f71\u95ee\u9898\uff1b\n  - \u5c40\u5237\u91c7\u7528 **5KB \u5e27\u50cf\u7d20\u6bd4\u5bf9 + \u786c\u4ef6\u810f\u77e9\u5f62\u7a97\u53e3\uff08`0x91/0x90`\uff0c~0.31s \u96f6\u53cd\u8272\u95ea\uff09**\uff0c\u5217\u8868\u6eda\u52a8\u3001\u5206\u949f\u65f6\u949f\u8df3\u52a8\u3001\u901f\u62a5\u8fdb\u5ea6\u6761\u5747\u4ec5\u5237\u65b0\u53d8\u52a8\u533a\u57df\uff1b\n  - \u5b9a\u5236 **`B2B` \u9759\u9ed8\u9ed1\u58a8\u8865\u7535\u6ce2\u5f62\uff08`0x44`\uff09**\uff0c\u6bcf 3 \u6b21\u4e0b\u534a\u5c4f\u5c40\u5237\u81ea\u52a8\u65e0\u95ea\u8865\u9ed1\u9876\u90e8\u53cd\u767d\u72b6\u6001\u680f\uff0c\u957f\u671f\u4f7f\u7528\u4f9d\u7136\u6f06\u9ed1\u9510\u5229\u3002\n- **\u7eaf 1-bit \u70b9\u9635\u5b57\u5e93 + 0.5\u00b0 \u9646\u5730\u659c\u7ebf\u5236\u56fe + \u592a\u7a7a\u661f\u70b9**\uff1a\n  - \u653e\u5f03\u6297\u952f\u9f7f\u6a21\u7cca\u5b57\u4f53\uff0c\u7cbe\u9009\u5408\u5e76 `/efont/` \u4e2d/\u65e5/\u7e41/\u82f1 **1-bit \u7eaf\u70b9\u9635\u5b57\u5e93**\uff0812/14/16px\uff0c\u96f6\u6bdb\u523a\u9634\u5f71\uff09\uff1b\n  - \u5185\u7f6e `720\u00d7360`\uff080.5\u00b0\uff091-bit \u5168\u7403\u9646\u5730\u63a9\u819c + **Natural Earth 50m \u77e2\u91cf\u6d77\u5cb8\u7ebf**\uff0c45\u00b0 \u5236\u56fe\u659c\u7ebf\u533a\u5206\u6d77\u9646\u3001\u5e72\u51c0\u6668\u660f\u7ebf\u3001\u8d64\u9053\u865a\u7ebf\uff1b`0.7x` \u592a\u7a7a\u5168\u666f\u5e26\u661f\u70b9\u88c5\u9970\uff0c`2x~8x` \u653e\u5927\u81ea\u52a8\u6807\u6ce8\u4e09\u8bed\u4e3b\u8981\u57ce\u5e02\u4e14\u7cbe\u786e\u5706\u6846\u9632\u88c1\u5207\u3002\n- **6 \u6e90\u5b9e\u65f6\u878d\u5408 + \u672c\u5730\u7cbe\u51c6\u65f6\u533a + 60 \u79d2\u9759\u9ed8\u81ea\u52a8\u65cb\u8f6c**\uff1a\n  - \u540c\u6b65\u878d\u5408 **EMSC\uff08WS + REST\uff09**\u3001**Wolfx EEW / CENC / JMA**\u3001**P2PQuake\uff08\u65e5\u672c\uff09**\u3001**GeoNet\uff08\u65b0\u897f\u5170\uff09** \u4e0e **USGS**\uff0c\u5185\u7f6e\u6743\u5a01\u5ea6\u65f6\u7a7a\u53bb\u91cd\u4e0e **8 \u9879\u6570\u636e\u6e90\u8fde\u901a\u6027\u8bca\u65ad**\uff1b\n  - \u652f\u6301 `ipwho.is` \u81ea\u52a8\u8bc6\u522b Home \u57ce\u5e02\u4e0e\u590f\u4ee4\u65f6\u65f6\u533a\uff0c\u6216\u4ece **9 \u5927\u533a \u00d7 286 \u57ce** \u624b\u52a8\u9009\u62e9\uff0c\u9876\u680f\u6b63\u4e2d\u7cbe\u51c6\u663e\u793a Home \u672c\u5730 `HH:MM`\uff1b\n  - \u5e38\u4eae\u6a21\u5f0f\u4e0b\u652f\u6301 **60 \u79d2\u6cbf\u8d64\u9053\u9759\u9ed8\u65cb\u8f6c**\uff08\u4e0e\u65f6\u949f\u5408\u5e76\u65e0\u95ea\u5c40\u5237\uff0c\u8bbe\u7f6e\u4e2d\u53ef\u5173\u95ed\uff09\u3002\n- **\u901f\u62a5\u8fdb\u5ea6\u6761 1 \u79d2\u5355\u72ec\u5c40\u5237 + \u7eff\u706f\u65e0\u58f0\u544a\u8b66**\uff1a\u5730\u9707\u901f\u62a5\u4e0e\u6a21\u62df\u6f14\u7ec3\u65f6\u81ea\u52a8\u89e6\u53d1\u8702\u9e23\u5668\uff08\u9ed8\u8ba4\u4e25\u683c\u9759\u97f3\uff09+ \u7eff\u706f\u8109\u51b2\u6307\u793a\uff1bS \u6ce2\u5012\u8ba1\u65f6\u4e0e\u8fdb\u5ea6\u6761\u6bcf **1.0 \u79d2** \u5355\u72ec\u786c\u4ef6\u5c40\u5237\u63a8\u8fdb\uff0c\u5e95\u680f\u540c\u6b65\u663e\u793a\u81ea\u52a8\u5173\u95ed\u5012\u8ba1\u65f6\uff08\u4e0e StopWatch \u7edf\u4e00\uff1a\u8fdc\u9707 45 \u79d2\u3001\u8fd1\u9707 S \u6ce2\u5230\u8fbe\u540e +30 \u79d2\u81ea\u52a8\u9000\u51fa\uff09\u3002\n- **BM8563 RTC \u6df1\u5ea6\u4f11\u7720 + \u5e72\u51c0\u5173\u673a\u754c\u9762**\uff1a\u652f\u6301 **\u5e38\u4eae / 5 \u5206\u949f / 15 \u5206\u949f RTC \u5b9a\u65f6\u4f11\u7720**\uff08\u63d2 USB \u65f6\u4e94\u952e\u4efb\u610f\u952e\u5524\u9192\uff0c\u7535\u6c60\u4e0b\u5b9a\u65f6\u5524\u9192\u5237\u5c4f\u540e\u5f7b\u5e95\u65ad\u7535\u7eed\u5b58\u753b\u9762\uff09\uff1b\u957f\u6309\u7535\u6e90\u952e\u81ea\u52a8\u6e05\u9664 RTC \u5b9a\u65f6\u5668\u5e76\u5237\u51fa\u53cc\u6846 `\u5df2\u5173\u673a / POWER OFF` \u9759\u6001\u94ed\u724c\u540e\u5173\u673a\u3002\n\n### \u6309\u952e\u64cd\u4f5c\u6307\u5357\n- **\u4fa7\u9762\u4e09\u5411\u62e8\u8f6e \u4e0a/\u4e0b**\uff1a\u5730\u7403\u4eea\u5207\u6362\u5730\u9707\uff5c\u5217\u8868 / \u8bbe\u7f6e / \u57ce\u5e02 / \u68c0\u6d4b\u9875\u9762\u6eda\u52a8\n- **\u4fa7\u9762\u4e09\u5411\u62e8\u8f6e \u6309\u4e0b**\uff1a\u5730\u7403\u4eea\u5faa\u73af\u7f29\u653e\uff08`1x \u2192 2x \u2192 4x \u2192 8x \u2192 0.7x \u5168\u666f`\uff09\uff5c\u5217\u8868\u805a\u7126\u9707\u4e2d\uff5c\u8bbe\u7f6e/\u57ce\u5e02\u786e\u8ba4\uff5c**\u53cc\u51fb**\u67e5\u770b\u5730\u9707\u6ce2\u8be6\u60c5\uff5c**\u957f\u6309**\u5f52\u4f4d Home\n- **\u9876\u90e8\u7269\u7406\u6309\u952e**\uff1a**\u5355\u51fb**\u5173\u95ed\u5f39\u7a97 / \u8fd4\u56de / \u5faa\u73af\u5207\u6362\u89c6\u56fe\uff08\u5730\u7403\u4eea \u2192 \u5217\u8868 \u2192 \u8bbe\u7f6e\uff09\uff5c**\u53cc\u51fb**\u5f52\u4f4d Home\uff5c**\u957f\u6309**\u4e00\u952e\u9759\u97f3\n- **\u4fa7\u9762\u7535\u6e90\u952e**\uff1a**\u5355\u51fb**\u7acb\u5373 6 \u6e90\u540c\u6b65 + \u539f\u5382 OTP \u5168\u5237\u6e05\u5c4f\uff5c**\u957f\u6309**\u6e05\u9664\u5b9a\u65f6\u5e76\u5173\u673a",
+    "cover": "https://m5burner-cdn.m5stack.com/community/70892/2136047234603192322/2136047234607386626/cover/2136047234607386628.png",
+    "category": "coreink",
+    "tags": [
+      "Tools",
+      "Sensors & Monitoring",
+      "Utilities"
+    ],
+    "author": "elephas",
+    "github": "",
+    "download": 0,
+    "versions": [
+      {
+        "version": "1.0.1",
+        "version_id": "2136047234607386626",
+        "published_at": "2026-12-25",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/70892/2136047234603192322/2136047234607386626/bin/2136047234607386627.bin",
+        "Fs": 1685808,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1620272,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "coreink",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1620272,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1620272,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-25T01:53:51Z",
+            "etag": "\"7AD1EA3823907DDFA3059C5FA159496F\"",
+            "last_modified": "Thu, 24 Dec 2026 10:32:01 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "32"
   },
   {
     "_id": "2136048772654469121",
@@ -152211,7 +152361,7 @@
     ],
     "author": "XPY-US",
     "github": "https://github.com/XPY-US/Commercial-FirmEsp32/releases/tag/FIRMWARE",
-    "download": 1475,
+    "download": 1476,
     "versions": [
       {
         "version": "v3.2.1",
@@ -159026,7 +159176,7 @@
     ],
     "author": "oliverxing",
     "github": "https://github.com/oliverxing2025/nostalgic-fruit-machine",
-    "download": 148,
+    "download": 149,
     "versions": [
       {
         "version": "0.7.0",
@@ -159306,7 +159456,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 1019,
+    "download": 1020,
     "versions": [
       {
         "version": "v0.7.3",
@@ -159609,7 +159759,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 1019,
+    "download": 1020,
     "versions": [
       {
         "version": "v0.7.3",
@@ -160256,8 +160406,8 @@
   {
     "_id": "2135447842921811969",
     "fid": "2135447842921811969",
-    "name": "O-NAV Sync WiFi Map Downloader",
-    "description": "<p>O-NAV-Sync is the companion app for O-NAVIGATION PocketPilot. It downloads map tiles, places, and roads over WiFi straight to the Cardputer SD card. No computer and no Python needed.</p>\n<p><strong>New users:</strong> read the <a href=\"https://github.com/1Captain101/pocketpilot/blob/main/docs/sync-guide.md\">O-NAV-Sync beginner guide</a>. It shows every key and what to expect. Install <a href=\"https://bmorcelli.github.io/Launcher/webflasher.html\">M5Launcher</a> first if your Cardputer does not have it, then install O-NAV and O-NAV-Sync with M5Launcher so both apps stay side by side. This WebBurner file is a full USB flash of O-NAV-Sync only. The main O-NAV app is a separate entry. Files: <a href=\"https://github.com/1Captain101/pocketpilot/releases/tag/v1.0.0\">release page</a>.</p>\n<ul>\n<li>2.4 GHz WiFi setup with network scan</li>\n<li>Choose the centre: O-NAV Sync point, GPS location, or type a latitude and longitude</li>\n<li>Map tiles: 1\u201320 km radius, zoom Z14\u2013Z19. Default: 5 km, Z17</li>\n<li>Places for search and Near me: 1\u201310 km</li>\n<li>Roads for routing: 1\u20133 km for detailed streets, 10\u201350 km for main roads</li>\n<li>Saves everything to <code>/map</code> on the SD card for O-NAV to use at once</li>\n</ul>\n<p><strong>Hardware:</strong> M5Stack Cardputer ADV, a FAT32 microSD card, and a 2.4 GHz WiFi network with internet access.</p>\n<p><strong>First start:</strong></p>\n<ol>\n<li>Copy <code>voice.pak</code> to <code>/map/voice.pak</code> on the SD card.</li>\n<li>Install O-NAV-Sync and O-NAV with M5Launcher.</li>\n<li>Run O-NAV-Sync. Press <strong>4</strong> for WiFi setup, then <strong>1</strong> Map tiles, <strong>2</strong> Places for an area, and <strong>3</strong> Roads for an area. Press <strong>Enter</strong> to download each one.</li>\n<li>Run O-NAV. Go outside, wait for a GPS fix, and pick a place.</li>\n</ol>\n<p>Map data is not included. O-NAV-Sync downloads only the area you choose. O-NAV does not need WiFi after that. Open source under the MIT licence.</p>",
+    "name": "O-NAV Sync WiFi Map Downloader for Pocket Pilot",
+    "description": "<p>O-NAV-Sync is the companion app for O-NAVIGATION PocketPilot. It downloads map tiles, places, and roads over WiFi straight to the Cardputer SD card. No computer and no Python needed.<br><br>**New users:** read the [O-NAV-Sync beginner guide](https://github.com/1Captain101/pocketpilot/blob/main/docs/sync-guide.md). It shows every key and what to expect. Install [M5Launcher](https://bmorcelli.github.io/Launcher/webflasher.html) first if your Cardputer does not have it, then install O-NAV and O-NAV-Sync with M5Launcher so both apps stay side by side. This WebBurner file is a full USB flash of O-NAV-Sync only. The main O-NAV app is a separate entry. Files: [release page](https://github.com/1Captain101/pocketpilot/releases/tag/v1.1.0).<br><br>- 2.4 GHz WiFi setup with network scan<br>- Choose the centre: O-NAV Sync point, GPS location, or type a latitude and longitude<br>- Map tiles: 1\u201320 km radius, zoom Z14\u2013Z19. Default: 5 km, Z17<br>- Places for search and Near me: 1\u201310 km<br>- Roads for routing: 1\u20133 km for detailed streets, 10 km for main roads<br>- Saves everything to `/map` on the SD card for O-NAV to use at once<br><br>**Hardware:** M5Stack Cardputer ADV, a FAT32 microSD card, and a 2.4 GHz WiFi network with internet access. The Cap LoRa-1262 GNSS cap is not needed unless you choose **Use my location (GPS)** as the map centre. You can also type coordinates or use a Sync point without the cap.<br><br>**First start:**<br>1. Copy `voice.pak` to `/map/voice.pak` on the SD card.<br>2. Install O-NAV-Sync and O-NAV with M5Launcher.<br>3. Run O-NAV-Sync. Press **4** for WiFi setup, then **1** Map tiles, **2** Places for an area, and **3** Roads for an area. Press **Enter** to download each one.<br>4. Run O-NAV. Go outside, wait for a GPS fix, and pick a place.<br><br>Map data is not included. O-NAV-Sync downloads only the area you choose. O-NAV does not need WiFi after that. Open source under the MIT licence.</p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;",
     "cover": "https://m5burner-cdn.m5stack.com/community/2135435338439102465/2135447842921811969/2135447842921811970/cover/2135447842921811972.png",
     "category": "cardputer-adv",
     "tags": [
@@ -160321,11 +160471,11 @@
         "published_at": "2026-12-25",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2135435338439102465/2135447842921811969/2136274318512525313/bin/2136274318512525314.bin",
         "Fs": 1496272,
+        "as": 1430736,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1430736,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -164701,7 +164851,7 @@
     ],
     "author": "gadget_heaven",
     "github": "https://github.com/craigdianesmith-glitch/tab5-adsb-flight-tracker-cpp",
-    "download": 220,
+    "download": 221,
     "versions": [
       {
         "version": "1.1.2",
@@ -168355,7 +168505,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/M5PaperColor-UserDemo",
-    "download": 293,
+    "download": 294,
     "versions": [
       {
         "version": "v1.0.0",
@@ -202517,7 +202667,7 @@
     ],
     "author": "Dylan Luo",
     "github": "https://github.com/Ocean-lhy/StackChan",
-    "download": 183,
+    "download": 184,
     "versions": [
       {
         "version": "v1.6.0",
@@ -204134,7 +204284,7 @@
     "fid": "2132785898784681986",
     "name": "StackChan-AI-Companion",
     "description": "## StackChan AI Companion\n\n**AI \u8fd8\u5728\u5fd9\uff0c\u8fd8\u662f\u5728\u7b49\u6211\u6279\u51c6\uff1f** \u4e0d\u7528\u5207\u6362\u7a97\u53e3\uff0c\u62ac\u5934\u770b\u770b\u684c\u4e0a\u7684 StackChan\u3002\n\n\u5f53 Codex \u6216 DeepSeek Harness\uff08DSH\uff09\u8bfb\u53d6\u6587\u4ef6\u65f6\uff0cStackChan \u4f1a\u6234\u4e0a\u773c\u955c\uff1b\u8fd0\u884c\u6d4b\u8bd5\u65f6\uff0c\u773c\u775b\u4f1a\u53d8\u6210\u4e24\u652f\u7eff\u8272\u8bd5\u7ba1\u3002\u9700\u8981\u4f60\u786e\u8ba4\u65f6\uff0c\u5b83\u4f1a\u4eae\u8d77\u95ee\u53f7\uff0c\u63d0\u9192\u4f60\u56de\u5230\u7535\u8111\u4e0a\u5904\u7406\u3002\n\n**\u8bf7\u6838\u5bf9\u786c\u4ef6\uff1a** \u672c\u56fa\u4ef6\u4ec5\u9002\u7528\u4e8e M5Stack StackChan K151\uff08CoreS3\u3001ESP32-S3\u300116 MiB Flash\uff09\u3002\n\n> **\u4ec5\u70e7\u5f55\u56fa\u4ef6\u8fd8\u4e0d\u80fd\u540c\u6b65 AI \u72b6\u6001\u3002** M5Burner \u53ea\u63d0\u4f9b\u673a\u5668\u4eba\u56fa\u4ef6\u3002\u8bf7\u5728 Windows x64 \u7535\u8111\u4e0a\u4ece GitHub \u4e0b\u8f7d\u5e76\u914d\u7f6e\u5bf9\u5e94\u63d2\u4ef6\u3002\u53ea\u7528\u4e00\u4e2a\u52a9\u624b\uff0c\u5b89\u88c5\u5bf9\u5e94\u7684\u4e00\u6b3e\u5373\u53ef\uff1b\u4e24\u4e2a\u52a9\u624b\u90fd\u7528\uff0c\u8bf7\u5b89\u88c5\u4e24\u6b3e\u63d2\u4ef6\u3002\n\n[\u4ece GitHub \u4e0b\u8f7d\u63d2\u4ef6](https://github.com/DTKJS/StackChan-AI-Companion/releases) \u00b7 [\u4e2d\u6587\u5b89\u88c5\u6307\u5357](https://github.com/DTKJS/StackChan-AI-Companion#\u5b89\u88c5\u6307\u5357)\n\n\u5982\u679c StackChan \u4e5f\u6210\u4e86\u4f60\u7684\u684c\u9762\u4f19\u4f34\uff0c\u6b22\u8fce\u5230 [GitHub \u9879\u76ee\u4e3b\u9875](https://github.com/DTKJS/StackChan-AI-Companion) \u7ed9\u6211\u4eec\u70b9\u4e2a Star \u2b50\u3002\u8c22\u8c22\u4f60\u7684\u652f\u6301\uff01\n\n---\n\n**Is my AI assistant still working, or is it waiting for my approval?** Just glance at StackChan instead of switching windows.\n\nWhen Codex or DeepSeek Harness (DSH) reads a file, StackChan puts on glasses. When it runs tests, its eyes turn into two green test tubes. A question mark lets you know when to return to your computer and review a request.\n\n**Check your hardware:** This firmware is for the M5Stack StackChan K151 only (CoreS3, ESP32-S3, 16 MiB flash).\n\n> **Flashing alone won't enable live status updates.** M5Burner provides only the robot firmware. On your Windows x64 PC, download the Codex or DSH plugin from GitHub and follow the setup guide. If you use both assistants, install both plugins.\n\n[Download plugins from GitHub](https://github.com/DTKJS/StackChan-AI-Companion/releases) \u00b7 [English setup guide](https://github.com/DTKJS/StackChan-AI-Companion/blob/main/README.en.md#installation)\n\nIf StackChan has found a home on your desk, please consider giving the [project a \u2b50 on GitHub](https://github.com/DTKJS/StackChan-AI-Companion). Thanks for your support!",
-    "cover": "https://m5burner-cdn.m5stack.com/community/2132782415750754306/2132785898784681986/2136186756095709185/cover/2136186756095709187.gif",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2132782415750754306/2132785898784681986/2136186756095709185/cover/2136194031975829507.gif",
     "category": "stackchan",
     "tags": [
       "Tools",
@@ -210949,11 +211099,11 @@
         "published_at": "2026-12-25",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2135770655041949698/2135770926614745090/2136242750314156033/bin/2136242750314156034.bin",
         "Fs": 2697648,
+        "as": 2632112,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 2632112,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -239049,7 +239199,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 42662,
+    "download": 42663,
     "versions": [
       {
         "version": "v2.0.3",
@@ -291380,7 +291530,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 26131,
+    "download": 26132,
     "versions": [
       {
         "version": "Alpha-29",
@@ -455476,7 +455626,7 @@
     ],
     "author": "andjiang",
     "github": "https://github.com/andjiang0083/no-signal",
-    "download": 42,
+    "download": 43,
     "versions": [
       {
         "version": "0.1.0",
@@ -468323,7 +468473,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18736,
+    "download": 18737,
     "versions": [
       {
         "version": "3.0.2",
@@ -468523,7 +468673,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18736,
+    "download": 18737,
     "versions": [
       {
         "version": "3.0.2",
@@ -468723,7 +468873,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18736,
+    "download": 18737,
     "versions": [
       {
         "version": "3.0.2",
