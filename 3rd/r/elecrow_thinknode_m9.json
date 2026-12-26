@@ -580,6 +580,53 @@
         "fid": "CFW2C5767KLO4XBZEXP5CD3MYEKPZMAT",
         "versions": [
             {
+                "version": "v8.3.0",
+                "published_at": "2026-12-26",
+                "file": "https://github.com/oumike/camillia-mt/releases/download/v8.3.0/camillia-mt-m9-v8.3.0-ota.bin",
+                "Fs": 5569760,
+                "nb": true,
+                "ao": 0,
+                "as": 5569760,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "elecrow-thinknode-m9",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 5569760,
+                        "partition_size": 5569760,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 5569760,
+                            "source_offset": 0,
+                            "copy_size": 5569760,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No partition table found; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-26T01:23:21Z",
+                        "etag": "\"0x8DF62EE42B087F2\"",
+                        "last_modified": "Sat, 26 Dec 2026 01:19:17 GMT"
+                    }
+                }
+            },
+            {
                 "version": "v8.2.0",
                 "published_at": "2026-12-25",
                 "file": "https://github.com/oumike/camillia-mt/releases/download/v8.2.0/camillia-mt-m9-v8.2.0-ota.bin",
@@ -999,53 +1046,6 @@
                         "analyzed_at": "2026-12-17T13:17:02Z",
                         "etag": "\"0x8DF5A560ACF172D\"",
                         "last_modified": "Tue, 15 Dec 2026 02:49:30 GMT"
-                    }
-                }
-            },
-            {
-                "version": "v7.0.2",
-                "published_at": "2026-12-12",
-                "file": "https://github.com/oumike/camillia-mt/releases/download/v7.0.2/camillia-mt-m9-v7.0.2-ota.bin",
-                "Fs": 4425808,
-                "nb": true,
-                "ao": 0,
-                "as": 4425808,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "install": {
-                    "schema": 1,
-                    "format": "app",
-                    "target": "elecrow-thinknode-m9",
-                    "app": {
-                        "source_offset": 0,
-                        "image_size": 4425808,
-                        "partition_size": 4425808,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 4425808,
-                            "source_offset": 0,
-                            "copy_size": 4425808,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "file_size",
-                        "confidence": "partial",
-                        "warnings": [
-                            "No partition table found; manifest generated from file size and detected app offset."
-                        ],
-                        "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-12-17T13:17:02Z",
-                        "etag": "\"0x8DF57EFB2897832\"",
-                        "last_modified": "Sat, 12 Dec 2026 01:31:51 GMT"
                     }
                 }
             }
