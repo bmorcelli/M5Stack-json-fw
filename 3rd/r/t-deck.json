@@ -6719,6 +6719,61 @@
         "name": "Meshtastic",
         "versions": [
             {
+                "version": "2.8.4.518d1da",
+                "published_at": "2026-12-27",
+                "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/e0cf35bcda9369ce2db62ac68f8b78f702581965/firmware-2.8.4.518d1da/firmware-t-deck-2.8.4.518d1da.factory.bin",
+                "Fs": 2511616,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 2446080,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-deck",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 2446080,
+                        "partition_size": 6553600,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 6553600,
+                            "source_offset": 65536,
+                            "copy_size": 2446080,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 3538944,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-27T04:53:38Z",
+                        "etag": "W/\"f1db41f813da809f436f468d23cebc0dc068d233995aa9540f0cd0e257dd6b7c\""
+                    }
+                }
+            },
+            {
                 "version": "2.8.4.24904d0",
                 "published_at": "2026-12-24",
                 "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/e0cf35bcda9369ce2db62ac68f8b78f702581965/firmware-2.8.4.24904d0/firmware-t-deck-2.8.4.24904d0.factory.bin",
@@ -7212,24 +7267,37 @@
                         "etag": "W/\"1c26a26b71203b68053c57257abbbf1ec12a307e814d993292934322b802ece8\""
                     }
                 }
-            },
+            }
+        ],
+        "fid": "CFW04QB0MN83B0VC0ZFURLETKQGP1JRJ",
+        "esp": "s3",
+        "category": "t-deck"
+    },
+    {
+        "author": "Meshtastic",
+        "cover": "https://meshtastic.org/img/logo.svg",
+        "logic": "meshtastic",
+        "github": "https://meshtastic.org/",
+        "description": "An open source, off-grid, decentralized mesh network built to run on affordable, low-power devices. No cell towers. No internet. Just pure peer-to-peer connectivity.",
+        "name": "Meshtastic Fancy UI",
+        "versions": [
             {
-                "version": "2.7.15.567b8ea",
-                "published_at": "2025-11-19",
-                "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/e0cf35bcda9369ce2db62ac68f8b78f702581965/firmware-2.7.15.567b8ea/firmware-t-deck-2.7.15.567b8ea.bin",
-                "Fs": 2208672,
+                "version": "2.8.4.518d1da",
+                "published_at": "2026-12-27",
+                "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/e0cf35bcda9369ce2db62ac68f8b78f702581965/firmware-2.8.4.518d1da/firmware-t-deck-tft-2.8.4.518d1da.factory.bin",
+                "Fs": 4122288,
                 "s": 0,
                 "f": 0,
                 "f2": 0,
                 "ao": 65536,
-                "as": 2143136,
+                "as": 4056752,
                 "install": {
                     "schema": 1,
                     "format": "merged",
                     "target": "t-deck",
                     "app": {
                         "source_offset": 65536,
-                        "image_size": 2143136,
+                        "image_size": 4056752,
                         "partition_size": 6553600,
                         "label_policy": "next_app",
                         "subtype_policy": "next_ota"
@@ -7242,7 +7310,7 @@
                             "role": "firmware",
                             "size": 6553600,
                             "source_offset": 65536,
-                            "copy_size": 2143136,
+                            "copy_size": 4056752,
                             "required": true,
                             "source": "firmware"
                         },
@@ -7263,24 +7331,11 @@
                         "confidence": "exact",
                         "warnings": [],
                         "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-12-27T04:38:30Z",
-                        "etag": "W/\"dd29b2b8c5b08ae63e756e1f9b97f0701fde4cda7ecc91efa9e50b0e64d31bf0\""
+                        "analyzed_at": "2026-12-27T04:53:38Z",
+                        "etag": "W/\"3298dd0890531c6676f460644163caf54f41781f963f9a812f0d367a381da829\""
                     }
                 }
-            }
-        ],
-        "fid": "CFW04QB0MN83B0VC0ZFURLETKQGP1JRJ",
-        "esp": "s3",
-        "category": "t-deck"
-    },
-    {
-        "author": "Meshtastic",
-        "cover": "https://meshtastic.org/img/logo.svg",
-        "logic": "meshtastic",
-        "github": "https://meshtastic.org/",
-        "description": "An open source, off-grid, decentralized mesh network built to run on affordable, low-power devices. No cell towers. No internet. Just pure peer-to-peer connectivity.",
-        "name": "Meshtastic Fancy UI",
-        "versions": [
+            },
             {
                 "version": "2.8.4.24904d0",
                 "published_at": "2026-12-24",
@@ -7773,61 +7828,6 @@
                         "bytes_downloaded_for_analysis": 36864,
                         "analyzed_at": "2026-12-27T04:38:31Z",
                         "etag": "W/\"961175d25ce03174af65316dcc7c5bfdf0dbaf278c2720b6614de1424c366cf6\""
-                    }
-                }
-            },
-            {
-                "version": "2.7.15.567b8ea",
-                "published_at": "2025-11-19",
-                "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/e0cf35bcda9369ce2db62ac68f8b78f702581965/firmware-2.7.15.567b8ea/firmware-t-deck-tft-2.7.15.567b8ea.bin",
-                "Fs": 3593792,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 3528256,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "t-deck",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 3528256,
-                        "partition_size": 6553600,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 6553600,
-                            "source_offset": 65536,
-                            "copy_size": 3528256,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "spiffs",
-                            "label": "spiffs",
-                            "role": "spiffs",
-                            "size": 3538944,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 36864,
-                        "analyzed_at": "2026-12-27T04:38:31Z",
-                        "etag": "W/\"5d41819a17a80cb48b1c5062f0d74092f7ebd6f50c5c878ca71c9beac237359b\""
                     }
                 }
             }

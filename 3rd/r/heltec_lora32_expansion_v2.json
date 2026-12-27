@@ -8,6 +8,61 @@
         "name": "Meshtastic",
         "versions": [
             {
+                "version": "2.8.4.518d1da",
+                "published_at": "2026-12-27",
+                "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/e0cf35bcda9369ce2db62ac68f8b78f702581965/firmware-2.8.4.518d1da/firmware-heltec-v4-r8-tft-2.8.4.518d1da.factory.bin",
+                "Fs": 4056032,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 3990496,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "heltec-lora32-expansion-v2",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 3990496,
+                        "partition_size": 6553600,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 6553600,
+                            "source_offset": 65536,
+                            "copy_size": 3990496,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 3538944,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 36864,
+                        "analyzed_at": "2026-12-27T04:53:37Z",
+                        "etag": "W/\"1d20979c712dedf54365437ecc5b1ae65d6edd42734fd89b4b1a210887b06618\""
+                    }
+                }
+            },
+            {
                 "version": "2.8.4.24904d0",
                 "published_at": "2026-12-24",
                 "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/e0cf35bcda9369ce2db62ac68f8b78f702581965/firmware-2.8.4.24904d0/firmware-heltec-v4-r8-tft-2.8.4.24904d0.factory.bin",
