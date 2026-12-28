@@ -5562,7 +5562,7 @@
     ],
     "author": "ADdev",
     "github": "https://github.com/ADdevx/AD-Arcade-M5StickCPlus2",
-    "download": 273,
+    "download": 274,
     "versions": [
       {
         "version": "v1.7",
@@ -14962,7 +14962,7 @@
     ],
     "author": "othex-labs",
     "github": "https://github.com/othex-labs/archy-radio",
-    "download": 44,
+    "download": 45,
     "versions": [
       {
         "version": "1.2.1",
@@ -15037,7 +15037,7 @@
     ],
     "author": "othex-labs",
     "github": "https://github.com/othex-labs/archy-radio",
-    "download": 44,
+    "download": 45,
     "versions": [
       {
         "version": "1.2.1",
@@ -22514,6 +22514,71 @@
             "analyzed_at": "2026-12-28T18:36:34Z",
             "etag": "\"0AECD1A38EE8DBA91B41EE10D28399BA\"",
             "last_modified": "Thu, 16 Jul 2026 04:27:54 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "2137631023875919873",
+    "fid": "2137631023875919873",
+    "name": "BendCalc",
+    "description": "<p>Field-ready conduit bending calculator and IMU angle-verification utility for electricians. Computes bend distances, shrink, marks, and multi-point layouts with persistent NVS storage (<code>Preferences</code>), native no-<code>Fn</code> navigation, explicit <code>Enter</code>-to-edit decimal entry, and orientation-safe 3D floor-zeroed angle checks.</p><h3>Features</h3><ul><li><p><strong>Bend Types:</strong> Offset, 3-Point Saddle, 4-Point Saddle, Rolling Offset (<code>hypotf</code> true offset), and 90\u00b0 Stub (auto-locks angle to <code>90\u00b0</code> / <code>x1.00</code> and restores your prior angle when switching away).</p></li><li><p><strong>Calculations &amp; Marks:</strong> Displays multipliers (<code>x%.2f</code>), shrink values, gain/take-up reference (<code>1/2\"</code>\u2013<code>2\"</code>), and step-by-step mark layouts in <strong>CALC</strong> and <strong>MARKS</strong>.</p></li><li><p><strong>Units &amp; Rotation:</strong> Toggle Imperial (<code>in</code>) / Metric (<code>cm</code>) with <code>U</code>, and cycle display rotation with <code>R</code>.</p></li><li><p><strong>Persistent State:</strong> Saves settings, floor baseline vector, and locked verification snapshots in NVS (<code>bendapp</code>).</p></li><li><p><strong>3D Floor-Zeroed VERIFY:</strong> Captures a normalized 3D gravity vector on the floor/baseline leg (<code>Z</code>, shown as <code>Fl:YES</code>), filters IMU spikes, computes <strong>Adjusted Goal</strong> (<code>Adj</code>), and locks snapshot checks (<code>Enter</code> / <code>M</code> to remeasure).</p></li></ul><h3>Hardware Compatibility</h3><ul><li><p><strong>M5Stack Cardputer-Adv (Full support):</strong> Native display, keyboard, NVS, and built-in IMU for live <code>VERIFY</code> and floor zeroing.</p></li><li><p><strong>Cardputer / v1.1 (Partial support):</strong> <code>CALC</code> and <code>MARKS</code> run; <code>VERIFY</code> safely guards with <code>IMU: N/A</code> unless an external IMU is present. Build against current <code>M5Cardputer</code> / <code>M5Unified</code> / <code>M5GFX</code> and ESP32-S3 board support.</p></li></ul><h2>Keymapping</h2><h3>Navigation &amp; Modes (No <code>Fn</code> Required)</h3><table><thead><tr><td><p><strong>Key / Combo</strong></p></td><td><p><strong>Action</strong></p></td><td><p><strong>Notes</strong></p></td></tr></thead><tbody><tr><td><p><code>;</code> (or <code>Fn + ;</code>)</p></td><td><p>Move selection <strong>Up</strong></p></td><td><p>Active when not editing a number</p></td></tr><tr><td><p><code>.</code> (or <code>Fn + .</code>)</p></td><td><p>Move selection <strong>Down</strong></p></td><td><p>Native arrow behavior; does not hijack numeric rows</p></td></tr><tr><td><p><code>,</code> or <code>-</code> (or <code>Fn + ,</code>)</p></td><td><p>Adjust / cycle <strong>Left</strong></p></td><td><p>Decrements values or steps previous option</p></td></tr><tr><td><p><code>/</code> or <code>=</code> or <code>+</code> (or <code>Fn + /</code>)</p></td><td><p>Adjust / cycle <strong>Right</strong></p></td><td><p>Increments values or steps next option</p></td></tr><tr><td><p><code>Tab</code></p></td><td><p>Cycle screen mode</p></td><td><p><code>CALC</code> \u2192 <code>MARKS</code> \u2192 <code>VERIFY</code> (cancels active edit)</p></td></tr><tr><td><p><code>U</code></p></td><td><p>Toggle units</p></td><td><p>Imperial (<code>in</code>) \u2194 Metric (<code>cm</code>), saved to NVS</p></td></tr><tr><td><p><code>R</code></p></td><td><p>Rotate display</p></td><td><p>Cycles rotation <code>0\u20133</code>, saved to NVS</p></td></tr></tbody></table><h3>Numeric Entry Modal (<code>CALC</code> &amp; <code>VERIFY</code>)</h3><ul><li><p><strong>Editable fields:</strong> <code>Depth</code>/<code>Stub</code> (field 3), <code>Start</code>/<code>Roll</code> (field 4) in <code>CALC</code>; <code>Tol</code> (field 1) in <code>VERIFY</code>.</p></li><li><p><code><strong>Enter</strong></code>: Opens edit mode (<code>Edit: _</code>) on an editable field; press <code><strong>Enter</strong></code> again to parse (<code>isfinite</code>), clamp, save to NVS, and exit.</p></li><li><p><code><strong>0\u20139</strong></code><strong> and </strong><code><strong>.</strong></code>: Appends digits/decimal (blocks duplicate <code>.</code>; supports leading decimals like <code>.75</code>).</p></li><li><p><code><strong>Backspace</strong></code><strong> / </strong><code><strong>Del</strong></code>: Deletes last character; exits edit mode if buffer is already empty.</p></li></ul><h3><code>VERIFY</code> Mode Controls</h3><table><thead><tr><td><p><strong>Key</strong></p></td><td><p><strong>Action</strong></p></td></tr></thead><tbody><tr><td><p><code>Z</code></p></td><td><p>Zero floor/baseline 3D gravity vector (<code>Fl:YES</code>), clears lock, saves to NVS</p></td></tr><tr><td><p><code>Enter</code></p></td><td><p>Capture and lock relative angle snapshot (when not editing <code>Tol</code>)</p></td></tr><tr><td><p><code>M</code></p></td><td><p>Unlock / remeasure live angle</p></td></tr></tbody></table>",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2137629565621276674/2137631023875919873/2137631023875919874/cover/2137631023875919876.png",
+    "category": "cardputer-adv",
+    "tags": [
+      "Tools"
+    ],
+    "author": "ODonaldC",
+    "github": "",
+    "download": 0,
+    "versions": [
+      {
+        "version": "1.0",
+        "version_id": "2137631023875919874",
+        "published_at": "2026-12-29",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2137629565621276674/2137631023875919873/2137631023875919874/bin/2137631023875919875.bin",
+        "Fs": 553552,
+        "nb": true,
+        "ao": 0,
+        "as": 553552,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "app",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 0,
+            "image_size": 553552,
+            "partition_size": 553552,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 553552,
+              "source_offset": 0,
+              "copy_size": 553552,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "file_size",
+            "confidence": "partial",
+            "warnings": [
+              "No valid partition table found in searched offsets; manifest generated from file size and detected app offset."
+            ],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T19:39:16Z",
+            "etag": "\"5F81E345953D44F6629092FC3B6016B9\"",
+            "last_modified": "Mon, 28 Dec 2026 19:25:26 GMT"
           }
         }
       }
@@ -31063,7 +31128,7 @@
     ],
     "author": "ananas8867",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 519,
+    "download": 520,
     "versions": [
       {
         "version": "1.15",
@@ -57193,7 +57258,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/M5Cardputer-UserDemo",
-    "download": 21368,
+    "download": 21369,
     "versions": [
       {
         "version": "V0.9.1",
@@ -69911,7 +69976,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1623,
+    "download": 1624,
     "versions": [
       {
         "version": "1.0.1",
@@ -70278,7 +70343,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1623,
+    "download": 1624,
     "versions": [
       {
         "version": "1.0.1",
@@ -70645,7 +70710,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 693,
+    "download": 695,
     "versions": [
       {
         "version": "1.0.1",
@@ -82657,7 +82722,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project",
-    "download": 2786,
+    "download": 2787,
     "versions": [
       {
         "version": "v1.5.1-beta",
@@ -88080,7 +88145,7 @@
     ],
     "author": "Richard6655",
     "github": "",
-    "download": 119,
+    "download": 120,
     "versions": [
       {
         "version": "v1.0",
@@ -88218,7 +88283,7 @@
     ],
     "author": "Richard6655",
     "github": "",
-    "download": 119,
+    "download": 120,
     "versions": [
       {
         "version": "v1.0",
@@ -96464,7 +96529,7 @@
     ],
     "author": "mccarroll",
     "github": "",
-    "download": 47,
+    "download": 48,
     "versions": [
       {
         "version": "1,0",
@@ -100374,7 +100439,7 @@
     ],
     "author": "origin-heyiao",
     "github": "https://github.com/allinnb/hermes-gadget-sdk",
-    "download": 25,
+    "download": 26,
     "versions": [
       {
         "version": "v0.3.1",
@@ -102625,7 +102690,7 @@
     ],
     "author": "Fr4nx40",
     "github": "https://github.com/fr4nx40/IRCloner-Cardputer-ADV/",
-    "download": 143,
+    "download": 144,
     "versions": [
       {
         "version": "1.0.1",
@@ -114632,7 +114697,7 @@
     ],
     "author": "ElectroIoT.in",
     "github": "https://github.com/ElectroIoT/M5-Fire-Kids-Clock",
-    "download": 11,
+    "download": 12,
     "versions": [
       {
         "version": "v1.1.0",
@@ -120759,7 +120824,7 @@
     ],
     "author": "Devsur",
     "github": "https://github.com/Devsur11/M5Gotchi",
-    "download": 2749,
+    "download": 2750,
     "versions": [
       {
         "version": "v0.5.5",
@@ -121929,7 +121994,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 109936,
+    "download": 109937,
     "versions": [
       {
         "version": "2.4.10",
@@ -122453,7 +122518,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 109936,
+    "download": 109937,
     "versions": [
       {
         "version": "2.4.10",
@@ -143688,7 +143753,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-Marble3D",
-    "download": 39,
+    "download": 40,
     "versions": [
       {
         "version": "v1.0.0",
@@ -146185,7 +146250,7 @@
     ],
     "author": "Pierre747",
     "github": "https://github.com/Pierre747/meshcore-m5stack-unit-c6l",
-    "download": 31,
+    "download": 32,
     "versions": [
       {
         "version": "v1.19.3",
@@ -165124,7 +165189,7 @@
     ],
     "author": "EvilAngel91",
     "github": "https://github.com/BruceDevices/firmware/releases",
-    "download": 1515,
+    "download": 1516,
     "versions": [
       {
         "version": "1.14",
@@ -181504,7 +181569,7 @@
     ],
     "author": "Withphildev",
     "github": "https://github.com/Withphildev/PocketLab-StickS3",
-    "download": 158,
+    "download": 159,
     "versions": [
       {
         "version": "0.16.0",
@@ -214840,7 +214905,7 @@
     ],
     "author": "Randomsnail",
     "github": "https://github.com/RandomSnail/StickOS",
-    "download": 30,
+    "download": 31,
     "versions": [
       {
         "version": "2.1.1",
@@ -214918,7 +214983,7 @@
     ],
     "author": "michael wxh",
     "github": "https://github.com/sipjjeo/sticks3-ai-quota-monitor",
-    "download": 14,
+    "download": 15,
     "versions": [
       {
         "version": "0.5.1",
@@ -216089,7 +216154,7 @@
     ],
     "author": "Badwordz",
     "github": "https://github.com/Badwordz/StickWatch",
-    "download": 54,
+    "download": 55,
     "versions": [
       {
         "version": "1.0.1",
@@ -220224,7 +220289,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/espressif/esp-hosted-mcu",
-    "download": 1660,
+    "download": 1661,
     "versions": [
       {
         "version": "v1.4.1",
@@ -224163,7 +224228,7 @@
     ],
     "author": "zhaoker",
     "github": "https://github.com/zhaoker/M5stack_Tab5_AIO_box",
-    "download": 553,
+    "download": 554,
     "versions": [
       {
         "version": "2026.0623",
@@ -267342,7 +267407,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 6418,
+    "download": 6419,
     "versions": [
       {
         "version": "Alpha-29",
@@ -430751,7 +430816,7 @@
     ],
     "author": "sekibi",
     "github": "https://github.com/DarkFlippers/unleashed-firmware",
-    "download": 436,
+    "download": 437,
     "versions": [
       {
         "version": "1.0.0",
@@ -432702,7 +432767,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 30,
+    "download": 31,
     "versions": [
       {
         "version": "2026.10.0",
@@ -464131,7 +464196,7 @@
     ],
     "author": "duckeroonism",
     "github": "https://github.com/0ct0sec/M5PORKCHOP",
-    "download": 4,
+    "download": 5,
     "versions": [
       {
         "version": "v0.1.8b",
@@ -464206,7 +464271,7 @@
     ],
     "author": "duckeroonism",
     "github": "https://github.com/0ct0sec/M5PORKCHOP",
-    "download": 4,
+    "download": 5,
     "versions": [
       {
         "version": "v0.1.8b",
