@@ -381,12 +381,12 @@
     "esp": "32"
   },
   {
-    "_id": "1897200000000000009",
+    "_id": "1897200000000000009:stickc-plus",
     "fid": "1897200000000000009",
     "name": "2 Player Tilt Pong! For BOTH M5StickC Plus1 & Plus2",
     "description": "The original Pong was created in 1972 by Allan Alcorn, working for Atari Inc. It was released on November 29, 1972. And now you can play against your friends again today in 2025. Who needs flying cars?\n*Requires 2 M5Sticks - Plus1 Plus2 OR one of each.\nAnd a friend. \n\nTo play.  \nAfter burning the software to both devices. Start one up before the other! Or they won't sync. \n\nOn the first device, It will boot to the calibrate screen. It says press A, actually press M5. Its just a typo I forgot to fix from programming.\n\nWait for it to look for a Host, after a few seconds of not finding a Host it will create one. When it says Host: Waiting start your second device.\nIt will then connect via WiFi as a Client.  \n\nThen it starts fast! Tilt left to make paddle go UP tilt right to make paddle go DOWN. \n\nThat's it! I only had one of each device when testing, so I have not tried to connect two of the same devices, but it should be universal. \nThe sound does not turn off. My bad. But its not too loud.  \n\nI know. I cannot take a good picture if my life depended on it.\nHave fun with your blast from the past!\n\nThis is a 2 player tilt Pong created from the source code by freedomxxjustice \n\nModified by Coreymillia\n\nFor BOTH M5StickC Plus1 & M5StickC Plus2! First multi device compatible, 2 player firmware I have made.  Seemed like a good place to start.",
     "cover": "https://m5burner-cdn.m5stack.com/cover/0fe88f28d91ac496461cddea3746aadc.jpg",
-    "category": "stickc",
+    "category": "stickc-plus",
     "tags": [
       "Games",
       "Network & Communication"
@@ -409,7 +409,82 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "stickc",
+          "target": "stickc-plus",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 934704,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 934704,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T13:35:06Z",
+            "etag": "\"686F419210B60738FAC7C559CB2DDA57\"",
+            "last_modified": "Tue, 21 Oct 2025 21:12:27 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "32"
+  },
+  {
+    "_id": "1897200000000000009:stickc-plus2",
+    "fid": "1897200000000000009",
+    "name": "2 Player Tilt Pong! For BOTH M5StickC Plus1 & Plus2",
+    "description": "The original Pong was created in 1972 by Allan Alcorn, working for Atari Inc. It was released on November 29, 1972. And now you can play against your friends again today in 2025. Who needs flying cars?\n*Requires 2 M5Sticks - Plus1 Plus2 OR one of each.\nAnd a friend. \n\nTo play.  \nAfter burning the software to both devices. Start one up before the other! Or they won't sync. \n\nOn the first device, It will boot to the calibrate screen. It says press A, actually press M5. Its just a typo I forgot to fix from programming.\n\nWait for it to look for a Host, after a few seconds of not finding a Host it will create one. When it says Host: Waiting start your second device.\nIt will then connect via WiFi as a Client.  \n\nThen it starts fast! Tilt left to make paddle go UP tilt right to make paddle go DOWN. \n\nThat's it! I only had one of each device when testing, so I have not tried to connect two of the same devices, but it should be universal. \nThe sound does not turn off. My bad. But its not too loud.  \n\nI know. I cannot take a good picture if my life depended on it.\nHave fun with your blast from the past!\n\nThis is a 2 player tilt Pong created from the source code by freedomxxjustice \n\nModified by Coreymillia\n\nFor BOTH M5StickC Plus1 & M5StickC Plus2! First multi device compatible, 2 player firmware I have made.  Seemed like a good place to start.",
+    "cover": "https://m5burner-cdn.m5stack.com/cover/0fe88f28d91ac496461cddea3746aadc.jpg",
+    "category": "stickc-plus2",
+    "tags": [
+      "Games",
+      "Network & Communication"
+    ],
+    "author": "Coreymillia",
+    "github": "",
+    "download": 73,
+    "versions": [
+      {
+        "version": "v1.0",
+        "version_id": "1897300000000000015",
+        "published_at": "2025-10-21",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/firmware/9eccc51910438cfeaab35f90df64401b.bin",
+        "Fs": 1000240,
+        "as": 934704,
+        "ao": 65536,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "stickc-plus2",
           "app": {
             "source_offset": 65536,
             "image_size": 934704,
@@ -1579,7 +1654,7 @@
     "name": "8EncoderUnit-BrainWaveGenerator-M5StickCPlus2",
     "description": "This Arduino project designed for the M5StickC Plus2 utilizes the 8Encoder Unit inputs to generate brainwave-like audio frequencies and provides real-time visualization on an oscilloscope. This project enables users to experiment with various frequencies and pulse rates to create audiovisual patterns.",
     "cover": "https://m5burner-cdn.m5stack.com/cover/3007bd5fb80d30a57b512e33a02a42c1.png",
-    "category": "stickc",
+    "category": "stickc-plus2",
     "tags": [
       "Audio & Media"
     ],
@@ -1601,7 +1676,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "stickc",
+          "target": "stickc-plus2",
           "app": {
             "source_offset": 65536,
             "image_size": 966096,
@@ -11324,7 +11399,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/adversary",
-    "download": 342,
+    "download": 343,
     "versions": [
       {
         "version": "v0.3.0",
@@ -15727,7 +15802,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 335,
+    "download": 336,
     "versions": [
       {
         "version": "v1.0.0",
@@ -16066,7 +16141,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 316,
+    "download": 317,
     "versions": [
       {
         "version": "2026.10.0",
@@ -22196,7 +22271,7 @@
     ],
     "author": "geo_tp",
     "github": "https://github.com/geo-tp/ESP32-Bus-Pirate",
-    "download": 16171,
+    "download": 16172,
     "versions": [
       {
         "version": "0.1",
@@ -27592,7 +27667,7 @@
     "name": "BreeOS",
     "description": "A cute pocket OS for the Cardputer ADV (beta). Voice recorder, notepad, music player with background play, photo viewer, file manager, weather, Wi-Fi file transfer and seven color themes, plus Sprout, a little buddy who dances to your music. Needs a FAT32 microSD card. Wi-Fi is optional, for the clock, weather and file transfer. Press G0 to take a screenshot, or hold it on the menu to rotate the screen.",
     "cover": "https://m5burner-cdn.m5stack.com/community/2135459961801183233/2135802988570775554/2137188453072932865/cover/2137188453072932867.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Tools"
     ],
@@ -27600,63 +27675,6 @@
     "github": "https://github.com/bree1111/BreeOS",
     "download": 33,
     "versions": [
-      {
-        "version": "2.4.59",
-        "version_id": "2136914555144146946",
-        "published_at": "2026-12-27",
-        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2135459961801183233/2135802988570775554/2136914555144146946/bin/2136914555144146947.bin",
-        "Fs": 1766512,
-        "as": 1700976,
-        "ao": 65536,
-        "s": 0,
-        "f": 0,
-        "f2": 0,
-        "install": {
-          "schema": 1,
-          "format": "merged",
-          "target": "cardputer",
-          "app": {
-            "source_offset": 65536,
-            "image_size": 1700976,
-            "partition_size": 3342336,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 3342336,
-              "source_offset": 65536,
-              "copy_size": 1700976,
-              "required": true,
-              "source": "firmware"
-            },
-            {
-              "type": "data",
-              "subtype": "spiffs",
-              "label": "spiffs",
-              "role": "spiffs",
-              "size": 1572864,
-              "source": null,
-              "source_offset": null,
-              "copy_size": 0,
-              "required": true
-            }
-          ],
-          "analysis": {
-            "method": "partition_table",
-            "confidence": "exact",
-            "warnings": [],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-26T20:09:01Z",
-            "etag": "\"CACB48FE392CFDCD59DF58975E5FF621\"",
-            "last_modified": "Sat, 26 Dec 2026 19:58:26 GMT"
-          }
-        }
-      },
       {
         "version": "2.4.95",
         "version_id": "2136985336175824897",
@@ -27671,7 +27689,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 1707136,
@@ -27728,7 +27746,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 1707136,
@@ -30120,7 +30138,7 @@
     "name": "Bruce Custom Ruha Hack Cardputer-Adv",
     "description": "Bruce Firmware \u2014 Custom UI Edition (M5Stack Cardputer-Adv)\nCustom build of the popular Bruce firmware specifically compiled and adapted for the M5Stack Cardputer-Adv.\nWhat's inside:\n\u2022 Custom Interface: Redesigned menu layout, updated color scheme, and custom visual elements for better readability and style.\n\u2022 Full Bruce Functionality: Includes all standard tools for Wi-Fi, BLE, Infrared (IR), BadUSB, RF/RFID modules, and LittleFS/SD file management.\n\u2022 Cardputer-Adv Support: Fully compatible with the Adv hardware revision (keyboard, display backlight, audio codec, and SD slot).\nInstallation:\nFlash via M5Burner, M5Launcher (OTA / SD), or esptool at address 0x0. Based on the open-source Bruce project by pr3y.",
     "cover": "https://m5burner-cdn.m5stack.com/community/2136150291286495234/2136152753623961601/2136152753628155906/cover/2136152753628155908.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Security Research"
     ],
@@ -30142,7 +30160,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 4495296,
@@ -40943,7 +40961,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95527,
+    "download": 95528,
     "versions": [
       {
         "version": "1.16",
@@ -41020,7 +41038,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95527,
+    "download": 95528,
     "versions": [
       {
         "version": "1.16",
@@ -46095,7 +46113,7 @@
     "name": "CCTV",
     "description": "CCTV for cardputer adv",
     "cover": "https://m5burner-cdn.m5stack.com/community/2127408189585272833/2130475953112907777/2130475953117102082/cover/2130475953117102084.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Camera & Vision"
     ],
@@ -46118,7 +46136,7 @@
         "install": {
           "schema": 1,
           "format": "app",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 0,
             "image_size": 1415616,
@@ -46828,7 +46846,7 @@
     ],
     "author": "roobsaibot",
     "github": "",
-    "download": 41,
+    "download": 42,
     "versions": [
       {
         "version": "v1.3",
@@ -48387,7 +48405,7 @@
     ],
     "author": "kur1k0",
     "github": "",
-    "download": 110,
+    "download": 111,
     "versions": [
       {
         "version": "1.0",
@@ -55360,7 +55378,7 @@
     "name": "Cardputer Markets \u00b7 \u684c\u9762\u884c\u60c5\u770b\u677f",
     "description": "# \u62ac\u5934\u5c31\u77e5\u9053\u6da8\u8dcc\uff0c\u4e0d\u7528\u638f\u624b\u673a\n# Know the price at a glance, no phone needed\n\n\u684c\u89d2\u7684\u884c\u60c5\u724c\uff1a9 \u4e2a\u81ea\u9009\u5e01\u300160 \u79d2\u81ea\u52a8\u5237\u65b0\u3001\u6309 `Enter` \u770b 24 \u6839 K \u7ebf\u3002\nA crypto quote board for your desk: 9 favourite coins, 60s auto refresh, `Enter` for a 24-candle chart.\n\n> **\u9002\u914d M5Stack Cardputer ADV\uff08ESP32-S3 / 8 MB Flash\uff09\uff1b\u6807\u51c6\u7248 Cardputer \u672a\u9a8c\u8bc1\u3002**\n> **For M5Stack Cardputer ADV (ESP32-S3 / 8 MB Flash) only; the original Cardputer is untested.**\n\n> **\u6574\u7247\u955c\u50cf\uff1a\u4f1a\u6e05\u7a7a\u8bbe\u5907\u4e0a\u7684 WiFi \u4e0e\u6536\u85cf\uff0c\u9996\u6b21\u5f00\u673a\u91cd\u65b0\u914d\u7f51\u5373\u53ef\u3002**\n> **Full-flash image: it wipes Wi-Fi credentials and favourites; set up Wi-Fi again on first boot.**\n\n## \u529f\u80fd / Features\n\n\u884c\u60c5\u9875\uff1a\u4e00\u5c4f 3 \u4e2a\u5e01\uff0c\u5e01\u79cd / 24h \u6da8\u8dcc\u5e45 / \u73b0\u4ef7\uff0c60 \u79d2\u5237\u65b0\uff08\u53ef\u6539 30 / 120 \u79d2\uff09\u3002\nTicker: 3 coins per screen - symbol / 24h change / price, refreshing every 60s (30 / 120s available).\n\nK \u7ebf\uff1a`Enter` \u8fdb\u5165\uff0c24 \u6839\u8721\u70db\uff0c`1` / `4` / `D` \u5207 1 \u5c0f\u65f6 / 4 \u5c0f\u65f6 / \u65e5\u7ebf\u3002\nChart: `Enter` opens 24 candles; `1` / `4` / `D` switch 1h / 4h / 1d.\n\n\u641c\u7d22\uff1a`Tab` \u8fdb\u5165\uff0c\u8f93\u5165\u5373\u8fc7\u6ee4\uff0c`Enter` \u589e\u5220\u81ea\u9009\uff0c\u6700\u591a 9 \u4e2a\u3002\nSearch: `Tab` opens it, type to filter, `Enter` adds or removes; up to 9 favourites.\n\n\u8bbe\u7f6e\uff1aWiFi / \u4eae\u5ea6 1\u201310 / \u7184\u5c4f OFF\u00b730s\u00b760s\u00b7300s / \u5237\u65b0 30\u00b760\u00b7120s / \u6e05\u7a7a\u6536\u85cf / \u91cd\u542f\u3002\nSettings: Wi-Fi, brightness 1-10, screen-off OFF/30s/60s/300s, refresh interval, clear favourites, reboot.\n\n## \u4e09\u4e2a\u7ec6\u8282 / Three details\n\n\u65ad\u7f51\u65f6\u4fdd\u7559\u65e7\u4ef7\u5e76\u6807 `STALE`\uff0c\u4e0d\u4f1a\u663e\u793a\u5047\u6570\u5b57\u3002\nNetwork down: it keeps the last price and marks it `STALE` - never a fake number.\n\n\u53cc\u6e90\u81ea\u52a8\u5207\u6362\uff08Binance Vision \u2192 Gate.io / TLS\uff09\uff0c\u540e\u53f0\u53d6\u6570\u4e0d\u5361\u6309\u952e\u3002\nTwo sources with automatic failover (Binance Vision -> Gate.io over TLS), fetched off the UI thread.\n\n\u955c\u50cf NVS \u6bb5 20,480 B \u5168 `0xFF`\uff1a\u4e0d\u542b\u4f5c\u8005\u7684 WiFi\u3001\u6536\u85cf\u6216\u4efb\u4f55\u51ed\u636e\u3002\nThe 20,480-byte NVS area is all `0xFF`: no Wi-Fi credentials, favourites or secrets of mine in the file.\n\n## \u5237\u673a\u524d\u5fc5\u8bfb / Read before flashing\n\n- \u6574\u7247\u8986\u76d6\u4f1a\u6e05\u7a7a\u8bbe\u5907\u4e0a\u7684 WiFi \u4e0e\u6536\u85cf\uff1b\u5237\u56de\u5b98\u65b9\u56fa\u4ef6\u4e5f\u4e00\u6837\u3002\n  A full-flash write wipes Wi-Fi and favourites; rolling back to the official firmware does the same.\n- \u914d\u7f51\u53ea\u4fdd\u8bc1\u5b57\u6bcd\u548c\u6570\u5b57\uff1a`@ _ # $ % + :` \u6253\u4e0d\u51fa\u6765\uff0c\u5bc6\u7801\u542b\u7b26\u53f7\u8bf7\u5148\u6539\u6210\u7eaf\u5b57\u6bcd\u6570\u5b57\u3002\n  Wi-Fi setup accepts letters and digits only (`@ _ # $ % + :` cannot be typed) - use an alphanumeric password.\n- \u5efa\u8bae\u957f\u671f\u63d2 USB\uff1b\u7184\u5c4f\u540e\u6309\u4efb\u610f\u952e\u5524\u9192\uff08\u7b2c\u4e00\u4e0b\u53ea\u5524\u9192\uff0c\u6309\u7b2c\u4e8c\u4e0b\u624d\u52a8\u4f5c\uff09\u3002\n  Keep it on USB power; any key wakes the screen (the first press only wakes it).\n- \u754c\u9762\u5168\u82f1\u6587 ASCII\u3002\n  English-only ASCII UI.\n\n## \u6570\u636e / Data\n\n\u516c\u5f00\u884c\u60c5\u63a5\u53e3\uff0c\u53ea\u8bfb\u5c55\u793a\uff1a\u65e0\u4ea4\u6613\u3001\u65e0\u4e0b\u5355\u3001\u65e0\u8d26\u6237\u3001\u65e0 API Key\u3001\u4e0d\u51fa\u73b0\u4ea4\u6613\u6240 logo\u3002\nPublic market data only: no trading, no account, no API keys, no exchange logos.",
     "cover": "https://m5burner-cdn.m5stack.com/community/2126657149701238786/2128235376588664834/2128235376592859138/cover/2128235376592859140.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Utilities"
     ],
@@ -55384,7 +55402,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 1192512,
@@ -59688,7 +59706,7 @@
     ],
     "author": "RLee2o3",
     "github": "https://github.com/RLee203/CardputerOS.git",
-    "download": 618,
+    "download": 619,
     "versions": [
       {
         "version": "2.4",
@@ -63262,12 +63280,12 @@
     "esp": "32"
   },
   {
-    "_id": "1897200000000000703",
+    "_id": "1897200000000000703:stickc-plus",
     "fid": "1897200000000000703",
     "name": "Claude Desktop Buddy for StickC Plus/Plus 2",
     "description": "Claude Desktop Buddy firmware for StickC Plus and StickC Plus 2\n\nPR unmerged\nhttps://github.com/anthropics/claude-desktop-buddy/pull/3",
     "cover": "https://m5burner-cdn.m5stack.com/cover/2d2666c9c27d94fd10ec5cc5709cb71e.png",
-    "category": "stickc",
+    "category": "stickc-plus",
     "tags": [
       "AI & Assistants"
     ],
@@ -63289,7 +63307,81 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "stickc",
+          "target": "stickc-plus",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1477792,
+            "partition_size": 2097152,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 2097152,
+              "source_offset": 65536,
+              "copy_size": 1477792,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1966080,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T13:36:09Z",
+            "etag": "\"653D0EAFF47285246FB3DE1DDFE51F39\"",
+            "last_modified": "Sun, 19 Apr 2026 11:53:42 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "32"
+  },
+  {
+    "_id": "1897200000000000703:stickc-plus2",
+    "fid": "1897200000000000703",
+    "name": "Claude Desktop Buddy for StickC Plus/Plus 2",
+    "description": "Claude Desktop Buddy firmware for StickC Plus and StickC Plus 2\n\nPR unmerged\nhttps://github.com/anthropics/claude-desktop-buddy/pull/3",
+    "cover": "https://m5burner-cdn.m5stack.com/cover/2d2666c9c27d94fd10ec5cc5709cb71e.png",
+    "category": "stickc-plus2",
+    "tags": [
+      "AI & Assistants"
+    ],
+    "author": "IAMLIUBO",
+    "github": "https://github.com/anthropics/claude-desktop-buddy",
+    "download": 270,
+    "versions": [
+      {
+        "version": "V0.1",
+        "version_id": "1897300000000001258",
+        "published_at": "2026-04-19",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/firmware/bb899e8eb420c4c1a779fb745fb344c2.bin",
+        "Fs": 1543328,
+        "as": 1477792,
+        "ao": 65536,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "stickc-plus2",
           "app": {
             "source_offset": 65536,
             "image_size": 1477792,
@@ -64228,7 +64320,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 3482,
+    "download": 3483,
     "versions": [
       {
         "version": "v0.4",
@@ -70020,7 +70112,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1364,
+    "download": 1365,
     "versions": [
       {
         "version": "1.0.1",
@@ -70758,7 +70850,7 @@
     ],
     "author": "p4ws1tr0n",
     "github": "https://github.com/hey-its-brian/tab5-cyberdeck",
-    "download": 256,
+    "download": 257,
     "versions": [
       {
         "version": "1.2",
@@ -79368,7 +79460,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 79104,
+    "download": 79105,
     "versions": [
       {
         "version": "v1.5.2",
@@ -79742,7 +79834,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 79104,
+    "download": 79105,
     "versions": [
       {
         "version": "v1.5.2",
@@ -80115,7 +80207,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 155,
+    "download": 156,
     "versions": [
       {
         "version": "v1.5.9",
@@ -85535,7 +85627,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 939,
+    "download": 940,
     "versions": [
       {
         "version": "v1.16",
@@ -89759,7 +89851,7 @@
     ],
     "author": "DrDavid",
     "github": "",
-    "download": 4,
+    "download": 5,
     "versions": [
       {
         "version": "v1.0.0",
@@ -98989,7 +99081,7 @@
     ],
     "author": "Wytchwulf",
     "github": "https://github.com/Wytchwulf/Hexwalker",
-    "download": 17,
+    "download": 18,
     "versions": [
       {
         "version": "0.15.4",
@@ -107650,7 +107742,7 @@
     ],
     "author": "Pitsch40",
     "github": "https://github.com/PITSCH1983/LCARS-PADD-M5Stack-Tab5-",
-    "download": 0,
+    "download": 1,
     "versions": [
       {
         "version": "V.1",
@@ -107658,13 +107750,13 @@
         "published_at": "2026-12-28",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2126308056776880129/2137461949992701954/2137461949992701955/bin/2137461949992701956.bin",
         "Fs": 16777216,
+        "as": 2929904,
+        "ao": 65536,
+        "ss": 3538944,
+        "so": 13172736,
         "s": 1,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 2929904,
-        "so": 13172736,
-        "ss": 3538944,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -107710,6 +107802,67 @@
             "analyzed_at": "2026-12-28T08:24:42Z",
             "etag": "\"B3CA1F72881BB0B1456F84CF4728A546\"",
             "last_modified": "Mon, 28 Dec 2026 08:13:35 GMT"
+          }
+        }
+      },
+      {
+        "version": "V 1.1",
+        "version_id": "2137468813685985281",
+        "published_at": "2026-12-28",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2126308056776880129/2137461949992701954/2137468813685985281/bin/2137468813685985282.bin",
+        "Fs": 16777216,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 3032112,
+        "so": 13172736,
+        "ss": 3538944,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "tab5",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 3032112,
+            "partition_size": 6553600,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6553600,
+              "source_offset": 65536,
+              "copy_size": 3032112,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 3538944,
+              "source": "firmware",
+              "source_offset": 13172736,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 16814080,
+            "analyzed_at": "2026-12-28T08:53:57Z",
+            "etag": "\"822A55C95724509704AF2C03A1B2626D\"",
+            "last_modified": "Mon, 28 Dec 2026 08:40:52 GMT"
           }
         }
       }
@@ -108126,7 +108279,7 @@
     "name": "LLM5 - Ai In Your Pocket",
     "description": "LLM5 turns the M5Stack Cardputer Adv into a pocket AI chat device. It streams replies from the FreeAI API (OpenAI-compatible) and keeps chat history on a microSD card.\n\nFeatures:\n- Streaming chat with 3 model presets (fast, coding, reasoning)\n- Recent chats, resume, scroll back and delete on device\n- Easy setup: captive portal page from your phone (LLM5-setup) or on-device keyboard\n- English UI, dark theme, status bar with Wi-Fi and battery\n- Chat history on microSD at /llm5/\n\nRequires a FAT32 microSD card and a free FreeAI API key (freeai.com). Wi-Fi 2.4 GHz only.\n\nIndependent project. Not a FreeAI product and not affiliated with FreeAI.",
     "cover": "https://m5burner-cdn.m5stack.com/community/510867/2137155774298361857/2137155774298361858/cover/2137155774298361860.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "AI & Assistants"
     ],
@@ -108148,7 +108301,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 1355632,
@@ -114218,7 +114371,7 @@
     "name": "M5ADV AirKB \u7a7a\u4e2d\u952e\u76d8",
     "description": "## M5ADV AirKB \u2014\u2014 \u84dd\u7259\u7a7a\u4e2d\u952e\u76d8\uff08\u9f20\u6807bate\u7248\u4e0d\u597d\u7528\uff09\n\n\u628a M5Cardputer ADV \u53d8\u6210\u4e00\u5957 BLE HID \u952e\u76d8\uff1aIMU \u7a7a\u4e2d\u6307\u9488 + \u5b9e\u4f53\u6309\u952e\u8f93\u5165\uff0c\u517c\u5bb9\u5b89\u5353 / Windows / macOS\uff0c\u65e0\u9700\u989d\u5916 App\u3002\n\n### \u4e3b\u8981\u529f\u80fd\n- **\u53cc\u8bbe\u5907\u8eab\u4efd**\uff1a`M5ADV KB v16`\uff08\u952e\u76d8\uff09\n- **\u952e\u76d8\u6a21\u5f0f**\uff1a\u76f4\u63a5\u8f93\u5165\u6587\u5b57\uff0c`OK` = Enter\u3002\n- **\u9f20\u6807\u6a21\u5f0f**\uff1a\u9640\u87ba\u4eea\u89d2\u901f\u5ea6\u9a71\u52a8\u5149\u6807\uff0c\u652f\u6301\u5de6\u53f3 + \u4e0a\u4e0b\u79fb\u52a8\uff1b`OK` = \u5de6\u952e\uff0c`Fn + OK` = \u53f3\u952e\uff0c`Ctrl + OK` = \u4e2d\u952e\u3002\n- **\u6821\u51c6\u4e0e\u8bbe\u7f6e**\uff1a`Tab` \u77ed\u6309\u6682\u505c\u6307\u9488\u3001\u957f\u6309 0.8 \u79d2\u6821\u51c6\u4e2d\u7acb\u4f4d\uff1b`Fn + Del` \u8fdb\u5165\u8bbe\u7f6e\u9875\uff0c\u53ef\u8c03\u7075\u654f\u5ea6\u3001X/Y \u53cd\u5411\u3001OK \u6821\u51c6\u3002\n- \u7eb8\u611f\u84dd\u9759\u6001\u754c\u9762\uff0c\u53ea\u5728\u72b6\u6001\u53d8\u5316\u65f6\u91cd\u7ed8\uff0c\u4e0d\u9891\u7e41\u64e6\u5199\u5c4f\u5e55\u3002\n\n### \u4f7f\u7528\u65b9\u6cd5\n1. \u7528 M5Burner \u5c06\u56fa\u4ef6\u70e7\u5f55\u5230 Cardputer ADV\u3002\n2. \u5728\u624b\u673a/\u5e73\u677f/\u7535\u8111\u4e0a\u641c\u7d22\u5e76\u914d\u5bf9 `M5ADV KB v16`\uff1b\u6309 `Fn + Tab` \u5207\u6362\u5230\u9f20\u6807\u540e\uff0c\u518d\u914d\u5bf9 `M5ADV Mouse v16`\u3002\n3. \u5982\u679c\u4e4b\u524d\u5237\u8fc7\u5176\u4ed6\u7248\u672c\u5bfc\u81f4\u8fde\u4e0d\u4e0a\uff0c\u8bf7\u5728\u4e3b\u673a\u7aef\u5220\u9664\u65e7\u7684 M5ADV \u914d\u5bf9\u8bb0\u5f55\u540e\u91cd\u65b0\u914d\u5bf9\u3002",
     "cover": "https://m5burner-cdn.m5stack.com/community/2123370666180689921/2125550125731065857/2125550125735260162/cover/2125550125735260164.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Tools"
     ],
@@ -114240,7 +114393,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 1081632,
@@ -118214,7 +118367,7 @@
     ],
     "author": "d4rkmen",
     "github": "https://github.com/d4rkmen/M5Gemini",
-    "download": 4455,
+    "download": 4456,
     "versions": [
       {
         "version": "1.0.BURNER",
@@ -141573,12 +141726,12 @@
     "esp": "s3"
   },
   {
-    "_id": "1897200000000000232",
+    "_id": "1897200000000000232:stickc-plus",
     "fid": "1897200000000000232",
     "name": "Matrix Engine 101 Code Rain Effects MStickC Plus1 or Plus2",
     "description": "Matrix101 M5StickC Plus - 101 Matrix Rain Effects\nVersion 1.0.1 - The ultimate Matrix rain experience for M5StickC Plus devices!\n\nFeatures\n101 unique matrix rain effects - From classic green rain to advanced physics simulations\nAuto-advance modes - Automatically cycles through effects every 30 seconds (configurable)\nSimple controls - Power/B buttons navigate, A button controls timing\nFull screen effects - Optimized for M5StickC Plus 135x240 display\nUniversal compatibility - Works on both M5StickC Plus and Plus2\nControls\nPower Button: Previous effect (ONLY WORKS ON PLUS2!)\nButton B: Next effect\nButton A: Toggle auto-advance timing (30s \u2192 off)\n\nThere are 101 varieties of the matrix rain. This was a conversion from another ESP32.  So, some converted better than others.  The ones from about 50 up were more advanced conversions. They did not really convert at all but look alright for what we were going for. Some at the end look a bit... Strange. But hey. That was the point.  \n\nHave fun. \nCreated By Coreymillia.",
     "cover": "https://m5burner-cdn.m5stack.com/cover/8ca39db442fc979c4b611f73366edf35.gif",
-    "category": "stickc",
+    "category": "stickc-plus",
     "tags": [
       "Display & Art"
     ],
@@ -141600,7 +141753,81 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "stickc",
+          "target": "stickc-plus",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 493248,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 493248,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T13:37:29Z",
+            "etag": "\"D3017B0AC0BB6DCD48367AF50F1A59AE\"",
+            "last_modified": "Wed, 07 Jan 2026 07:10:54 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "32"
+  },
+  {
+    "_id": "1897200000000000232:stickc-plus2",
+    "fid": "1897200000000000232",
+    "name": "Matrix Engine 101 Code Rain Effects MStickC Plus1 or Plus2",
+    "description": "Matrix101 M5StickC Plus - 101 Matrix Rain Effects\nVersion 1.0.1 - The ultimate Matrix rain experience for M5StickC Plus devices!\n\nFeatures\n101 unique matrix rain effects - From classic green rain to advanced physics simulations\nAuto-advance modes - Automatically cycles through effects every 30 seconds (configurable)\nSimple controls - Power/B buttons navigate, A button controls timing\nFull screen effects - Optimized for M5StickC Plus 135x240 display\nUniversal compatibility - Works on both M5StickC Plus and Plus2\nControls\nPower Button: Previous effect (ONLY WORKS ON PLUS2!)\nButton B: Next effect\nButton A: Toggle auto-advance timing (30s \u2192 off)\n\nThere are 101 varieties of the matrix rain. This was a conversion from another ESP32.  So, some converted better than others.  The ones from about 50 up were more advanced conversions. They did not really convert at all but look alright for what we were going for. Some at the end look a bit... Strange. But hey. That was the point.  \n\nHave fun. \nCreated By Coreymillia.",
+    "cover": "https://m5burner-cdn.m5stack.com/cover/8ca39db442fc979c4b611f73366edf35.gif",
+    "category": "stickc-plus2",
+    "tags": [
+      "Display & Art"
+    ],
+    "author": "Coreymillia",
+    "github": "https://github.com/Coreymillia/M5StickC-Plus-Matrix-Engine-101-Code-Rain",
+    "download": 131,
+    "versions": [
+      {
+        "version": "v1.0.1",
+        "version_id": "1897300000000000448",
+        "published_at": "2026-01-07",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/firmware/c8530bad875680609b2f038b72f11eb6.bin",
+        "Fs": 558784,
+        "as": 493248,
+        "ao": 65536,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "stickc-plus2",
           "app": {
             "source_offset": 65536,
             "image_size": 493248,
@@ -147899,12 +148126,12 @@
     "esp": "s3"
   },
   {
-    "_id": "2105352937305153538",
+    "_id": "2105352937305153538:stickc-plus",
     "fid": "2105352937305153538",
     "name": "Metronome - a music metronome for Stick C Plus 2 by Embedded Music Open Source",
     "description": "A compact visual and audible metronome for M5StickC Plus2. Adjust BPM, volume, and accent/regular click sounds using the device buttons. Short-click Power to switch screens. Features a four-beat visual indicator, accented downbeat, and onboard-speaker output.",
     "cover": "https://m5burner-cdn.m5stack.com/community/2105130080312094722/2105352937305153538/2105352937305153539/cover/2105352937305153541.png",
-    "category": "stickc",
+    "category": "stickc-plus",
     "tags": [
       "Display & Art",
       "Utilities"
@@ -147927,7 +148154,82 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "stickc",
+          "target": "stickc-plus",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 532400,
+            "partition_size": 1310720,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 1310720,
+              "source_offset": 65536,
+              "copy_size": 532400,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1441792,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-17T13:37:37Z",
+            "etag": "\"49695D6B16B8712795E88A221E1F8150\"",
+            "last_modified": "Wed, 30 Sep 2026 17:43:50 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "32"
+  },
+  {
+    "_id": "2105352937305153538:stickc-plus2",
+    "fid": "2105352937305153538",
+    "name": "Metronome - a music metronome for Stick C Plus 2 by Embedded Music Open Source",
+    "description": "A compact visual and audible metronome for M5StickC Plus2. Adjust BPM, volume, and accent/regular click sounds using the device buttons. Short-click Power to switch screens. Features a four-beat visual indicator, accented downbeat, and onboard-speaker output.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2105130080312094722/2105352937305153538/2105352937305153539/cover/2105352937305153541.png",
+    "category": "stickc-plus2",
+    "tags": [
+      "Display & Art",
+      "Utilities"
+    ],
+    "author": "fczuardi",
+    "github": "https://github.com/embedded-music/metronome",
+    "download": 27,
+    "versions": [
+      {
+        "version": "0.1.0",
+        "version_id": "2105352937305153539",
+        "published_at": "2026-10-02",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2105130080312094722/2105352937305153538/2105352937305153539/bin/2105352937305153540.bin",
+        "Fs": 597936,
+        "as": 532400,
+        "ao": 65536,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "stickc-plus2",
           "app": {
             "source_offset": 65536,
             "image_size": 532400,
@@ -150561,7 +150863,7 @@
     ],
     "author": "Fr4nx40",
     "github": "https://github.com/fr4nx40",
-    "download": 37,
+    "download": 38,
     "versions": [
       {
         "version": "1.0",
@@ -162605,7 +162907,7 @@
     ],
     "author": "EvilAngel91",
     "github": "https://github.com/BruceDevices/firmware/releases",
-    "download": 349,
+    "download": 350,
     "versions": [
       {
         "version": "1.14",
@@ -165858,7 +166160,7 @@
     ],
     "author": "hardcoreerik",
     "github": "https://github.com/hardcoreerik/OrcSDR",
-    "download": 360,
+    "download": 361,
     "versions": [
       {
         "version": "0.4.0-beta.1",
@@ -166695,7 +166997,7 @@
     ],
     "author": "nishad2m8",
     "github": "https://github.com/nishad2m8/PDAputer",
-    "download": 984,
+    "download": 985,
     "versions": [
       {
         "version": "25.03.26",
@@ -178159,7 +178461,7 @@
     "name": "PocketCamera",
     "description": "PocketCamera \u628a Cardputer ADV \u4f5c\u4e3a\u5e26\u952e\u76d8\u7684\u53d6\u666f\u4e0e\u63a7\u5236\u7aef\uff0c\u901a\u8fc7 Wi-Fi \u8fde\u63a5 Unit CamS3 5MP\uff08PY260\uff09\u3002\u7167\u7247\u548c\u5a92\u4f53\u6587\u4ef6\u4fdd\u5b58\u5728 ADV \u7684 FAT32 microSD \u5361\uff0c\u76f8\u673a\u7aef\u65e0\u9700\u63d2\u5361\u3002\n\u4e3b\u8981\u529f\u80fd\uff1a\n5MP \u539f\u56fe\uff1b\u6807\u51c6\u3001\u9ad8\u3001\u7701\u7a7a\u95f4\u4e09\u6863\u7167\u7247\u753b\u8d28\uff0c\u9884\u89c8\u753b\u8d28\u72ec\u7acb\u8bbe\u7f6e\u3002\n\u5e38\u89c4\u4e0e\u5168\u5c4f\u53d6\u666f\u3001\u4e5d\u5bab\u683c\u30014:3 / 3:2 / 16:9 / 1:1 \u753b\u5e45\u3001\u6570\u5b57\u53d8\u7126\u3002\n\u793e\u533a LUT \u4e0e\u81ea\u5b9a\u4e49\u80f6\u7247\u98ce\u683c\uff0c\u56db\u8272 Game Boy \u50cf\u7d20\u6548\u679c\u3002\nQ \u6574\u5c4f\u6a21\u5f0f\u5361\u7247\uff0c\u5feb\u901f\u9009\u62e9\u6ee4\u955c\u3001\u753b\u8d28\u3001\u66dd\u5149\u8865\u507f\u3001\u767d\u5e73\u8861\u548c\u753b\u5e45\u3002\n2 \u79d2 / 10 \u79d2\u81ea\u62cd\u5012\u8ba1\u65f6\u4e0e\u62cd\u7167\u63d0\u793a\u97f3\u3002\n\u5148\u4fdd\u5b58\u539f\u56fe\uff0c\u518d\u4e8e\u4e3b\u83dc\u5355\u6216\u76f8\u518c\u7a7a\u95f2\u65f6\u5904\u7406\u6ee4\u955c\uff1b\u961f\u5217\u6700\u591a 32 \u9879\u3002\n\u76f8\u518c\u7f51\u683c\u3001\u5355\u5f20\u56de\u770b\u3001\u6ce2\u8f6e\u7ffb\u9875\u4e0e\u5220\u9664\u786e\u8ba4\u3002\nFiles \u4e0b\u8f7d\u70ed\u70b9\uff1a\u624b\u673a\u6216\u7535\u8111\u6d4f\u89c8\u5668\u8bbf\u95ee\u56fe\u5e93\uff0c\u4e0b\u8f7d\u5a92\u4f53\u6587\u4ef6\uff1b\u70ed\u70b9\u5bc6\u7801\u56fa\u5b9a\u4fdd\u5b58\u3002\nUSB \u4e32\u53e3\u53ea\u8bfb\u6587\u4ef6\u8bbf\u95ee\uff0c\u9700\u8981\u914d\u5957\u7535\u8111\u5de5\u5177\uff0c\u4e0d\u4f5c\u4e3a U \u76d8\u6302\u8f7d\u3002\nMP3 / WAV \u64ad\u653e\u300116 kHz \u5355\u58f0\u9053 WAV \u5f55\u97f3\u3001320\u00d7240 MJPEG AVI \u5f55\u50cf\u4e0e\u9ea6\u514b\u98ce\u97f3\u8f68\u3002\n\u53ef\u9009 Unit Scroll\uff1b\u5f53\u524d\u5df2\u9a8c\u8bc1 PaHub v2.1 \u7684 3 \u53f7\u901a\u9053\u8fde\u63a5\u3002\n\u786c\u4ef6\u8981\u6c42\uff1aCardputer ADV\u3001Unit CamS3 5MP\uff08U174-B / PY260\uff09\u3001ADV \u5185\u7684 FAT32 microSD \u5361\u3002\u6444\u50cf\u5934\u4e0e ADV \u9700\u8981\u914d\u5957\u56fa\u4ef6\u3002\n\u7248\u672c\u8bf4\u660e\uff1a\u5f00\u53d1\u4e2d\u7248\u672c\uff0c\u5f53\u524d\u57fa\u4e8e V2.9.1 \u5e76\u5305\u542b street4 \u5019\u9009\u9884\u8bbe\u66f4\u65b0\u3002\u8fd0\u884c\u754c\u9762\u4ecd\u663e\u793a 2.9.1\uff0c\u51c6\u786e\u7248\u672c\u8bf7\u7ed3\u5408\u53d1\u5e03\u5305\u6587\u4ef6\u540d\u53ca\u6821\u9a8c\u503c\u3002\u754c\u9762\u56fe\u7247\u7531\u56fa\u4ef6\u7ed8\u5236\u4ee3\u7801\u4e0e\u6f14\u793a\u6570\u636e\u751f\u6210\uff0c\u4e0d\u662f\u5b9e\u673a\u62cd\u6444\u753b\u9762\u3002",
     "cover": "https://m5burner-cdn.m5stack.com/community/2112945138746871809/2112946197842186241/2133626657410772993/cover/2133626657410772995.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Tools",
       "Camera & Vision",
@@ -178183,7 +178485,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 1242016,
@@ -179780,7 +180082,7 @@
     "name": "Portal.Hack Crack",
     "description": "A scammer's firmware that sells for $25. It's based on Nemo's code, and the rest is done using ChatGPT. It has some features, but is very buggy.\n\nCracked by GuruKreka Team  (Miner203 & Andrii)",
     "cover": "https://m5burner-cdn.m5stack.com/cover/970d91554b5697ef1889cf5e06cade02.png",
-    "category": "stickc",
+    "category": "stickc-plus2",
     "tags": [
       "Security Research",
       "AI & Assistants"
@@ -179803,7 +180105,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "stickc",
+          "target": "stickc-plus2",
           "app": {
             "source_offset": 65536,
             "image_size": 2636656,
@@ -184068,7 +184370,7 @@
     "name": "ROCKET-CYBER OS V 1.0",
     "description": "An all-in-one firmware for the M5Stack Cardputer / Cardputer ADV: an AI terminal that can search the web, a virtual pet, eight games, a toolbox, clock/calendar/weather and a Wi-Fi manager, wrapped in a smooth, animated icon menu. One sketch, no PC needed after flashing.",
     "cover": "https://m5burner-cdn.m5stack.com/community/2137134825926725633/2137136777980973057/2137136777985167361/cover/2137136777985167363.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Tools",
       "Games",
@@ -184095,7 +184397,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 1652960,
@@ -188298,7 +188600,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 1103,
+    "download": 1104,
     "versions": [
       {
         "version": "v1.0.0",
@@ -190906,7 +191208,7 @@
     ],
     "author": "AndryTheBeast",
     "github": "https://github.com/AndryTheBeast/CARDSTICK-AI",
-    "download": 344,
+    "download": 345,
     "versions": [
       {
         "version": "4.0",
@@ -215546,7 +215848,7 @@
     "name": "TETRIS_PRO! Hold + Next Piece + Ghost - *Level Select 0-20* - M5StickC Plus2",
     "description": "TETRIS_PRO!\n**Requires Mini Joy-C Hat!**\n ***Displaying NEXT piece!***\n-Level Selection 0-21\n-***HOLD Piece Press M5***\n-.750ms Piece lock delay to give it a modern feel and faster play\n-Press UP on Joystick for hard drop\n-Press Joy button to rotate right\n-Press L button to rotate left \n\n-Starts faster and MUCH faster levels\n-Piece colors change every time you clear a line... was unintended but I did not try to fix it. This may cause a slight pause when you get a Tetris.\n-T-Spins work both directions!\n\n*Only for M5StickC Plus2\n\nMade from firmware by AleksAlcDel\n\nModified by Coreymillia",
     "cover": "https://m5burner-cdn.m5stack.com/cover/c0ca996327a0da1dca6c30f4c575682b.jpg",
-    "category": "stickc",
+    "category": "stickc-plus2",
     "tags": [
       "Games"
     ],
@@ -215568,7 +215870,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "stickc",
+          "target": "stickc-plus2",
           "app": {
             "source_offset": 65536,
             "image_size": 983040,
@@ -215763,6 +216065,80 @@
     "esp": "s3",
     "description_en": "\"Ticket Machine\" TICKER - a ticker placed on the table.\n\nPick up and play for a few trading days, 6 minutes a day, put it down and go. A cold-toned pixel screen with six candles on one screen. All images are drawn pixel by pixel by code.\n\n\u00b7 12 candles in one trading day: forced liquidation at the end of the day, and another underlying stock the next day\n\u00b7 Your orders will drive the price: big orders will slide hard, and if you have more money, you will be the whale.\n\u00b7 Five types of anomalies, three sets of scripts for each type: whale, gray rhinoceros, black swan, waterfall, ascension, the direction is strictly random - something goes wrong does not mean it is time to buy the bottom.\n\u00b7 Financial reports are a fork in the road: 36% previews, 9% surprises, only half of the rumors are true\n\u00b7 Each stock has a hidden personality: one that resists falling, one that jumps up and down, one that likes to falsify financial reports, one that whales often come to\n\u00b7 Record book: today\u2019s equity curve, cross-day comparison with the market, collection of six types of anomalies (collect together to unlock a monster stock)\n\u00b7 Turn off the phone while holding a position and it won\u2019t be lost. Turn it on and continue playing; the screen will automatically turn off if you don\u2019t press a button for 2 minutes and wake up with any key.\n\nButtons: B buy / S sell / L record book / H help / M mute / C red and green swap (default is red up and green down)\n\nDevice: M5Stack Cardputer ADV",
     "description_src": "\u300a\u884c\u60c5\u673a\u300bTICKER \u2014\u2014 \u4e00\u53f0\u653e\u5728\u684c\u4e0a\u7684\u884c\u60c5\u673a\u3002\n\n\u62ff\u8d77\u5c31\u73a9\u51e0\u4e2a\u4ea4\u6613\u65e5\uff0c\u4e00\u5929 6 \u5206\u949f\uff0c\u653e\u4e0b\u5c31\u8d70\u3002\u51b7\u8272\u8c03\u50cf\u7d20\u5c4f\uff0c\u4e00\u5c4f\u516d\u6839\u8721\u70db\uff0c\u6240\u6709\u753b\u9762\u7531\u4ee3\u7801\u9010\u50cf\u7d20\u753b\u51fa\u3002\n\n\u00b7 \u4e00\u4e2a\u4ea4\u6613\u65e5 12 \u6839\u8721\u70db\uff1a\u65e5\u7ec8\u5f3a\u5236\u5e73\u4ed3\uff0c\u7b2c\u4e8c\u5929\u6362\u4e00\u53ea\u6807\u7684\n\u00b7 \u4f60\u7684\u5355\u5b50\u4f1a\u63a8\u52a8\u4ef7\u683c\uff1a\u5927\u5355\u6ed1\u5f97\u72e0\uff0c\u94b1\u591a\u4e86\u4f60\u81ea\u5df1\u5c31\u662f\u90a3\u6761\u9cb8\u9c7c\n\u00b7 \u4e94\u7c7b\u5f02\u8c61\u3001\u6bcf\u7c7b\u4e09\u5957\u5267\u672c\uff1a\u9cb8\u9c7c\u3001\u7070\u7280\u725b\u3001\u9ed1\u5929\u9e45\u3001\u7011\u5e03\u3001\u5347\u5929\uff0c\u65b9\u5411\u4e25\u683c\u968f\u673a \u2014\u2014 \u51fa\u4e8b\u4e86\u4e0d\u7b49\u4e8e\u8be5\u6284\u5e95\n\u00b7 \u8d22\u62a5\u662f\u5c94\u8def\u53e3\uff1a36% \u9884\u544a\u30019% \u7a81\u88ad\uff0c\u4f20\u95fb\u53ea\u6709\u4e00\u534a\u662f\u771f\u7684\n\u00b7 \u6bcf\u53ea\u6807\u7684\u90fd\u6709\u9690\u85cf\u6027\u683c\uff1a\u6297\u8dcc\u7684\u3001\u4e0a\u8e7f\u4e0b\u8df3\u7684\u3001\u8d22\u62a5\u7231\u9020\u5047\u7684\u3001\u9cb8\u9c7c\u5e38\u6765\u7684\n\u00b7 \u6218\u7ee9\u518c\uff1a\u4eca\u65e5\u6743\u76ca\u66f2\u7ebf\u3001\u8de8\u65e5\u4e0e\u5927\u76d8\u5bf9\u6bd4\u3001\u516d\u7c7b\u5f02\u8c61\u6536\u96c6\uff08\u96c6\u9f50\u89e3\u9501\u4e00\u53ea\u5996\u80a1\uff09\n\u00b7 \u6301\u4ed3\u4e2d\u5173\u673a\u4e0d\u4e22\uff0c\u5f00\u673a\u63a5\u7740\u73a9\uff1b2 \u5206\u949f\u4e0d\u6309\u952e\u81ea\u52a8\u7184\u5c4f\uff0c\u4efb\u610f\u952e\u5524\u9192\n\n\u6309\u952e\uff1aB \u4e70\u5165 / S \u5356\u51fa / L \u6218\u7ee9\u518c / H \u5e2e\u52a9 / M \u9759\u97f3 / C \u7ea2\u7eff\u4e92\u6362\uff08\u9ed8\u8ba4\u7ea2\u6da8\u7eff\u8dcc\uff09\n\n\u8bbe\u5907\uff1aM5Stack Cardputer ADV"
+  },
+  {
+    "_id": "2137386878385164289",
+    "fid": "2137386878385164289",
+    "name": "TOMRIS Alarm",
+    "description": "TOMRIS Alarm \u2014 6-Axis Vibration & Door-Swing Security Alarm for M5Stack Cardputer-Adv\nMade By: ERCAN\n\nTurn your M5Stack Cardputer-Adv into a standalone, portable vibration, shock, and door-opening alarm using its built-in BMI270 6-axis IMU and 1W speaker\u2014no external sensors required.\n\nKey Features:\n- Works in any orientation (flat, vertical, or magnetically attached to a metal door) with automatic 5-second baseline calibration.\n- Dual 6-axis detection: triggers on both vibration/shock (accelerometer) and slow, smooth door rotation (gyroscope + cumulative angle tracking).\n- 10-second loud dual-tone siren with flashing screen alert per trigger, followed by automatic silencing, sensor stabilization, and re-arming.\n- 4 sensitivity presets: Very High (Quake), High (Door/Desk), Medium (Bag/Door), and Low (Hard Shock).\n- Live accelerometer & gyroscope meter bars, trigger counter, 3 speaker volume levels, and 180-degree screen flip support.\n- Passwordless instant disarm.\n\nControls (Ready Mode):\n- [ENTER]: Arm alarm (5s exit countdown & auto-calibration)\n- [+] / [-] (or [;] / [.]): Adjust sensitivity level\n- [V]: Cycle speaker volume (LOW / MED / MAX)\n- [T]: Short siren test\n- [C]: Manual sensor zero/recalibrate\n- [R]: Flip screen 180 degrees\n\nControls (Armed / Alarm Sounding):\n- [ENTER], [SPACE], or [BACKSPACE]: Silence and disarm immediately\n\nHardware Requirement: M5Stack Cardputer-Adv (requires built-in BMI270 IMU).",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2137385602553384961/2137386878385164289/2137386878385164290/cover/2137386878385164292.png",
+    "category": "cardputer-adv",
+    "tags": [
+      "Tools"
+    ],
+    "author": "ERCAN",
+    "github": "https://github.com/Ta2uk/TOMRIS_Alarm",
+    "download": 0,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "version_id": "2137386878385164290",
+        "published_at": "2026-12-28",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2137385602553384961/2137386878385164289/2137386878385164290/bin/2137386878385164291.bin",
+        "Fs": 629824,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 564288,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 564288,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 564288,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 36864,
+            "analyzed_at": "2026-12-28T08:53:56Z",
+            "etag": "\"109BA8C6B1302C1C25C444D615F2E5FA\"",
+            "last_modified": "Mon, 28 Dec 2026 03:15:17 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
   },
   {
     "_id": "1897200000000003133",
@@ -217566,7 +217942,7 @@
     ],
     "author": "Hiroki Kawakami",
     "github": "https://github.com/Hiroki-Kawakami/Tab5-Media-Player",
-    "download": 1026,
+    "download": 1027,
     "versions": [
       {
         "version": "v2.0.0",
@@ -220693,7 +221069,7 @@
     ],
     "author": "vezzini",
     "github": "https://vezzini.github.io/TabChess/#top",
-    "download": 15,
+    "download": 16,
     "versions": [
       {
         "version": "0.7.1",
@@ -224747,7 +225123,7 @@
     ],
     "author": "IAMLIUBO",
     "github": "",
-    "download": 5,
+    "download": 6,
     "versions": [
       {
         "version": "v0.9.0",
@@ -285777,7 +286153,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 36913,
+    "download": 36914,
     "versions": [
       {
         "version": "Alpha-29-4MB",
@@ -331816,7 +332192,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 560,
+    "download": 561,
     "versions": [
       {
         "version": "v2.3.9",
@@ -435298,7 +435674,7 @@
     "name": "Xmpp Client Adv",
     "description": "App client xmpp adv/wifi                 Escaneia e troca de rede Wi-Fi\n/wifi SSID SENHA      Conecta direto (use - para rede aberta)\n/newmac               Gera novo endereco MAC aleatorio\n/clear                Apaga o historico de mensagens da RAM\n/wipe                 Apaga todas as credenciais da flash NVS e reinicia\n/setup                Reconfigura servidor e conta Prosody\n/join #sala           Entra em uma sala MUC\n/to user@dominio      Inicia conversa direta 1:1\n/msg user@dominio txt Envia mensagem privada avulsa\n/nick novo_nick       Altera o apelido na sala MUC\n/reconnect            Reconecta ao servidor XMPP\nFn + ; / Fn + .       Rola o historico para cima e para baixo",
     "cover": "https://m5burner-cdn.m5stack.com/community/2127408189585272833/2130488545382400002/2130488545382400003/cover/2130488545382400005.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Network & Communication"
     ],
@@ -435321,7 +435697,7 @@
         "install": {
           "schema": 1,
           "format": "app",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 0,
             "image_size": 1142912,
@@ -435651,7 +436027,7 @@
     "name": "XuanjiOS EN",
     "description": "# XuanjiOS EN \u00b7 A Pocket-Sized Traditional Culture Companion\n\nAlmanac, Liuyao, fortune slips, Plum Blossom numerology, Xiao Liuren, dream interpretation, BaZi and Tarot \u2014 ten traditional divination systems packed into one Cardputer. The entire interface and every reading are in English, and all core algorithms run on-device: no internet required.\n\n## Compatible Device\n- M5Stack Cardputer ADV (ESP32-S3FN8 / 8MB Flash / no PSRAM)\n- 240x135 display, hardware keyboard (arrow keys ; , . /, OK / ESC / DEL / Space)\n\n## What's Inside\n- Almanac & Date Selection: Gregorian/lunar calendar, stems & branches, zodiac, auspicious/inauspicious activities and clash info on one screen; <> changes the day, Space toggles date scoring (five grades)\n- Liuyao (Coin Divination): three coins tossed one yao at a time with flip animation and distinct heads/tails; six tosses form a hexagram with primary/changed hexagrams, six relations and six spirits\n- Fortune Slips: 32 classic slips with a rotating container and bamboo-stick draw animation\n- Plum Blossom Numerology: cast by two numbers into main, mutual and changed hexagrams plus Ti-Yong relations; OK opens the full-page reading\n- Xiao Liuren: six-palace palm ring dashboard with palace-landing animation\n- Dream Interpretation: 120 dream symbols with live keyword search in English and pinyin\n- Daily Fortune: a personalized daily reading from your BaZi and the day's stems/branches; birthday set once in the setup portal, <> browses other days\n- Tarot: 22 Major Arcana in a past/present/future three-card spread, each with its own geometric card art; OK or shake to draw, <> to redraw\n- Four Pillars of Destiny (BaZi): year/month/day/hour pillar cards with a five-element distribution bar, ^v to scroll\n- Layered Reading: press OK to go straight into the AI reading from the English interpretation page; ESC returns, ^v scrolls long text\n\n## AI Interpretation (three modes, set up at 192.168.4.1)\n- Off: built-in algorithms only, fully offline, zero network\n- Cloud AI: enter an API key; presets for Hunyuan / DeepSeek / OpenAI / Tongyi / Kimi / Zhipu plus custom endpoints\n- Offline AI (recommended): scan the on-screen QR code to run WebLLM locally in your phone's browser \u2014 no API key, your data never leaves your phone\n\n## Power & Stability\n- WiFi turns off after time sync; screen dims to 3% after 1 minute idle and off after 2 minutes, any key wakes it\n- Optional CPU downclock; three-cell battery icon; flicker-free UI with local redraw\n- Time survives power loss via NTP + NVS; brightness, volume and date/time persist\n\n## Privacy & Disclaimer\nAn entertainment tool for traditional culture. Results are for cultural experience only and are not medical, legal, financial or relationship advice. Offline mode runs entirely on-device and uploads nothing; no personal information is collected.",
     "cover": "https://m5burner-cdn.m5stack.com/community/2123370666180689921/2126547419985129474/2126547419989323777/cover/2126547419989323779.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Tools"
     ],
@@ -435673,7 +436049,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 2264720,
@@ -444625,7 +445001,7 @@
     "name": "aamio for Cardputer ADV",
     "description": "## aamio for Cardputer ADV\n\nTurn your Cardputer ADV into a pocket-sized communicator with encrypted messaging, AI access and offline communication.\n\n### Features\n\n- Ask AI directly from your keyboard\n- Send and receive encrypted messages\n- Exchange contacts using Bluetooth, QR codes or sound\n- Communicate offline using ESP-NOW\n- Send text through sound with Earshot\n- Share contacts using IR Cast\n- Create and verify digital proofs with Verifyum\n- Save selected messages to microSD\n- Receive live notifications with distinct sounds\n\nChoose **Auto** for simplicity or **Custom** for more control. Hold `Tab` for contextual help. The screensaver displays tips and practical examples.\n\nAll 13 original M5Stack factory apps are preserved.\n\n**Cardputer ADV 8 MiB only. Back up before flashing.** Installation erases existing settings and keys. Saved Wi-Fi is unencrypted.\n\nDeveloped by AI SENSE AS.\n\nhttps://aamio.at",
     "cover": "https://m5burner-cdn.m5stack.com/community/2135784255685038082/2135789901084004353/2135789901084004354/cover/2135789901084004356.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Tools",
       "Network & Communication",
@@ -444656,7 +445032,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 3165232,
@@ -444703,7 +445079,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 5,
+    "download": 6,
     "versions": [
       {
         "version": "v0.14.0",
@@ -448609,7 +448985,7 @@
     "name": "catdputer-adv \u4f53\u611f\u9f20\u6807\u952e\u76d8",
     "description": "# Cardputer ADV  \u00b7  IMU Air-Mouse\n\n\u628a M5Stack **Cardputer-Adv**\uff08ESP32-S3 / 8 MB flash\uff09\u53d8\u6210\u4e00\u53ea\u300c\u7a7a\u4e2d\u9f20\u6807\u300d\uff1a  \n\u5185\u7f6e BMI270 6 \u8f74 IMU \u7684\u503e\u89d2\u9a71\u52a8 USB HID \u9f20\u6807\uff0c\u6447\u4e00\u6447\u673a\u8eab = \u5355\u51fb\u3002\n\n---\n\n## \u6587\u4ef6\u6e05\u5355\n\n| \u6587\u4ef6                                        | \u5927\u5c0f     | \u8bf4\u660e                                                    |\n| ----------------------------------------- | ------ | ----------------------------------------------------- |\n| **`cardputer-adv-imu-mouse.factory.bin`** | 584 KB | **\u5b8c\u6574\u5de5\u5382\u955c\u50cf**\uff08bootloader + partition + app\uff0c**\u63a8\u8350\u76f4\u63a5\u70e7\u8fd9\u4e00\u4e2a**\uff09 |\n| `firmware.bin`                            | 518 KB | \u4ec5 app \u5206\u533a\uff08\u9700\u8981\u5148\u7528\u5bf9\u5e94\u7684 bootloader + partition \u8868\uff09            |\n| `firmware.elf`                            | 15 MB  | ELF \u8c03\u8bd5\u4fe1\u606f\uff08\u5e26\u7b26\u53f7\u8868\uff0c\u53ef\u7528\u4e8e\u53cd\u6c47\u7f16 / \u8c03\u8bd5\uff09                            |\n| `sketch/sketch.ino`                       | \u2014      | \u6e90\u7a0b\u5e8f                                                   |\n| `src/main.cpp`                            | \u2014      | \u6e90\u7a0b\u5e8f\uff08\u4e0e sketch.ino \u7b49\u4ef7\uff09                                  |\n\n---\n\n## \u4e00\u3001\u70e7\u5f55\uff08\u63a8\u8350 esptool.py\uff09\n\n### 1. \u51c6\u5907\u5de5\u4f5c\n\n- **Python 3.7+**\n- \u5b89\u88c5 esptool\uff1a\n  ```bash\n  pip install esptool\n  ```\n- Cardputer-Adv \u901a\u8fc7 **USB-C** \u8fde\u4e0a\u7535\u8111\u3002\n- \u8fdb\u5165\u4e0b\u8f7d\u6a21\u5f0f\uff1a\u4fa7\u5f00\u5173\u62e8\u5230 **OFF** \u2192 \u6309\u4f4f **G0 \u952e\u4e0d\u677e** \u2192 \u62e8\u5230 **ON** \u5f00\u673a \u2192 1 \u79d2\u540e\u677e\u5f00 G0\u3002\n\n### 2. \u70e7\u5f55\uff08\u4e00\u6761\u547d\u4ee4\u641e\u5b9a\uff0c0x0 \u5730\u5740\u5199\u5165\u5b8c\u6574\u5de5\u5382\u955c\u50cf\uff09\n\n```bash\nesptool.py --chip esp32s3 --port /dev/ttyACM0 \\\n    --baud 921600 \\\n    --before default_reset --after hard_reset \\\n    write_flash --flash_mode dio --flash_freq 80m --flash_size 8MB \\\n    0x0 cardputer-adv-imu-mouse.factory.bin\n```\n\n> Windows \u6539\u6210 `--port COM3`\uff08\u6216 `COM5` \u7b49\uff0c\u770b\u8bbe\u5907\u7ba1\u7406\u5668\uff09\u3002\n\n### 3. \u4e5f\u53ef\u4ee5\u7528 M5Burner / \u4e50\u946b Flash \u4e0b\u8f7d\u5de5\u5177\n\nM5Burner\uff08<https://m5burner.m5stack.com>\uff09\u2192 \u9009\u62e9 bin \u2192 \u504f\u79fb 0x0 \u5373\u53ef\u3002\n\n---\n\n## \u4e8c\u3001\u4f7f\u7528\u65b9\u6cd5\n\n1. \u70e7\u5f55\u540e\u91cd\u542f\uff08\u62e8 OFF\u2192ON\uff09\u3002\n2. \u7b2c\u4e00\u6b21\u63d2\u4e0a USB \u65f6\uff0c**\u7535\u8111\u7684\u300c\u8bbe\u5907\u7ba1\u7406\u5668\u300d\u4f1a\u8bc6\u522b\u5230\u4e00\u4e2a\u65b0\u7684\u300cHID-compliant Mouse\u300d**\u2014\u2014\u8fd9\u5c31\u662f Cardputer-Adv \u5728\u6a21\u62df\u7684\u9f20\u6807\u3002\n3. \u503e\u659c Cardputer\uff0c\u5149\u6807\u79fb\u52a8\uff1b\u6447\u4e00\u6447 = \u5355\u51fb\u3002\n4. \u5c4f\u5e55\u72b6\u6001\u6761\u4f1a\u663e\u793a\u5f53\u524d\u901f\u5ea6\u6863\u4f4d / \u503e\u659c\u89d2\u5ea6 / \u59ff\u6001\u539f\u59cb\u503c\u3002\n\n### \u6309\u952e\u64cd\u4f5c\n\n> \u56fa\u4ef6\u73b0\u5df2\u662f **\u590d\u5408 USB HID \u8bbe\u5907\uff1a\u952e\u76d8 + \u9f20\u6807**\u3002\u9ed8\u8ba4\u6253\u5b57 = \u952e\u76d8\u8f93\u5165\uff1b\u6309\u4f4f `Fn` \u624d\u8fdb\u5165\u9f20\u6807\u5feb\u6377\u952e\u6a21\u5f0f\u3002\n\n**\u666e\u901a\u6a21\u5f0f\uff08\u76f4\u63a5\u6253\u5b57\uff09\uff1a**\n\n| \u64cd\u4f5c                  | \u6548\u679c                        |\n| ------------------- | ------------------------- |\n| **\u952e\u76d8\u4efb\u610f\u6309\u952e**          | \u76f4\u63a5\u4f5c\u4e3a USB \u952e\u76d8\u8f93\u5165\u5230\u7535\u8111\uff0856 \u952e\u5168\u652f\u6301\uff09 |\n| **\u503e\u659c\u673a\u8eab**            | \u5149\u6807\u8ddf\u968f\u503e\u659c\u65b9\u5411\u79fb\u52a8\uff08\u8d8a\u5927\u8d8a\u5feb\uff09          |\n| **\u6447\u4e00\u6447 / \u8f7b\u62cd**        | \u5355\u51fb\uff08\u9ed8\u8ba4\u5de6\u952e\uff09                  |\n| **BtnA\uff08G0 \u952e\uff0c\u673a\u8eab\u4fa7\u8fb9\uff09** | \u6309\u4f4f = \u5de6\u952e\u62d6\u52a8                 |\n\n**\u9f20\u6807\u5feb\u6377\u952e\uff08\u9700\u6309\u4f4f Fn\uff09\uff1a**\n\n| \u64cd\u4f5c                          | \u6548\u679c                               |\n| --------------------------- | -------------------------------- |\n| **`Fn` + `-` / `Fn` + `=`** | \u8c03\u4f4e / \u8c03\u9ad8\u5149\u6807\u901f\u5ea6\uff081 ~ 10 \u6863\uff0c\u5c4f\u5e55 SPD \u72b6\u6001\u6761\uff09 |\n| **`Fn` + `0`**              | \u91cd\u65b0\u6821\u51c6\u300c\u6c34\u5e73\u59ff\u6001\u300d\uff08\u628a\u673a\u8eab\u653e\u5728\u4f60\u60f3\u8981\u7684\u4e2d\u5fc3\u89d2\u5ea6\uff09        |\n| **`Fn` + `1`**              | \u5207\u6362\u300c\u6447\u4e00\u6447\u300d\u662f\u300c\u5de6\u952e\u300d\u8fd8\u662f\u300c\u53f3\u952e\u300d               |\n| **`Fn` + `\u2191` / `Fn` + `\u2193`** | \u5411\u4e0a / \u5411\u4e0b\u6eda\u8f6e                        |\n| **`Fn` + `Esc`**            | \u91cd\u65b0\u6821\u51c6\u9640\u87ba\u4eea\u504f\u7f6e\uff08\u4fdd\u6301\u9759\u6b62\u7ea6 1 \u79d2\uff09             |\n| **`Fn` + `\u7a7a\u683c`**             | \u7184\u5c4f / \u70b9\u4eae\u5c4f\u5e55\uff08\u7184\u5c4f\u65f6\u9f20\u6807\u548c\u6253\u5b57\u4ecd\u7136\u6b63\u5e38\u5de5\u4f5c\uff0c\u518d\u6309\u4e00\u6b21\u70b9\u4eae\uff09 |\n\n---\n\n## \u4e09\u3001\u5de5\u4f5c\u539f\u7406\n\n- **ESP32-S3 native USB** \u76f4\u63a5\u63a5\u51fa **HID Mouse** \u8bbe\u5907\uff08\u65e0\u9700\u4efb\u4f55\u9a71\u52a8\uff0cWin10/11/macOS/Linux \u81ea\u52a8\u8bc6\u522b\uff09\u3002\n- `M5Cardputer` \u5e93\u8bfb\u53d6 TCA8418 \u952e\u76d8\u63a7\u5236\u5668\uff08I\u00b2C 0x34\uff09\u3002\n- `M5.Unified` \u7684 `IMU_Class` \u901a\u8fc7\u5185\u90e8 I\u00b2C \u603b\u7ebf\u9a71\u52a8 BMI270\uff080x68\uff09\uff0c\u63d0\u4f9b\u52a0\u901f\u5ea6 + \u9640\u87ba\u4eea\u3002\n- \u503e\u659c\u59ff\u6001\uff1a\u7528\u52a0\u901f\u5ea6\u5411\u91cf\u4e0e\u300c\u4e2d\u6027\u53c2\u8003\u300d\u4e4b\u95f4\u7684\u65cb\u8f6c\u89d2 `atan2(sin, cos)`\uff0c\u5bf9\u6b7b\u533a\u3001\u7075\u654f\u5ea6\uff08`RESPONSE_EXP`\uff09\u505a\u54cd\u5e94\u66f2\u7ebf\u6574\u5f62\u3002\n- \u300c\u6447\u4e00\u6447\u300d= \u76d1\u6d4b\u5230\u52a0\u901f\u5ea6\u5e45\u503c\u77ac\u95f4\u504f\u79bb 1g \u8d85\u8fc7\u9608\u503c 0.55g\uff0c\u89e6\u53d1\u4e00\u6b21\u9f20\u6807\u5de6\u952e\u8109\u51b2\u3002\n- 8ms \u5468\u671f\uff08\u2248125 Hz\uff09\u53d1\u9001\u9f20\u6807\u4f4d\u79fb\u5305\uff0c\u901f\u5ea6\u6863\u4f4d\uff081~10\uff09\u6309\u6bd4\u4f8b\u7f29\u653e\u50cf\u7d20\u3002\n\n---\n\n## \u56db\u3001\u6784\u5efa\u53c2\u6570\uff08\u5982\u679c\u60f3\u81ea\u5df1\u91cd\u65b0\u7f16\u8bd1\uff09\n\n| \u9879               | \u503c                                                |\n| --------------- | ------------------------------------------------ |\n| Board           | ESP32S3 Dev Module                               |\n| Flash           | 8 MB\uff08DIO / 80 MHz\uff09                               |\n| PSRAM           | **Disabled**\uff08FN8 \u6ca1\u6709 PSRAM\uff09                       |\n| USB CDC on boot | **Enabled**\uff08\u4e0d\u52fe\u7684\u8bdd\u539f\u751f USB HID \u4e0d\u53ef\u7528\uff09                  |\n| USB Mode        | Hardware CDC + HID                               |\n| Partition       | Default\uff081.3 MB app + 1.4 MB spiffs\uff09              |\n| Arduino core    | esp32 2.0.17                                     |\n| Toolchain       | xtensa-esp32s3-elf-gcc 8.4.0 (esp-2021r2-patch5) |\n\n### \u7528 arduino-cli \u547d\u4ee4\u884c\u7f16\u8bd1\n\n```bash\narduino-cli core install esp32:esp32@2.0.17\narduino-cli lib install \"M5Cardputer\" \"M5Unified\" \"M5GFX\"\narduino-cli compile --fqbn esp32:esp32:esp32s3 \\\n    --build-property build.partitions=default \\\n    --build-property upload.maximum_size=8388608 \\\n    --build-property flash_size=8MB \\\n    --output-dir build sketch\nesptool.py --chip esp32s3 -p /dev/ttyACM0 --baud 921600 \\\n    write_flash --flash_mode dio --flash_size 8MB \\\n    0x0 build/sketch.ino.bin\n```\n\n---\n\n## \u4e94\u3001\u53c2\u6570\u8c03\u4f18\n\n\u6253\u5f00 `sketch/sketch.ino`\uff0c\u9876\u90e8\u6709\u5b8c\u6574\u7684\u53ef\u8c03\u53c2\u6570\uff1a\n\n```cpp\nstatic constexpr float    TILT_FULL_DEG  = 35.0f;   // \u503e\u659c\u51e0\u5ea6 = \u6ee1\u901f\u5ea6\nstatic constexpr float    BASE_PX_FULL   = 22.0f;   // \u6ee1\u901f\u5ea6\u6bcf\u5e27\u6700\u591a\u79fb\u52a8\u591a\u5c11\u50cf\u7d20\nstatic constexpr int      SPEED_DEFAULT  = 4;       // \u9ed8\u8ba4\u901f\u5ea6\u6863\nstatic constexpr float    DEADZONE_DEG   = 1.2f;    // \u6b7b\u533a\nstatic constexpr float    RESPONSE_EXP   = 1.7f;    // \u54cd\u5e94\u66f2\u7ebf\uff08>1 \u8d8a\u9760\u8fd1\u4e2d\u5fc3\u8d8a\u7ec6\uff09\nstatic constexpr float    SHAKE_TRIG_G   = 0.55f;   // \u6447\u4e00\u6447\u89e6\u53d1\u9608\u503c\uff08g \u504f\u79bb\uff09\nstatic constexpr uint32_t SHAKE_DEBOUNCE = 380;     // \u6447\u4e00\u6447\u95f4\u9694\n```\n\n---\n\n## \u516d\u3001\u5e38\u89c1\u95ee\u9898\n\n**Q: \u70e7\u5f55\u540e\u63d2\u7535\u8111\u6ca1\u53cd\u5e94\uff1f**  \nA: \u786e\u8ba4 USB \u6570\u636e\u7ebf\u652f\u6301\u6570\u636e\u4f20\u8f93\uff08\u7eaf\u5145\u7535\u7ebf\u4e0d\u884c\uff09\uff1b\u68c0\u67e5 Device Manager \u662f\u5426\u770b\u5230 \"HID-compliant Mouse\"\u3002\n\n**Q: \u503e\u659c\u65b9\u5411\u53cd\u4e86\uff1f**  \nA: \u5728\u6e90\u7801\u4e2d\u8c03\u6362 `tiltComponent(0)` \u6216 `tiltComponent(1)` \u7684\u7b26\u53f7\uff1b\u6216\u8005\u628a `nx`/`ny` \u4e92\u6362\u3002\n\n**Q: \u6447\u4e00\u6447\u592a\u7075\u654f / \u4e0d\u7075\u654f\uff1f**  \nA: \u6539 `SHAKE_TRIG_G`\uff08\u9ed8\u8ba4 0.55g\uff0c\u8d8a\u5927\u8d8a\u4e0d\u7075\u654f\uff09\u548c `SHAKE_DEBOUNCE`\uff08\u9ed8\u8ba4 380 ms\uff09\u3002\n\n**Q: \u662f\u5426\u9700\u8981\u7535\u6c60\uff1f**  \nA: \u4e0d\u9700\u8981\u3002USB-C \u4f9b\u7535\u5373\u53ef\uff0cIMU + USB HID \u5168\u7a0b\u5728\u7ebf\u3002",
     "cover": "https://m5burner-cdn.m5stack.com/community/2110712169202274306/2111246373044441090/2111246373048635393/cover/2111246373048635395.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Tools",
       "IoT & Automation",
@@ -448635,7 +449011,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 520272,
@@ -452555,7 +452931,7 @@
     "name": "fotometro-m5",
     "description": "Incident-light meter for film photography. M5StickC Plus + BH1750 light sensor\n(GY-302 board on the HAT header, the official Hat DLight, or a Grove BH1750:\ndetected automatically).\n\nFix two of ISO, aperture and shutter speed; the meter calculates the third,\nrounded to 1/3 stops, with the EV and OVER/UNDER warnings. Flat or dome\ndiffuser with separate calibration, deep sleep after 10 s (wake with button A),\nbattery indicator. Screen in English or Portuguese.\n\nButtons: A = measure, B = choose what is calculated, PWR = quick edit,\nlong B = menu. Manual and source: github.com/romulofer/fotometro-m5\n\nMIT (code) / CC BY 4.0 (hardware, docs). Author: Romulo Fernandes Evangelista.\nSupport: buymeacoffee.com/legendaryredfox",
     "cover": "https://m5burner-cdn.m5stack.com/community/2127495165021827073/2127496091229007874/2127496091233202177/cover/2127496091233202179.png",
-    "category": "stickc",
+    "category": "stickc-plus",
     "tags": [
       "Tools",
       "Sensors & Monitoring",
@@ -452580,7 +452956,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "stickc",
+          "target": "stickc-plus",
           "app": {
             "source_offset": 65536,
             "image_size": 563728,
@@ -454072,7 +454448,7 @@
     "name": "idkOS",
     "description": "idkOS is a lightweight, keyboard-first pocket computing environment for the M5Stack Cardputer ADV.\n\nBuilt for practical everyday use, idkOS V1.1 includes Cache for notes and reminders, Weather, Crypto tracking, a local Terminal, SSH access, persistent Wi-Fi settings, keyboard shortcuts, and power-aware sleep behavior.\n\nThe interface is designed to stay fast, simple, and useful without trying to turn the Cardputer into a full desktop operating system.\n\n**Current release:** idkOS V1.1  \n**Hardware:** M5Stack Cardputer ADV\n\nKey features:\n- Cache notes and reminders\n- Weather\n- Crypto information\n- Local Terminal\n- SSH client\n- Persistent Wi-Fi configuration\n- Keyboard-first navigation\n- Quick shortcuts\n- Pocket-safe sleep mode\n\nidkOS is an independent community project and is not an official M5Stack product.",
     "cover": "https://m5burner-cdn.m5stack.com/community/2116262085547102210/2116268897839190018/2116268897843384322/cover/2116268897843384324.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Tools"
     ],
@@ -454094,7 +454470,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 1582768,
@@ -454151,7 +454527,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 1583216,
@@ -460690,7 +461066,7 @@
     ],
     "author": "andjiang",
     "github": "https://github.com/andjiang0083/retro-go-tab5",
-    "download": 76,
+    "download": 77,
     "versions": [
       {
         "version": "0.4.3",
@@ -464246,7 +464622,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 105,
+    "download": 106,
     "versions": [
       {
         "version": "v0.4.0",
@@ -467599,7 +467975,7 @@
     "name": "\u53e3\u7434\u767e\u5b9d\u7bb1 Harmonica Kit",
     "description": "C\u8c03\u5341\u5b54\u53e3\u7434\u7ec3\u4e60\u52a9\u624b\uff0c\u8fd0\u884c\u4e8e M5Stack Cardputer ADV\u3002\n\n\u56db\u5927\u6a21\u5f0f\uff1a\n1. \u8c03\u97f3\u5668/\u538b\u97f3\uff1a\u5b9e\u65f6YIN\u97f3\u9ad8\u68c0\u6d4b\uff0c\u663e\u793a\u97f3\u540d\u3001\u97f3\u5206\u504f\u5dee\u4e0e\u53e3\u7434\u97f3\u4f4d\uff0c\u652f\u6301\u7075\u654f\u5ea6\u8c03\u8282\uff1b\n2. \u7ec3\u8033\u6e38\u620f\uff1a\u968f\u673a\u51fa\u9898\uff0c\u5439\u594f\u6b63\u786e\u97f3\u4f4d\u5f97\u5206\uff1b\n3. \u53e3\u7434\u66f2\u8c31\uff1a\u5185\u7f6e 17 \u9996 BD \u5439\u5438\u8c31\uff08\u5171 1244 \u4e2a\u8bb0\u53f7\uff09\uff0c\u6309\u4e50\u53e5\u5206\u884c\u663e\u793a\uff1b\u5de6/\u53f3\u7ffb\u9875\u3001\u4e0a/\u4e0b\u6362\u66f2\uff0c\u7eaf\u7ffb\u9605\u4e0d\u64ad\u653e\u3001\u4e0d\u53d1\u58f0\uff0c\u5bf9\u7740\u5c4f\u5e55\u5439\u5373\u53ef\uff08v1.2.0 \u8d77\uff09\uff1b\u7425\u73c0\u6a59=B\u5439\uff0c\u9752\u8272=D\u5438\uff1b\n4. \u8282\u62cd\u5668\uff1a\u53ef\u8c03BPM\uff0c\u56db\u62cd\u70b9\u53ef\u89c6\u5316\u3002\n\n\u5168\u4e2d\u6587\u754c\u9762\uff0c\u6df1\u8272\u4eea\u8868\u76d8\u98ce\u683c\u3002\u57fa\u4e8e PlatformIO + M5Unified \u5f00\u53d1\u3002",
     "cover": "https://m5burner-cdn.m5stack.com/community/2091879796581998594/2131293246191751170/2131791199777189889/cover/2131791199777189891.png",
-    "category": "cardputer",
+    "category": "cardputer-adv",
     "tags": [
       "Audio & Media"
     ],
@@ -467621,7 +467997,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 1831536,
@@ -467678,7 +468054,7 @@
         "install": {
           "schema": 1,
           "format": "merged",
-          "target": "cardputer",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 65536,
             "image_size": 1836944,
@@ -472365,7 +472741,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18789,
+    "download": 18790,
     "versions": [
       {
         "version": "3.0.2",
@@ -472565,7 +472941,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18789,
+    "download": 18790,
     "versions": [
       {
         "version": "3.0.2",
@@ -472765,7 +473141,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18789,
+    "download": 18790,
     "versions": [
       {
         "version": "3.0.2",
