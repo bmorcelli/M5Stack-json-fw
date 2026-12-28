@@ -17025,7 +17025,7 @@
     ],
     "author": "ElectroIoT.in",
     "github": "https://github.com/ElectroIoT/M5-AtomS3-Motion-Face",
-    "download": 10,
+    "download": 11,
     "versions": [
       {
         "version": "v1.0.0",
@@ -28413,10 +28413,10 @@
         "published_at": "2026-12-28",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/538099/1897200000000003072/2137390321527066626/bin/2137390321527066627.bin",
         "Fs": 1490816,
-        "nb": true,
-        "ao": 0,
         "as": 1490816,
+        "ao": 0,
         "s": 0,
+        "nb": true,
         "f": 0,
         "f2": 0,
         "install": {
@@ -55446,7 +55446,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 6769,
+    "download": 6770,
     "versions": [
       {
         "version": "v2.7.22",
@@ -57532,7 +57532,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 19624,
+    "download": 19625,
     "versions": [
       {
         "version": "v0.1",
@@ -81105,7 +81105,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Core2",
-    "download": 3163,
+    "download": 3164,
     "versions": [
       {
         "version": "Beta",
@@ -119834,7 +119834,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 109863,
+    "download": 109865,
     "versions": [
       {
         "version": "2.4.10",
@@ -120349,7 +120349,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 109863,
+    "download": 109865,
     "versions": [
       {
         "version": "2.4.10",
@@ -204506,7 +204506,7 @@
     "fid": "2137287617123356674",
     "name": "StackChan M5 Tara",
     "description": "# StackChan M5 Tara\n\n**An alternative firmware that turns the M5Stack StackChan into a voice assistant, a 3D print monitor, a Home Assistant remote and a message display.** You set it up on the device and in a browser in your own Wi-Fi. There is no phone app to install and no M5Stack account to create.\n<br><br>\nFor the StackChan K151 (CoreS3, ESP32-S3). A private project, not affiliated with M5Stack. MIT license. Comes without warranty, use as is and at your own risk.\n<br><br>\nWhen flashing the firmware, **DO NOT ERASE THE FLASH DATA,** since it contains the reference for the servo motors.\n<br><br>\n## Highlights\n\n- **Talk to ChatGPT.** Say \"Computer\" or \"Hi StackChan\", or tap its head. The assistant looks things up on the internet,\n  sets reminders, moves its head, and knows your printer, your home and your messages.\n- **Watch your 3D print.** Progress, preview picture, temperatures and filaments, plus pause, resume and cancel. For   printers with Klipper and Moonraker, with values you can choose yourself.\n- **Control your home.** Up to 72 devices from Home Assistant, sorted by floor and room.\n- **A lively face.** 16 expressions that follow the conversation and change by themselves while the StackChan waits.\n- **Receive messages.** Any device in your network can send one with a simple HTTP request.\n- **Your data stays yours.** Keys, passwords, addresses and the device list are encrypted with a phrase that only you know.\n- **Six languages.** English, German, French, Spanish, and Portuguese as spoken in Portugal and in Brazil, and a dark and a light design.\n- **Short waiting times.** The connection to OpenAI is opened before you need it. If it is not ready, your first words are kept and sent as soon as it is.\n- **Less Wi-Fi interference from the audio lines.** The audio clock lines run at the lowest drive strength. In our measurements on one device, replies from the router then took 9 to 21 ms instead of 61 to 315 ms.\n<br><br>\n## AI Assistant performance\n\nThe code responsible for AI processing and audio input/output has been completely rewritten to improve performance and enhance the overall user experience. Watch the [demo video on GitHub](https://github.com/LE-tarantino/StackChan-M5-Tara) to see how fast the updated system handles user requests.\n<br><br>\n## Comparison with the factory firmware\n\nThe factory firmware is made for exploring the robot with the phone app StackChan World. This firmware is made for everyday use on a desk. It is based on version 1.6.2 of the factory firmware, and the comparison refers to that version and to the [M5Stack documentation](https://docs.m5stack.com/en/StackChan) as of December 2026.\n<br><br>\n| | Factory firmware | StackChan M5 Tara |\n|---|---|---|\n| Setting up | Phone app and M5Stack account | On the display and in the browser, no phone app, no M5Stack account |\n| AI assistant | XiaoZhi service | OpenAI directly, with your own API key and a model of your choice |\n| Internet search | \u2013 | A second model searches the web. Can be turned off |\n| Wake word | \"Hi StackChan\" | \"Computer\", \"Hi StackChan\" or off, with adjustable sensitivity |\n| 3D printer | \u2013 | Monitor and control for Klipper printers, adjustable to the printer |\n| Home Assistant | By voice, through a separate MCP plugin | Built in: by touch and by voice |\n| Messages from your network | \u2013 | Pop-up, list, sound, LEDs, read aloud |\n| Menu languages | English | English, German, French, Spanish, Portuguese (Portugal and Brazil) |\n| Stored Wi-Fi passwords and keys | Wi-Fi passwords are stored as plain text | Encrypted with AES-256-GCM and your phrase |\n| Protection of the servos | Limits and stall detection | Also rests a hot servo and limits how long a position is held. Tilt from 5\u00b0 to 85\u00b0 |\n| Status at a glance | LEDs for listening and speaking | LEDs also for errors, battery, messages and print progress |\n\n<br><br>\n### The advantages in practice\n\n- **One device for the desk.** Assistant, 3D printer, home and messages share one display. A message pops up over every app,\n  and the LEDs show the state of the device from across the room.\n- **No middleman.** The assistant talks to OpenAI, the printer app to your printer and the home app to your Home Assistant.\n  Each app works without the others. Printer, home and messages work inside your own network.\n- **You know what it costs.** The StackChan uses your own OpenAI key. The settings show the price of every model, and you can\n  switch the internet search off.\n- **It fits your equipment.** You drag the values of your printer and the devices of your home into pages of your own. Apps\n  that you do not use can be hidden.\n- **Nothing dangerous by voice alone.** Before a garage door or gate moves, or a scene, script or automation runs, the\n  display asks for a tap. After a web search nothing can be switched until you speak again, so no web page can do it.\n- **Your keys are protected.** Everything secret is encrypted with your phrase. If the device asks for the phrase when it is\n  switched on and the phrase is a good one, a stolen StackChan does not give your keys away.\n- **Care for the hardware.** The servos stay within the range that M5Stack recommends, and a hot or blocked servo gets a rest.\n<br><br>\n## License and credits\n**Authors:** [LE-Tarantino](https://github.com/LE-tarantino) (idea, decisions, tests on the device) and Claude by Anthropic (code, tests, documentation). The project is under the [MIT license](LICENSE). It is based on [m5stack/StackChan](https://github.com/m5stack/StackChan), which is MIT as well. \n<br><br>\nThe icons for keys and tiles are from [Material Design Icons](https://pictogrammers.com/library/mdi/) (Apache License 2.0). \n<br><br>\nThanks to their authors and to the StackChan community. Some audio and wake word libraries may only be used on Espressif chips.\n<br><br>\nM5Stack, Espressif, OpenAI, Anthropic, Home Assistant, Moonraker, Klipper and Snapmaker belong to their owners and are not involved in this project.",
-    "cover": "https://m5burner-cdn.m5stack.com/community/2137277262871564289/2137287617123356674/2137287617123356675/cover/2137287617123356677.png",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2137277262871564289/2137287617123356674/2137394566397595649/cover/2137394566397595651.png",
     "category": "stackchan",
     "tags": [
       "Tools",
@@ -204577,23 +204577,23 @@
         }
       },
       {
-        "version": "1.30.0",
-        "version_id": "2137377375468032001",
+        "version": "1.30.1",
+        "version_id": "2137394566397595649",
         "published_at": "2026-12-28",
-        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2137277262871564289/2137287617123356674/2137377375468032001/bin/2137377375468032002.bin",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2137277262871564289/2137287617123356674/2137394566397595649/bin/2137394566397595650.bin",
         "Fs": 12356964,
-        "as": 3769872,
-        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
+        "ao": 131072,
+        "as": 3770768,
         "install": {
           "schema": 1,
           "format": "merged",
           "target": "stackchan",
           "app": {
             "source_offset": 131072,
-            "image_size": 3769872,
+            "image_size": 3770768,
             "partition_size": 5177344,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
@@ -204606,7 +204606,7 @@
               "role": "firmware",
               "size": 5177344,
               "source_offset": 131072,
-              "copy_size": 3769872,
+              "copy_size": 3770768,
               "required": true,
               "source": "firmware"
             },
@@ -204627,9 +204627,9 @@
             "confidence": "exact",
             "warnings": [],
             "bytes_downloaded_for_analysis": 12393828,
-            "analyzed_at": "2026-12-28T02:53:55Z",
-            "etag": "\"0CB042D9E8C351B61490A3F875396A9C\"",
-            "last_modified": "Mon, 28 Dec 2026 02:37:31 GMT"
+            "analyzed_at": "2026-12-28T03:53:55Z",
+            "etag": "\"EC60366FBA80D8CF1074E8998F05891A\"",
+            "last_modified": "Mon, 28 Dec 2026 03:45:50 GMT"
           }
         }
       }
