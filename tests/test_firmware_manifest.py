@@ -187,6 +187,40 @@ class FirmwareManifestTests(unittest.TestCase):
         self.assertEqual(version["install"]["app"]["image_size"], 64)
         self.assertEqual(version["install"]["app"]["partition_size"], 0x200000)
 
+    def test_analyze_remote_partition_table_at_0x9000(self):
+        image = esp_image(b"abcdefgh", chip_id=0x12)
+        content = bytearray(0x130000)
+        content[0x9000:0x9000 + 160] = (
+            partition_entry(0x01, 0x02, 0xA000, 0x6000, "nvs")
+            + partition_entry(0x01, 0x01, 0x10000, 0x1000, "phy_init")
+            + partition_entry(0x00, 0x00, 0x20000, 0x100000, "factory")
+            + partition_entry(0x01, 0x82, 0x120000, 0x10000, "storage")
+            + b"\xFF" * 32
+        )
+        content[0x20000:0x20000 + len(image)] = image
+        session = FakeSession(bytes(content))
+        version = {"version": "1", "file": "https://example.test/fw_9000.bin"}
+
+        analyze_remote_firmware(version, {"category": "core-p4x"}, session=session)
+
+        self.assertEqual(version["ao"], 0x20000)
+        self.assertEqual(version["as"], 64)
+        self.assertEqual(version["install"]["analysis"]["method"], "partition_table")
+        self.assertEqual(version["install"]["analysis"]["partition_table_offset"], 0x9000)
+        self.assertEqual(version["install"]["app"]["partition_size"], 0x100000)
+        self.assertEqual(version["install"]["partitions"][1]["label"], "storage")
+
+    def test_analyze_remote_rejects_malformed_partition_table_candidate(self):
+        content = bytearray(0x30000)
+        content[0x9000:0x9000 + 32] = partition_entry(0x00, 0x00, 0x20000, 0x1234, "factory")
+        session = FakeSession(bytes(content))
+        version = {"version": "1", "file": "https://example.test/bad_table.bin"}
+
+        analyze_remote_firmware(version, {"category": "core-p4x"}, session=session)
+
+        self.assertEqual(version["install"]["analysis"]["method"], "file_size")
+        self.assertIn("No valid partition table found", version["install"]["analysis"]["warnings"][0])
+
     def test_analyze_remote_full_flash_dump_measures_app_image(self):
         image = esp_image(b"abcdefgh")
         content = bytearray(4 << 20)
@@ -201,7 +235,7 @@ class FirmwareManifestTests(unittest.TestCase):
 
         analyze_remote_firmware(version, item, session=session)
 
-        self.assertEqual(session.get_calls, ["bytes=0-36863", None])
+        self.assertEqual(session.get_calls, ["bytes=0-69631", None])
         self.assertEqual(version["ao"], 0x10000)
         self.assertEqual(version["as"], 64)
         self.assertEqual(version["install"]["app"]["image_size"], 64)
@@ -227,7 +261,7 @@ class FirmwareManifestTests(unittest.TestCase):
 
         analyze_remote_firmware(version, item, session=session)
 
-        self.assertEqual(session.get_calls, ["bytes=0-36863", None])
+        self.assertEqual(session.get_calls, ["bytes=0-69631", None])
         self.assertEqual(version["as"], 64)
         self.assertEqual(version["install"]["app"]["image_size"], 64)
         self.assertEqual(version["install"]["app"]["partition_size"], 0x200000)

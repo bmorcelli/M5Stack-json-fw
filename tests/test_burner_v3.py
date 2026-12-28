@@ -61,6 +61,36 @@ class CatalogTests(unittest.TestCase):
         items, _ = updater.build_catalog([row])
         self.assertEqual([v["version"] for v in items[0]["versions"]], ["1.0", "1.3.0"])
 
+    def test_analysis_fields_are_preserved_in_catalog_build(self):
+        row = firmware()
+        row["versions"][0].update(
+            Fs=4096,
+            ao=65536,
+            install={"analysis": {"method": "partition_table"}, "target": "cardputer"},
+        )
+        items, _ = updater.build_catalog([row])
+        self.assertEqual(items[0]["versions"][0]["Fs"], 4096)
+        self.assertEqual(items[0]["versions"][0]["install"]["analysis"]["method"], "partition_table")
+        self.assertEqual(
+            [item["versions"][0]["install"]["target"] for item in items],
+            ["cardputer", "cardputer-adv"],
+        )
+
+    def test_analysis_metadata_is_propagated_to_raw_firmware(self):
+        raw = {"firmwares": [firmware()]}
+        items, _ = updater.build_catalog(raw["firmwares"])
+        items[0]["versions"][0].update(
+            Fs=4096,
+            ao=65536,
+            install={"analysis": {"method": "partition_table"}, "target": "cardputer"},
+        )
+
+        updater.propagate_analysis_to_raw(raw, items)
+
+        version = raw["firmwares"][0]["versions"][0]
+        self.assertEqual(version["Fs"], 4096)
+        self.assertEqual(version["install"]["analysis"]["method"], "partition_table")
+
     def test_metadata_migrates_only_for_same_binary_and_text(self):
         items, _ = updater.build_catalog([firmware()])
         old = deepcopy(items)

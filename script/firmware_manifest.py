@@ -44,6 +44,10 @@ PARTITION_TYPE_APP = 0x00
 PARTITION_TYPE_DATA = 0x01
 PARTITION_SUBTYPE_SPIFFS = 0x82
 PARTITION_SUBTYPE_FAT = 0x81
+PARTITION_TABLE_SECTOR_SIZE = 0x1000
+PARTITION_TABLE_SCAN_START = 0x8000
+PARTITION_TABLE_SCAN_MAX_OFFSET = 0x10000
+PARTITION_TABLE_SCAN_SIZE = PARTITION_TABLE_SCAN_MAX_OFFSET + PARTITION_TABLE_SECTOR_SIZE
 
 ESP_IMAGE_MAGIC = 0xE9
 ESP_IMAGE_HEADER_LEN = 24
@@ -381,6 +385,44 @@ def parse_partition_table(data: bytes, table_offset: int = 0x8000) -> List[Dict[
     return partitions
 
 
+def _is_valid_partition_table(partitions: List[Dict[str, Any]], content_length: int) -> bool:
+    app_partitions = [p for p in partitions if p["type_id"] == PARTITION_TYPE_APP]
+    if not app_partitions:
+        return False
+
+    table_offset = int(partitions[0]["table_offset"])
+    min_partition_offset = table_offset + PARTITION_TABLE_SECTOR_SIZE
+    for partition in partitions:
+        offset = int(partition["offset"])
+        size = int(partition["size"])
+        if (
+            size <= 0
+            or offset < min_partition_offset
+            or offset % PARTITION_TABLE_SECTOR_SIZE
+            or size % PARTITION_TABLE_SECTOR_SIZE
+            or offset + size > 0x100000000
+        ):
+            return False
+
+    return not content_length or any(int(p["offset"]) < content_length for p in app_partitions)
+
+
+def find_partition_table(data: bytes, content_length: int = 0) -> List[Dict[str, Any]]:
+    """Find a plausible embedded table at sector-aligned offsets near the default."""
+    last_offset = min(
+        PARTITION_TABLE_SCAN_MAX_OFFSET,
+        len(data) - PARTITION_TABLE_SECTOR_SIZE,
+    )
+    for table_offset in range(PARTITION_TABLE_SCAN_START, last_offset + 1, PARTITION_TABLE_SECTOR_SIZE):
+        table_data = data[table_offset:table_offset + PARTITION_TABLE_SECTOR_SIZE]
+        if len(table_data) < PARTITION_TABLE_SECTOR_SIZE:
+            continue
+        partitions = parse_partition_table(table_data, table_offset)
+        if _is_valid_partition_table(partitions, content_length):
+            return partitions
+    return []
+
+
 def partition_type_name(type_id: int) -> str:
     if type_id == PARTITION_TYPE_APP:
         return "app"
@@ -652,6 +694,7 @@ def build_install_from_partition_table(
         "analysis": {
             "method": "partition_table",
             "confidence": "exact",
+            "partition_table_offset": int(partitions[0]["table_offset"]),
             "warnings": warnings,
         },
     }
@@ -860,9 +903,9 @@ def analyze_remote_firmware(version: Dict[str, Any], item: Dict[str, Any], sessi
         if esp_from_image:
             item["esp"] = esp_from_image
 
-    # Step 1: download the first 0x9000 bytes for header + partition table analysis.
+    # Read enough to scan sector-aligned partition-table offsets through 0x10000.
     try:
-        header_chunk = reader.read_header_chunk(0x9000)
+        header_chunk = reader.read_header_chunk(PARTITION_TABLE_SCAN_SIZE)
     except Exception as exc:
         version["invalid"] = True
         version["analysis_error"] = f"Failed to read firmware header: {type(exc).__name__}: {exc}"
@@ -888,8 +931,7 @@ def analyze_remote_firmware(version: Dict[str, Any], item: Dict[str, Any], sessi
     if "esp" not in item:
         item["esp"] = detect_esp_by_strings(header_chunk)
 
-    table_data = header_chunk[0x8000:0x9000] if len(header_chunk) >= 0x9000 else b""
-    partitions = parse_partition_table(table_data, 0x8000)
+    partitions = find_partition_table(header_chunk, reader.content_length)
     # Discard garbage: if app partition offset >= file size, there's no real table here.
     if partitions and reader.content_length:
         app_parts = [p for p in partitions if p["type_id"] == PARTITION_TYPE_APP]
@@ -984,7 +1026,7 @@ def analyze_remote_firmware(version: Dict[str, Any], item: Dict[str, Any], sessi
                 data_size=data_size,
             )
         else:
-            # No partition table — app-only or merged binary without table at 0x8000.
+            # No valid partition table found in the searched offsets.
             if header_chunk[:1] == bytes([ESP_IMAGE_MAGIC]):
                 source_offset = 0
                 version["nb"] = True
@@ -1000,7 +1042,10 @@ def analyze_remote_firmware(version: Dict[str, Any], item: Dict[str, Any], sessi
             version["install"] = build_install_from_legacy(
                 version,
                 item,
-                warnings=["No partition table found; manifest generated from file size and detected app offset."],
+                warnings=[
+                    "No valid partition table found in searched offsets; "
+                    "manifest generated from file size and detected app offset."
+                ],
             )
             if version["install"]:
                 version["install"]["app"]["image_size"] = image_size

@@ -22,6 +22,7 @@ import requests
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from script.firmware_manifest import (  # noqa: E402
+    LEGACY_VERSION_FIELDS,
     analyze_remote_firmware_batch, copy_preserved_version_fields,
     ensure_install_manifest,
 )
@@ -338,10 +339,16 @@ def build_catalog(firmwares):
             if not devices:
                 unresolved.append({"firmwareId": fid, "versionId": version["versionId"], "reason": "no_supported_device"})
             for slug in sorted({device_category(d) for d in devices} - {""}):
-                grouped.setdefault(slug, []).append({
+                entry = {
                     "version": version["versionName"], "version_id": str(version["versionId"]),
                     "published_at": (version.get("publishTime") or "")[:10], "file": binary["url"],
-                })
+                }
+                for field in LEGACY_VERSION_FIELDS:
+                    if field in version:
+                        entry[field] = deepcopy(version[field])
+                if entry.get("install"):
+                    entry["install"]["target"] = slug
+                grouped.setdefault(slug, []).append(entry)
         for slug, versions in grouped.items():
             items.append({"_id": fid if len(grouped) == 1 else f"{fid}:{slug}", "fid": fid,
                           "name": firmware["firmwareName"].strip(),
@@ -383,6 +390,25 @@ def preserve_metadata(items, old_items):
                 if item[field] == old_item.get(field) and old_item.get(field + "_en"):
                     item[field + "_en"] = old_item[field + "_en"]
                     item[field + "_src"] = old_item.get(field + "_src", old_item[field])
+
+
+def propagate_analysis_to_raw(raw, items):
+    analysis_by_file = {}
+    for item in items:
+        for version in item.get("versions", []):
+            if version.get("install"):
+                analysis_by_file.setdefault(file_key(version["file"]), version)
+
+    for firmware in raw.get("firmwares", []):
+        for version in firmware.get("versions", []):
+            url = (version.get("binary") or {}).get("url")
+            if not url:
+                continue
+            analyzed = analysis_by_file.get(file_key(url))
+            if analyzed:
+                for field in LEGACY_VERSION_FIELDS:
+                    if field in analyzed:
+                        version[field] = deepcopy(analyzed[field])
 
 
 def main():
@@ -427,6 +453,7 @@ def main():
         for item, version in tasks:
             if "s" in version or version.get("invalid"):
                 ensure_install_manifest(version, item)
+    propagate_analysis_to_raw(raw, items)
     # Only commit when binaries were actually processed; metadata-only drift
     # (download counts, ranking/developer reordering) is saved locally but
     # does not trigger a commit by itself.

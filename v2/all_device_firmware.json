@@ -21740,8 +21740,8 @@
         "published_at": "2026-12-21",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2091879796581998594/2134303226940002305/2134312097674858497/bin/2134312097674858498.bin",
         "Fs": 2261232,
-        "as": 2195696,
-        "ao": 65536,
+        "as": 2130160,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -21750,9 +21750,9 @@
           "format": "merged",
           "target": "core-p4x",
           "app": {
-            "source_offset": 65536,
-            "image_size": 2195696,
-            "partition_size": 2195696,
+            "source_offset": 131072,
+            "image_size": 2130160,
+            "partition_size": 12582912,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -21762,20 +21762,31 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 2195696,
-              "source_offset": 65536,
-              "copy_size": 2195696,
+              "size": 12582912,
+              "source_offset": 131072,
+              "copy_size": 2130160,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "storage",
+              "role": "spiffs",
+              "size": 3145728,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
               "required": true
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-21T09:24:00Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:13Z",
             "etag": "\"26AFC2C51B1C48EFAA811D956594DA83\"",
             "last_modified": "Sat, 19 Dec 2026 15:37:12 GMT"
           }
@@ -21787,8 +21798,8 @@
         "published_at": "2026-12-21",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2091879796581998594/2134303226940002305/2134315109109633025/bin/2134315109109633026.bin",
         "Fs": 2262016,
-        "as": 2196480,
-        "ao": 65536,
+        "as": 2130944,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -21797,9 +21808,9 @@
           "format": "merged",
           "target": "core-p4x",
           "app": {
-            "source_offset": 65536,
-            "image_size": 2196480,
-            "partition_size": 2196480,
+            "source_offset": 131072,
+            "image_size": 2130944,
+            "partition_size": 12582912,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -21809,20 +21820,31 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 2196480,
-              "source_offset": 65536,
-              "copy_size": 2196480,
+              "size": 12582912,
+              "source_offset": 131072,
+              "copy_size": 2130944,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "storage",
+              "role": "spiffs",
+              "size": 3145728,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
               "required": true
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-21T09:24:00Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:13Z",
             "etag": "\"2E6BD055AB3236C02FFD8385F274EAC7\"",
             "last_modified": "Sat, 19 Dec 2026 15:49:10 GMT"
           }
@@ -21834,8 +21856,8 @@
         "published_at": "2026-12-21",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2091879796581998594/2134303226940002305/2134303226944196610/bin/2134303226944196611.bin",
         "Fs": 2260656,
-        "as": 2195120,
-        "ao": 65536,
+        "as": 2129584,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -21844,9 +21866,9 @@
           "format": "merged",
           "target": "core-p4x",
           "app": {
-            "source_offset": 65536,
-            "image_size": 2195120,
-            "partition_size": 2195120,
+            "source_offset": 131072,
+            "image_size": 2129584,
+            "partition_size": 12582912,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -21856,20 +21878,31 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 2195120,
-              "source_offset": 65536,
-              "copy_size": 2195120,
+              "size": 12582912,
+              "source_offset": 131072,
+              "copy_size": 2129584,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "storage",
+              "role": "spiffs",
+              "size": 3145728,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
               "required": true
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-21T09:24:00Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:13Z",
             "etag": "\"458517F77070E88AC110114499E71D4E\"",
             "last_modified": "Sat, 19 Dec 2026 15:01:57 GMT"
           }
@@ -21902,8 +21935,8 @@
         "published_at": "2026-12-21",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2091879796581998594/2134303226940002305/2134312097674858497/bin/2134312097674858498.bin",
         "Fs": 2261232,
-        "as": 2195696,
-        "ao": 65536,
+        "as": 2130160,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -21912,9 +21945,9 @@
           "format": "merged",
           "target": "stackchan",
           "app": {
-            "source_offset": 65536,
-            "image_size": 2195696,
-            "partition_size": 2195696,
+            "source_offset": 131072,
+            "image_size": 2130160,
+            "partition_size": 12582912,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -21924,20 +21957,31 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 2195696,
-              "source_offset": 65536,
-              "copy_size": 2195696,
+              "size": 12582912,
+              "source_offset": 131072,
+              "copy_size": 2130160,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "storage",
+              "role": "spiffs",
+              "size": 3145728,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
               "required": true
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-21T09:24:00Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:13Z",
             "etag": "\"26AFC2C51B1C48EFAA811D956594DA83\"",
             "last_modified": "Sat, 19 Dec 2026 15:37:12 GMT"
           }
@@ -21949,8 +21993,8 @@
         "published_at": "2026-12-21",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2091879796581998594/2134303226940002305/2134315109109633025/bin/2134315109109633026.bin",
         "Fs": 2262016,
-        "as": 2196480,
-        "ao": 65536,
+        "as": 2130944,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -21959,9 +22003,9 @@
           "format": "merged",
           "target": "stackchan",
           "app": {
-            "source_offset": 65536,
-            "image_size": 2196480,
-            "partition_size": 2196480,
+            "source_offset": 131072,
+            "image_size": 2130944,
+            "partition_size": 12582912,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -21971,20 +22015,31 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 2196480,
-              "source_offset": 65536,
-              "copy_size": 2196480,
+              "size": 12582912,
+              "source_offset": 131072,
+              "copy_size": 2130944,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "storage",
+              "role": "spiffs",
+              "size": 3145728,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
               "required": true
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-21T09:24:00Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:13Z",
             "etag": "\"2E6BD055AB3236C02FFD8385F274EAC7\"",
             "last_modified": "Sat, 19 Dec 2026 15:49:10 GMT"
           }
@@ -21996,8 +22051,8 @@
         "published_at": "2026-12-21",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2091879796581998594/2134303226940002305/2134303226944196610/bin/2134303226944196611.bin",
         "Fs": 2260656,
-        "as": 2195120,
-        "ao": 65536,
+        "as": 2129584,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -22006,9 +22061,9 @@
           "format": "merged",
           "target": "stackchan",
           "app": {
-            "source_offset": 65536,
-            "image_size": 2195120,
-            "partition_size": 2195120,
+            "source_offset": 131072,
+            "image_size": 2129584,
+            "partition_size": 12582912,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -22018,20 +22073,31 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 2195120,
-              "source_offset": 65536,
-              "copy_size": 2195120,
+              "size": 12582912,
+              "source_offset": 131072,
+              "copy_size": 2129584,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "storage",
+              "role": "spiffs",
+              "size": 3145728,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
               "required": true
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-21T09:24:00Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:13Z",
             "etag": "\"458517F77070E88AC110114499E71D4E\"",
             "last_modified": "Sat, 19 Dec 2026 15:01:57 GMT"
           }
@@ -66045,8 +66111,8 @@
         "published_at": "2026-12-04",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2125797281419276290/2128748467730558977/2128748467734753282/bin/2128748467734753283.bin",
         "Fs": 14258512,
-        "as": 14192976,
-        "ao": 65536,
+        "as": 14127440,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -66055,9 +66121,9 @@
           "format": "merged",
           "target": "core-p4x",
           "app": {
-            "source_offset": 65536,
-            "image_size": 14192976,
-            "partition_size": 14192976,
+            "source_offset": 131072,
+            "image_size": 14127440,
+            "partition_size": 15728640,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -66067,20 +66133,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 14192976,
-              "source_offset": 65536,
-              "copy_size": 14192976,
-              "required": true
+              "size": 15728640,
+              "source_offset": 131072,
+              "copy_size": 14127440,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:36:11Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:13Z",
             "etag": "\"6F7D5F484B88689CE421A9235E34402D\"",
             "last_modified": "Fri, 04 Dec 2026 07:09:19 GMT"
           }
@@ -66092,8 +66158,8 @@
         "published_at": "2026-12-04",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2125797281419276290/2128748467730558977/2128750976377335810/bin/2128750976377335811.bin",
         "Fs": 14258512,
-        "as": 14192976,
-        "ao": 65536,
+        "as": 14127440,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -66102,9 +66168,9 @@
           "format": "merged",
           "target": "core-p4x",
           "app": {
-            "source_offset": 65536,
-            "image_size": 14192976,
-            "partition_size": 14192976,
+            "source_offset": 131072,
+            "image_size": 14127440,
+            "partition_size": 15728640,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -66114,20 +66180,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 14192976,
-              "source_offset": 65536,
-              "copy_size": 14192976,
-              "required": true
+              "size": 15728640,
+              "source_offset": 131072,
+              "copy_size": 14127440,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:36:11Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:13Z",
             "etag": "\"EECA1B0F7098D4740E423225655C752D\"",
             "last_modified": "Fri, 04 Dec 2026 07:19:18 GMT"
           }
@@ -66156,9 +66222,9 @@
         "published_at": "2026-12-04",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/1/2128680134423392258/2128680134427586561/bin/2128680134427586562.bin",
         "Fs": 15859712,
-        "as": 15794176,
-        "ao": 65536,
-        "s": 0,
+        "as": 8839264,
+        "ao": 131072,
+        "s": 1,
         "f": 0,
         "f2": 0,
         "install": {
@@ -66166,9 +66232,9 @@
           "format": "merged",
           "target": "core-p4x",
           "app": {
-            "source_offset": 65536,
-            "image_size": 15794176,
-            "partition_size": 15794176,
+            "source_offset": 131072,
+            "image_size": 8839264,
+            "partition_size": 12582912,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -66178,24 +66244,37 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 15794176,
-              "source_offset": 65536,
-              "copy_size": 15794176,
+              "size": 12582912,
+              "source_offset": 131072,
+              "copy_size": 8839264,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "storage",
+              "role": "spiffs",
+              "size": 3145728,
+              "source": "firmware",
+              "source_offset": 12713984,
+              "copy_size": 3145728,
               "required": true
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:36:11Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 15929344,
+            "analyzed_at": "2026-12-28T16:49:20Z",
             "etag": "\"0974D25B70931B7793BE0BE3CF4D519F\"",
             "last_modified": "Fri, 04 Dec 2026 02:37:48 GMT"
           }
-        }
+        },
+        "ss": 3145728,
+        "so": 12713984
       }
     ],
     "esp": "p4"
@@ -167090,8 +167169,8 @@
         "published_at": "2026-12-14",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2091879796581998594/2132096613844643841/2132096613853032449/bin/2132096613853032450.bin",
         "Fs": 4194304,
-        "as": 4128768,
-        "ao": 65536,
+        "as": 1959376,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -167100,9 +167179,9 @@
           "format": "merged",
           "target": "core-p4x",
           "app": {
-            "source_offset": 65536,
-            "image_size": 4128768,
-            "partition_size": 4128768,
+            "source_offset": 131072,
+            "image_size": 1959376,
+            "partition_size": 4063232,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -167112,20 +167191,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 4128768,
-              "source_offset": 65536,
-              "copy_size": 4128768,
-              "required": true
+              "size": 4063232,
+              "source_offset": 131072,
+              "copy_size": 1959376,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:37:56Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 65536,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 4263936,
+            "analyzed_at": "2026-12-28T16:49:25Z",
             "etag": "\"93D7AE28A97DA73727E9AEB6909DFFFA\"",
             "last_modified": "Sun, 13 Dec 2026 12:53:40 GMT"
           }
@@ -181133,8 +181212,8 @@
         "published_at": "2026-12-21",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/6712/2134314451686035457/2134314451686035458/bin/2134314451686035459.bin",
         "Fs": 2687360,
-        "as": 2621824,
-        "ao": 65536,
+        "as": 2490752,
+        "ao": 196608,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -181143,9 +181222,9 @@
           "format": "merged",
           "target": "core-p4x",
           "app": {
-            "source_offset": 65536,
-            "image_size": 2621824,
-            "partition_size": 2621824,
+            "source_offset": 196608,
+            "image_size": 2490752,
+            "partition_size": 4194304,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -181155,20 +181234,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 2621824,
-              "source_offset": 65536,
-              "copy_size": 2621824,
-              "required": true
+              "size": 4194304,
+              "source_offset": 196608,
+              "copy_size": 2490752,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-21T09:24:00Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:25Z",
             "etag": "\"A891781B23664A9EF67B07DBFB43812E\"",
             "last_modified": "Sat, 19 Dec 2026 15:46:33 GMT"
           }
@@ -181199,8 +181278,8 @@
         "published_at": "2026-12-21",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/6712/2134318890878668802/2134318890882863105/bin/2134318890882863106.bin",
         "Fs": 6666064,
-        "as": 6600528,
-        "ao": 65536,
+        "as": 6469456,
+        "ao": 196608,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -181209,9 +181288,9 @@
           "format": "merged",
           "target": "tab5",
           "app": {
-            "source_offset": 65536,
-            "image_size": 6600528,
-            "partition_size": 6600528,
+            "source_offset": 196608,
+            "image_size": 6469456,
+            "partition_size": 10485760,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -181221,20 +181300,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 6600528,
-              "source_offset": 65536,
-              "copy_size": 6600528,
-              "required": true
+              "size": 10485760,
+              "source_offset": 196608,
+              "copy_size": 6469456,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-21T08:38:57Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:25Z",
             "etag": "\"39F7184B54EC521B25AECABBFBBE6CA9\"",
             "last_modified": "Sat, 19 Dec 2026 16:04:12 GMT"
           }
@@ -217367,8 +217446,8 @@
         "published_at": "2026-11-16",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/285674/1897200000000000989/2121699762698665985/bin/2121699762698665986.bin",
         "Fs": 7247232,
-        "as": 7181696,
-        "ao": 65536,
+        "as": 3724320,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -217377,9 +217456,9 @@
           "format": "merged",
           "target": "tab5",
           "app": {
-            "source_offset": 65536,
-            "image_size": 7181696,
-            "partition_size": 7181696,
+            "source_offset": 131072,
+            "image_size": 3724320,
+            "partition_size": 4194304,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -217389,20 +217468,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 7181696,
-              "source_offset": 65536,
-              "copy_size": 7181696,
-              "required": true
+              "size": 4194304,
+              "source_offset": 131072,
+              "copy_size": 3724320,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:38:48Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 65536,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 7316864,
+            "analyzed_at": "2026-12-28T16:49:33Z",
             "etag": "\"2AD785852F81588CA7303D8713057DB4\"",
             "last_modified": "Sat, 14 Nov 2026 20:20:17 GMT"
           }
@@ -218254,8 +218333,8 @@
         "published_at": "2026-09-28",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/285674/1897200000000002274/2103787751874490370/bin/2103787751874490371.bin",
         "Fs": 16777216,
-        "as": 16711680,
-        "ao": 65536,
+        "as": 4063344,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -218264,9 +218343,9 @@
           "format": "merged",
           "target": "tab5",
           "app": {
-            "source_offset": 65536,
-            "image_size": 16711680,
-            "partition_size": 16711680,
+            "source_offset": 131072,
+            "image_size": 4063344,
+            "partition_size": 6291456,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -218276,20 +218355,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 16711680,
-              "source_offset": 65536,
-              "copy_size": 16711680,
-              "required": true
+              "size": 6291456,
+              "source_offset": 131072,
+              "copy_size": 4063344,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:38:49Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 65536,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 16846848,
+            "analyzed_at": "2026-12-28T16:49:41Z",
             "etag": "\"AC641678D9D643232B940D2E0156BE47\"",
             "last_modified": "Sat, 26 Sep 2026 10:04:21 GMT"
           }
@@ -218301,8 +218380,8 @@
         "published_at": "2026-10-10",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/285674/1897200000000002274/2108537405833506818/bin/2108537405833506819.bin",
         "Fs": 4847904,
-        "as": 4782368,
-        "ao": 65536,
+        "as": 4716832,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -218311,9 +218390,9 @@
           "format": "merged",
           "target": "tab5",
           "app": {
-            "source_offset": 65536,
-            "image_size": 4782368,
-            "partition_size": 4782368,
+            "source_offset": 131072,
+            "image_size": 4716832,
+            "partition_size": 6291456,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -218323,20 +218402,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 4782368,
-              "source_offset": 65536,
-              "copy_size": 4782368,
-              "required": true
+              "size": 6291456,
+              "source_offset": 131072,
+              "copy_size": 4716832,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:38:49Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 65536,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:41Z",
             "etag": "\"94FADF188F7C6734AD2B49EE7BA9CA83\"",
             "last_modified": "Fri, 09 Oct 2026 12:37:47 GMT"
           }
@@ -218348,8 +218427,8 @@
         "published_at": "2026-10-26",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/285674/1897200000000002274/2114078835274489857/bin/2114078835274489858.bin",
         "Fs": 8698731,
-        "as": 8633195,
-        "ao": 65536,
+        "as": 2495360,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -218358,9 +218437,9 @@
           "format": "merged",
           "target": "tab5",
           "app": {
-            "source_offset": 65536,
-            "image_size": 8633195,
-            "partition_size": 8633195,
+            "source_offset": 131072,
+            "image_size": 2495360,
+            "partition_size": 6291456,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -218370,20 +218449,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 8633195,
-              "source_offset": 65536,
-              "copy_size": 8633195,
-              "required": true
+              "size": 6291456,
+              "source_offset": 131072,
+              "copy_size": 2495360,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:38:49Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 65536,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 8768363,
+            "analyzed_at": "2026-12-28T16:49:55Z",
             "etag": "\"FE01CC489A24B2F2D9FD8768EAA80C10\"",
             "last_modified": "Sat, 24 Oct 2026 19:37:27 GMT"
           }
@@ -219480,8 +219559,8 @@
         "published_at": "2026-10-19",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/285674/1897200000000000494/2111478467318337538/bin/2111478467318337539.bin",
         "Fs": 1439216,
-        "as": 1373680,
-        "ao": 65536,
+        "as": 1308144,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -219490,9 +219569,9 @@
           "format": "merged",
           "target": "tab5",
           "app": {
-            "source_offset": 65536,
-            "image_size": 1373680,
-            "partition_size": 1373680,
+            "source_offset": 131072,
+            "image_size": 1308144,
+            "partition_size": 4194304,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -219502,20 +219581,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 1373680,
-              "source_offset": 65536,
-              "copy_size": 1373680,
-              "required": true
+              "size": 4194304,
+              "source_offset": 131072,
+              "copy_size": 1308144,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:38:50Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 65536,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:55Z",
             "etag": "\"D2969EDC206C69804EFA7655EEB81A5D\"",
             "last_modified": "Sat, 17 Oct 2026 15:24:31 GMT"
           }
@@ -225956,8 +226035,8 @@
         "published_at": "2020-09-17",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/firmware/12o7guxapqrl7edfqjo70braix2fdfws.bin",
         "Fs": 1126768,
-        "as": 1061232,
-        "ao": 65536,
+        "as": 995696,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -225966,9 +226045,9 @@
           "format": "merged",
           "target": "timercam",
           "app": {
-            "source_offset": 65536,
-            "image_size": 1061232,
-            "partition_size": 1061232,
+            "source_offset": 131072,
+            "image_size": 995696,
+            "partition_size": 1048576,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -225978,20 +226057,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 1061232,
-              "source_offset": 65536,
-              "copy_size": 1061232,
-              "required": true
+              "size": 1048576,
+              "source_offset": 131072,
+              "copy_size": 995696,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:38:59Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 65536,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:55Z",
             "etag": "\"57A5C3F894F47F2FF3FA7A0C3EE1AC18\"",
             "last_modified": "Mon, 18 Apr 2022 10:19:27 GMT"
           }
@@ -226003,8 +226082,8 @@
         "published_at": "2022-05-16",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/firmware/4c914642f42d1e310cab58ae05509139.bin",
         "Fs": 1083312,
-        "as": 1017776,
-        "ao": 65536,
+        "as": 952240,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -226013,9 +226092,9 @@
           "format": "merged",
           "target": "timercam",
           "app": {
-            "source_offset": 65536,
-            "image_size": 1017776,
-            "partition_size": 1017776,
+            "source_offset": 131072,
+            "image_size": 952240,
+            "partition_size": 1048576,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -226025,20 +226104,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 1017776,
-              "source_offset": 65536,
-              "copy_size": 1017776,
-              "required": true
+              "size": 1048576,
+              "source_offset": 131072,
+              "copy_size": 952240,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:38:59Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 65536,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:55Z",
             "etag": "\"4C0ED98058DCB9AC4C7BAB2B06B02D59\"",
             "last_modified": "Mon, 16 May 2022 10:27:53 GMT"
           }
@@ -226124,8 +226203,8 @@
         "published_at": "2021-03-16",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/firmware/unl2m5ciaj627dlng12dvnfvdyucsupe.bin",
         "Fs": 1153696,
-        "as": 1088160,
-        "ao": 65536,
+        "as": 1022624,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -226134,9 +226213,9 @@
           "format": "merged",
           "target": "timercam",
           "app": {
-            "source_offset": 65536,
-            "image_size": 1088160,
-            "partition_size": 1088160,
+            "source_offset": 131072,
+            "image_size": 1022624,
+            "partition_size": 1048576,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -226146,20 +226225,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 1088160,
-              "source_offset": 65536,
-              "copy_size": 1088160,
-              "required": true
+              "size": 1048576,
+              "source_offset": 131072,
+              "copy_size": 1022624,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:38:59Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 65536,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:55Z",
             "etag": "\"49C0AED65062C9AFDE9AC4ADC62A37D7\"",
             "last_modified": "Mon, 18 Apr 2022 10:19:42 GMT"
           }
@@ -226171,8 +226250,8 @@
         "published_at": "2022-05-16",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/firmware/573dff0e31b41ff8999c10c6399b1661.bin",
         "Fs": 1109360,
-        "as": 1043824,
-        "ao": 65536,
+        "as": 978288,
+        "ao": 131072,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -226181,9 +226260,9 @@
           "format": "merged",
           "target": "timercam",
           "app": {
-            "source_offset": 65536,
-            "image_size": 1043824,
-            "partition_size": 1043824,
+            "source_offset": 131072,
+            "image_size": 978288,
+            "partition_size": 1048576,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -226193,20 +226272,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 1043824,
-              "source_offset": 65536,
-              "copy_size": 1043824,
-              "required": true
+              "size": 1048576,
+              "source_offset": 131072,
+              "copy_size": 978288,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:38:59Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 65536,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:55Z",
             "etag": "\"31308F0DE27EA62F1BC8A24283D45134\"",
             "last_modified": "Mon, 16 May 2022 10:47:14 GMT"
           }
@@ -471035,7 +471114,7 @@
           "app": {
             "source_offset": 65536,
             "image_size": 428160,
-            "partition_size": 428160,
+            "partition_size": 3145728,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -471045,20 +471124,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 428160,
+              "size": 3145728,
               "source_offset": 65536,
               "copy_size": 428160,
-              "required": true
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:44:58Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:55Z",
             "etag": "\"DA65DFE1FAA74968B5F7DFFB47DA4E75\"",
             "last_modified": "Sun, 13 Dec 2026 07:25:06 GMT"
           }
@@ -471082,7 +471161,7 @@
           "app": {
             "source_offset": 65536,
             "image_size": 426256,
-            "partition_size": 426256,
+            "partition_size": 3145728,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -471092,20 +471171,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 426256,
+              "size": 3145728,
               "source_offset": 65536,
               "copy_size": 426256,
-              "required": true
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:44:58Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:49:55Z",
             "etag": "\"0B719CFB8EA79E1D71F77A0D24FA1D6C\"",
             "last_modified": "Sat, 12 Dec 2026 12:44:11 GMT"
           }
@@ -472216,7 +472295,7 @@
         "published_at": "2026-12-21",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2091879796581998594/2134937002703491073/2134937002703491074/bin/2134937002703491075.bin",
         "Fs": 16411299,
-        "as": 16345763,
+        "as": 1941296,
         "ao": 65536,
         "s": 0,
         "f": 0,
@@ -472227,8 +472306,8 @@
           "target": "core-p4x",
           "app": {
             "source_offset": 65536,
-            "image_size": 16345763,
-            "partition_size": 16345763,
+            "image_size": 1941296,
+            "partition_size": 2097152,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -472238,20 +472317,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 16345763,
+              "size": 2097152,
               "source_offset": 65536,
-              "copy_size": 16345763,
-              "required": true
+              "copy_size": 1941296,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-21T09:24:01Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 16480931,
+            "analyzed_at": "2026-12-28T16:50:06Z",
             "etag": "\"3A34968D79E6393A90853FC40E7163A7\"",
             "last_modified": "Mon, 21 Dec 2026 09:00:21 GMT"
           }
@@ -472284,7 +472363,7 @@
         "published_at": "2026-12-21",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2091879796581998594/2134937002703491073/2134937002703491074/bin/2134937002703491075.bin",
         "Fs": 16411299,
-        "as": 16345763,
+        "as": 1941296,
         "ao": 65536,
         "s": 0,
         "f": 0,
@@ -472295,8 +472374,8 @@
           "target": "stackchan",
           "app": {
             "source_offset": 65536,
-            "image_size": 16345763,
-            "partition_size": 16345763,
+            "image_size": 1941296,
+            "partition_size": 2097152,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -472306,20 +472385,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 16345763,
+              "size": 2097152,
               "source_offset": 65536,
-              "copy_size": 16345763,
-              "required": true
+              "copy_size": 1941296,
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-21T09:24:01Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 16480931,
+            "analyzed_at": "2026-12-28T16:50:06Z",
             "etag": "\"3A34968D79E6393A90853FC40E7163A7\"",
             "last_modified": "Mon, 21 Dec 2026 09:00:21 GMT"
           }
@@ -473136,7 +473215,7 @@
           "app": {
             "source_offset": 65536,
             "image_size": 375184,
-            "partition_size": 375184,
+            "partition_size": 3145728,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
           },
@@ -473146,20 +473225,20 @@
               "subtype": "ota",
               "label": "auto",
               "role": "firmware",
-              "size": 375184,
+              "size": 3145728,
               "source_offset": 65536,
               "copy_size": 375184,
-              "required": true
+              "required": true,
+              "source": "firmware"
             }
           ],
           "analysis": {
-            "method": "file_size",
-            "confidence": "partial",
-            "warnings": [
-              "No partition table found; manifest generated from file size and detected app offset."
-            ],
-            "bytes_downloaded_for_analysis": 36864,
-            "analyzed_at": "2026-12-17T13:45:01Z",
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 36864,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T16:50:06Z",
             "etag": "\"CC896923C68460D44056148AAA0F0A27\"",
             "last_modified": "Thu, 10 Dec 2026 11:58:44 GMT"
           }
