@@ -20146,7 +20146,7 @@
     ],
     "author": "M5Shark",
     "github": "",
-    "download": 7,
+    "download": 8,
     "versions": [
       {
         "version": "1.0.0",
@@ -28653,11 +28653,11 @@
         "published_at": "2026-12-30",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2135459961801183233/2135802988570775554/2137979367986991105/bin/2137979367986991106.bin",
         "Fs": 1773280,
+        "as": 1707744,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1707744,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -31238,7 +31238,7 @@
     ],
     "author": "ananas8867",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 953,
+    "download": 954,
     "versions": [
       {
         "version": "1.15",
@@ -42857,7 +42857,7 @@
     ],
     "author": "snegodick",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 1651,
+    "download": 1653,
     "versions": [
       {
         "version": "1.17",
@@ -43796,7 +43796,7 @@
     ],
     "author": "ILIODASAS",
     "github": "",
-    "download": 14,
+    "download": 15,
     "versions": [
       {
         "version": "1.17",
@@ -58977,7 +58977,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 19669,
+    "download": 19671,
     "versions": [
       {
         "version": "v0.1",
@@ -63718,7 +63718,7 @@
     ],
     "author": "ssk33",
     "github": "",
-    "download": 7364,
+    "download": 7365,
     "versions": [
       {
         "version": "2.0.0",
@@ -68910,7 +68910,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 1328,
+    "download": 1329,
     "versions": [
       {
         "version": "v0.6",
@@ -70683,7 +70683,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1643,
+    "download": 1644,
     "versions": [
       {
         "version": "1.0.1",
@@ -71050,7 +71050,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1643,
+    "download": 1644,
     "versions": [
       {
         "version": "1.0.1",
@@ -72667,7 +72667,7 @@
     ],
     "author": "p4ws1tr0n",
     "github": "https://github.com/hey-its-brian/tab5-cyberdeck",
-    "download": 261,
+    "download": 262,
     "versions": [
       {
         "version": "1.2",
@@ -81443,7 +81443,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 79155,
+    "download": 79158,
     "versions": [
       {
         "version": "v1.5.2",
@@ -81823,7 +81823,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 79155,
+    "download": 79158,
     "versions": [
       {
         "version": "v1.5.2",
@@ -82912,7 +82912,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "",
-    "download": 215,
+    "download": 216,
     "versions": [
       {
         "version": "v1.5.8",
@@ -88435,7 +88435,7 @@
     ],
     "author": "sekibi",
     "github": "",
-    "download": 1179,
+    "download": 1180,
     "versions": [
       {
         "version": "1.0.0",
@@ -89778,6 +89778,66 @@
             "analyzed_at": "2026-12-28T18:37:57Z",
             "etag": "\"27843DA3630FFC75A0BCFAB9772FEFC4\"",
             "last_modified": "Sun, 20 Dec 2026 15:16:23 GMT"
+          }
+        }
+      },
+      {
+        "version": "1.5",
+        "version_id": "2137988387657388034",
+        "published_at": "2026-12-30",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2134544332382441473/2134544967588810754/2137988387657388034/bin/2137988387657388035.bin",
+        "Fs": 5242880,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 5177344,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "sticks3",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 5177344,
+            "partition_size": 5177344,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 5177344,
+              "source_offset": 65536,
+              "copy_size": 5177344,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "model",
+              "role": "spiffs",
+              "size": 3145728,
+              "source": "firmware",
+              "source_offset": 5242880,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [
+              "Data partition 'model' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-29T19:24:14Z",
+            "etag": "\"819F5A57F1C392BC5D03B3C6230E2594\"",
+            "last_modified": "Tue, 29 Dec 2026 19:05:28 GMT"
           }
         }
       }
@@ -123065,7 +123125,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 110071,
+    "download": 110072,
     "versions": [
       {
         "version": "2.4.10",
@@ -123589,7 +123649,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 110071,
+    "download": 110072,
     "versions": [
       {
         "version": "2.4.10",
@@ -127503,7 +127563,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/Launcher/",
-    "download": 3602,
+    "download": 3603,
     "versions": [
       {
         "version": "2.6.10",
@@ -143708,7 +143768,7 @@
     ],
     "author": "FoxusGaming",
     "github": "https://github.com/bmorcelli/ESP32Marauder",
-    "download": 174,
+    "download": 175,
     "versions": [
       {
         "version": "1.2.1",
@@ -147441,7 +147501,7 @@
     ],
     "author": "jsaludes",
     "github": "https://github.com/jsaludes/mccc",
-    "download": 288,
+    "download": 289,
     "versions": [
       {
         "version": "v1.2-English",
@@ -147614,7 +147674,7 @@
     ],
     "author": "jsaludes",
     "github": "https://github.com/jsaludes/mccc",
-    "download": 288,
+    "download": 289,
     "versions": [
       {
         "version": "v1.2-English",
@@ -148355,7 +148415,7 @@
     ],
     "author": "MultiMote",
     "github": "https://github.com/MultiMote/meshcore-cardputer-adv",
-    "download": 480,
+    "download": 481,
     "versions": [
       {
         "version": "1.16.0-2026.7.0",
@@ -152998,7 +153058,7 @@
     ],
     "author": "\u7ea2\u6ce5\u5c0f\u706b\u7089",
     "github": "",
-    "download": 30,
+    "download": 31,
     "versions": [
       {
         "version": "V1",
@@ -157783,7 +157843,7 @@
     ],
     "author": "XPY-US",
     "github": "https://github.com/XPY-US/Commercial-FirmEsp32/releases/tag/FIRMWARE",
-    "download": 1512,
+    "download": 1513,
     "versions": [
       {
         "version": "v3.2.1",
@@ -164976,7 +165036,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 1136,
+    "download": 1137,
     "versions": [
       {
         "version": "v0.7.3",
@@ -165284,7 +165344,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 1136,
+    "download": 1137,
     "versions": [
       {
         "version": "v0.7.3",
@@ -165828,7 +165888,7 @@
     "fid": "2135441530846613505",
     "name": "O-NAV PocketPilot Offline Satnav",
     "description": "O-NAVIGATION \u2014 PocketPilot turns an M5Stack Cardputer ADV into a complete offline GPS navigator. No phone, no mobile data, no cloud.\n \n- Offline street maps with zoom Z2\u2013Z19 on the SD card\n- Offline place search, Near me, Home, Work, saved places, and recents\n- Walking, cycling, and driving modes\n- Spoken turn-by-turn prompts and hands-free pocket use\n- Auto-sleep, dim wake before a manoeuvre, and pocket double-tap to repeat the prompt\n- Companion O-NAV-Sync app downloads map tiles, places, and roads over WiFi to the same SD card\n \n**Hardware:** M5Stack Cardputer ADV with the Cap LoRa-1262 GNSS cap, a FAT32 microSD card, and a 2.4 GHz WiFi network for the Sync download step.\n \n**Extra files:** This download is the main O-NAV app only. Download `O-NAV-Sync.bin` and `voice.pak` from the [release page](https://github.com/1Captain101/pocketpilot/releases/tag/v1.0.0).\n \n**First start:**\n1. Copy `voice.pak` to `/map/voice.pak` on the SD card.\n2. Install and run O-NAV-Sync. Download map tiles, places, and roads for your area.\n3. Install and run O-NAV. Go outside, wait for a GPS fix, and pick a place.\n \nMap data is not included. O-NAV-Sync downloads only the area you choose. O-NAV does not need WiFi after that. Open source under the MIT licence.",
-    "cover": "https://m5burner-cdn.m5stack.com/community/2135435338439102465/2135441530846613505/2135441530850807809/cover/2135441530850807811.png",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2135435338439102465/2135441530846613505/2136639901615689730/cover/2136639901615689732.png",
     "category": "cardputer-adv",
     "tags": [
       "Navigation & Tracking"
@@ -165978,64 +166038,6 @@
             "analyzed_at": "2026-12-28T18:39:37Z",
             "etag": "\"0483442186CE2363470AC11BDE427778\"",
             "last_modified": "Sat, 26 Dec 2026 01:47:04 GMT"
-          }
-        }
-      },
-      {
-        "version": "v1.1.2",
-        "version_id": "2137975449219403778",
-        "published_at": "2026-12-30",
-        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2135435338439102465/2135441530846613505/2137975449219403778/bin/2137975449219403779.bin",
-        "Fs": 1130752,
-        "as": 1065216,
-        "ao": 65536,
-        "s": 0,
-        "f": 0,
-        "f2": 0,
-        "install": {
-          "schema": 1,
-          "format": "merged",
-          "target": "cardputer-adv",
-          "app": {
-            "source_offset": 65536,
-            "image_size": 1065216,
-            "partition_size": 3342336,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 3342336,
-              "source_offset": 65536,
-              "copy_size": 1065216,
-              "required": true,
-              "source": "firmware"
-            },
-            {
-              "type": "data",
-              "subtype": "spiffs",
-              "label": "spiffs",
-              "role": "spiffs",
-              "size": 1572864,
-              "source": null,
-              "source_offset": null,
-              "copy_size": 0,
-              "required": true
-            }
-          ],
-          "analysis": {
-            "method": "partition_table",
-            "confidence": "exact",
-            "partition_table_offset": 32768,
-            "warnings": [],
-            "bytes_downloaded_for_analysis": 69632,
-            "analyzed_at": "2026-12-29T18:24:01Z",
-            "etag": "\"0073B31F510D37DA8F832413AD4FD308\"",
-            "last_modified": "Tue, 29 Dec 2026 18:14:03 GMT"
           }
         }
       }
@@ -182717,7 +182719,7 @@
     ],
     "author": "jamesisawesome",
     "github": "https://github.com/james986wq/FloatingBottle",
-    "download": 4,
+    "download": 5,
     "versions": [
       {
         "version": "1.0.0",
@@ -185086,7 +185088,7 @@
     ],
     "author": "Coreymillia",
     "github": "https://github.com/Coreymillia/Psychedelic-M5StickC-Plus2",
-    "download": 137,
+    "download": 138,
     "versions": [
       {
         "version": "v1.2",
@@ -203024,7 +203026,7 @@
     ],
     "author": "michael wxh",
     "github": "https://github.com/sipjjeo/cardputer-g850/releases/tag/v0.18",
-    "download": 36,
+    "download": 37,
     "versions": [
       {
         "version": "0.16",
@@ -203211,7 +203213,7 @@
     ],
     "author": "michael wxh",
     "github": "https://github.com/sipjjeo/cardputer-g850/releases/tag/v0.18",
-    "download": 36,
+    "download": 37,
     "versions": [
       {
         "version": "0.16",
@@ -217418,7 +217420,7 @@
     ],
     "author": "\u0414\u0430\u043c\u0438\u0440",
     "github": "https://github.com/ZabuBit/StickS3-Freedoom",
-    "download": 76,
+    "download": 77,
     "versions": [
       {
         "version": "0.2.0",
@@ -230677,7 +230679,7 @@
     ],
     "author": "IAMLIUBO",
     "github": "",
-    "download": 10,
+    "download": 11,
     "versions": [
       {
         "version": "v0.9.0",
@@ -231410,7 +231412,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 1906,
+    "download": 1907,
     "versions": [
       {
         "version": "v1.0",
@@ -257703,7 +257705,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 10720,
+    "download": 10721,
     "versions": [
       {
         "version": "v2.0.3",
@@ -361362,7 +361364,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 8280,
+    "download": 8281,
     "versions": [
       {
         "version": "v2.0.3",
@@ -364499,7 +364501,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 24466,
+    "download": 24467,
     "versions": [
       {
         "version": "Alpha-29",
@@ -374391,7 +374393,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 6840,
+    "download": 6841,
     "versions": [
       {
         "version": "v2.2.9",
@@ -434113,7 +434115,7 @@
     ],
     "author": "kenzohvh",
     "github": "",
-    "download": 283,
+    "download": 284,
     "versions": [
       {
         "version": "V1",
@@ -435633,7 +435635,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 212,
+    "download": 213,
     "versions": [
       {
         "version": "v1.0",
@@ -442874,7 +442876,7 @@
     ],
     "author": "yehchiam",
     "github": "https://github.com/78/xiaozhi-esp32/releases",
-    "download": 186,
+    "download": 187,
     "versions": [
       {
         "version": "2.2.6",
@@ -443028,7 +443030,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/78/xiaozhi-esp32.git",
-    "download": 3699,
+    "download": 3700,
     "versions": [
       {
         "version": "v1.3.0-NiHaoXiaoZhi",
@@ -467649,7 +467651,7 @@
     ],
     "author": "Arthubhub",
     "github": "https://github.com/arthubhub/meshcore-cardputer",
-    "download": 331,
+    "download": 332,
     "versions": [
       {
         "version": "cardputer-v0.8.",
@@ -467784,7 +467786,7 @@
     ],
     "author": "Arthubhub",
     "github": "https://github.com/arthubhub/meshcore-cardputer",
-    "download": 331,
+    "download": 332,
     "versions": [
       {
         "version": "cardputer-v0.8.",
@@ -471504,7 +471506,7 @@
     ],
     "author": "Layer8",
     "github": "https://github.com/Layer812/simhP4",
-    "download": 32,
+    "download": 33,
     "versions": [
       {
         "version": "1.0",
@@ -474985,7 +474987,7 @@
     ],
     "author": "mkattdas",
     "github": "https://github.com/mohith-das/wiview",
-    "download": 92,
+    "download": 93,
     "versions": [
       {
         "version": "0.3.2",
