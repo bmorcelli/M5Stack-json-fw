@@ -12990,7 +12990,7 @@
     ],
     "author": "ddmarkoboss",
     "github": "",
-    "download": 23,
+    "download": 24,
     "versions": [
       {
         "version": "1.0.0",
@@ -13229,7 +13229,7 @@
     ],
     "author": "Teapot174",
     "github": "https://github.com/Teapot174/AirMouseS3",
-    "download": 1511,
+    "download": 1512,
     "versions": [
       {
         "version": "v1.0",
@@ -18837,7 +18837,7 @@
     "esp": "s3"
   },
   {
-    "_id": "1897200000000000307",
+    "_id": "1897200000000000307:cardputer",
     "fid": "1897200000000000307",
     "name": "Audio Wiz - Cardputer & ADV",
     "description": "All-in-one audio toolkit for M5Stack Cardputer / M5Cardputer-ADV \u2014 real-time audio visualizer, metronome, and voice recorder. Powered by the built-in microphone.\n\nFEATURES \n\nVisualizer \u2014 10 modes (BARS, PULSE, LINE, RADAR, WAVES, RAIN, BURST, DRIFT, GRID, GALAXY). Any key cycles forward, Left arrow cycles backward.\n\nMetronome \u2014 BPM 60\u2013320 (Up/Down), time signatures 2/4, 3/4, 4/4, 5/4, 6/8 (Left/Right). Pendulum with downbeat highlighted in red, others in green. Cumulative beat indicators.\n\nRecorder \u2014 SD card: streaming recording, 10 seconds max per file, up to 10 files. Internal memory (RAM): 5 seconds per file, up to 3 files. Navigate with ADV arrow keys (; , . /). Delete recordings. MEM full warning corrected.",
@@ -18914,6 +18914,119 @@
           "schema": 1,
           "format": "app",
           "target": "cardputer",
+          "app": {
+            "source_offset": 0,
+            "image_size": 574768,
+            "partition_size": 574768,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 574768,
+              "source_offset": 0,
+              "copy_size": 574768,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "file_size",
+            "confidence": "partial",
+            "warnings": [
+              "No valid partition table found in searched offsets; manifest generated from file size and detected app offset."
+            ],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T18:36:30Z",
+            "etag": "\"5E91BD2019A6A38453E9CBC844CA9A88\"",
+            "last_modified": "Mon, 28 Dec 2026 12:05:20 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "1897200000000000307:cardputer-adv",
+    "fid": "1897200000000000307",
+    "name": "Audio Wiz - Cardputer & ADV",
+    "description": "All-in-one audio toolkit for M5Stack Cardputer / M5Cardputer-ADV \u2014 real-time audio visualizer, metronome, and voice recorder. Powered by the built-in microphone.\n\nFEATURES \n\nVisualizer \u2014 10 modes (BARS, PULSE, LINE, RADAR, WAVES, RAIN, BURST, DRIFT, GRID, GALAXY). Any key cycles forward, Left arrow cycles backward.\n\nMetronome \u2014 BPM 60\u2013320 (Up/Down), time signatures 2/4, 3/4, 4/4, 5/4, 6/8 (Left/Right). Pendulum with downbeat highlighted in red, others in green. Cumulative beat indicators.\n\nRecorder \u2014 SD card: streaming recording, 10 seconds max per file, up to 10 files. Internal memory (RAM): 5 seconds per file, up to 3 files. Navigate with ADV arrow keys (; , . /). Delete recordings. MEM full warning corrected.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/510867/1897200000000000307/2137520271366197249/cover/2137520271366197251.png",
+    "category": "cardputer-adv",
+    "tags": [
+      "Audio & Media"
+    ],
+    "author": "Dear Red Pixel Studio",
+    "github": "https://github.com/thedeadlypixel/AudioWiz",
+    "download": 214,
+    "versions": [
+      {
+        "version": "V1.0",
+        "version_id": "1897300000000000576",
+        "published_at": "2026-05-14",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/firmware/c42c239ad020271ee38ce3e677c8c27c.bin",
+        "Fs": 572960,
+        "as": 572960,
+        "ao": 0,
+        "s": 0,
+        "nb": true,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "app",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 0,
+            "image_size": 572960,
+            "partition_size": 572960,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 572960,
+              "source_offset": 0,
+              "copy_size": 572960,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "file_size",
+            "confidence": "partial",
+            "warnings": [
+              "No valid partition table found in searched offsets; manifest generated from file size and detected app offset."
+            ],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T18:36:30Z",
+            "etag": "\"6B45F803C66B9226EFFEC082414C21B5\"",
+            "last_modified": "Thu, 14 May 2026 15:41:00 GMT"
+          }
+        }
+      },
+      {
+        "version": "1.1.0",
+        "version_id": "2137520271366197249",
+        "published_at": "2026-12-28",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/510867/1897200000000000307/2137520271366197249/bin/2137520271366197250.bin",
+        "Fs": 574768,
+        "as": 574768,
+        "ao": 0,
+        "s": 0,
+        "nb": true,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "app",
+          "target": "cardputer-adv",
           "app": {
             "source_offset": 0,
             "image_size": 574768,
@@ -29807,7 +29920,7 @@
     ],
     "author": "Apead",
     "github": "https://github.com/BruceDevices",
-    "download": 8227,
+    "download": 8228,
     "versions": [
       {
         "version": "1.15",
@@ -41849,7 +41962,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95553,
+    "download": 95554,
     "versions": [
       {
         "version": "1.16",
@@ -41927,7 +42040,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95553,
+    "download": 95554,
     "versions": [
       {
         "version": "1.16",
@@ -70382,7 +70495,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1635,
+    "download": 1636,
     "versions": [
       {
         "version": "1.0.1",
@@ -70749,7 +70862,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1635,
+    "download": 1636,
     "versions": [
       {
         "version": "1.0.1",
@@ -71906,7 +72019,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 11,
+    "download": 12,
     "versions": [
       {
         "version": "1.4.0",
@@ -107474,7 +107587,7 @@
     ],
     "author": "Tr2eSama",
     "github": "",
-    "download": 42,
+    "download": 43,
     "versions": [
       {
         "version": "0.0.1",
@@ -110627,7 +110740,140 @@
     "description_src": "\ud83c\udf0d LiveEarth Stopwatch \u5b9e\u65f6\u5730\u7403\u76d1\u63a7\u89c6\u754c\nLiveEarth Stopwatch \u662f\u4e00\u6b3e\u4e13\u4e3a M5Stack Stopwatch\uff08ESP32-S3 + 466\u00d7466 AMOLED \u5706\u5c4f\uff09\u91cf\u8eab\u6253\u9020\u7684\u6c89\u6d78\u5f0f\u684c\u9762\u79d1\u6280\u73a9\u5177\u4e0e\u5168\u7403\u5b9e\u51b5\u89c2\u6d4b\u7ec8\u7aef\u3002\n\n\u5b83\u5c06\u79d1\u5e7b\u98ce\u683c\u7684\u5b9e\u65f6 3D \u6570\u5b57\u5b6a\u751f\u5730\u7403\u4e0e\u5168\u7403\u9ad8\u53ef\u7528\u7684\u516c\u5f00\u666f\u89c2\u76d1\u63a7\u6e90\u6df1\u5ea6\u878d\u5408\u2014\u2014\u8f6c\u52a8\u65cb\u94ae\u6216\u8f7b\u89e6\u5c4f\u5e55\uff0c\u5730\u7403\u4eea\u5c06\u5e73\u6ed1\u7f29\u653e\u98de\u884c\u81f3\u76ee\u6807\u57ce\u5e02\uff0c\u77ac\u95f4\u5448\u73b0\u6765\u81ea\u5404\u5927\u6d32\u5730\u6807\u3001\u706b\u5c71\u3001\u963f\u5c14\u5351\u65af\u5c71\u8109\u4e0e\u6e2f\u53e3\u7684\u771f\u5b9e\u6c14\u8c61\u4e0e\u73b0\u573a\u52a8\u6001\u3002\n\n\u6838\u5fc3\u4eae\u70b9\n466\u00d7466 AMOLED \u786c\u4ef6\u7ea7\u89c6\u89c9\u76db\u5bb4\uff1a\u7eaf\u6b63\u5168\u9ed1\u80cc\u666f\u4e0e\u4f4e\u529f\u8017\u6781\u5ba2 UI\uff0c\u652f\u6301 3D \u5730\u7403\u663c\u591c\u5149\u6697\u5206\u754c\u7ebf\u4e0e\u7a7a\u95f4\u7ecf\u7eac\u7f51\u5b9e\u65f6\u6e32\u67d3\u3002\n\u5168\u5c4f 16:9 \u9ad8\u6e05\u73b0\u573a\u6d41\uff1a\u652f\u6301\u5c0f\u7a97\u753b\u4e2d\u753b\u4e0e 406\u00d7228 \u5168\u89c6\u754c\u8d85\u6e05\u76f4\u51fa\uff0c\u642d\u8f7d\u6781\u901f\u786c\u4ef6\u6d41\u5f0f\u89e3\u7801\u4e0e 512KB \u9ad8\u6e05\u5927\u56fe\u652f\u6301\u3002\n\u79bb\u7ebf\u4f18\u5148\u4e0e\u65e0\u611f OTA\uff1a\u5185\u7f6e\u79bb\u7ebf\u673a\u4f4d\u6570\u636e\u5e93\u4e0e LittleFS \u6301\u4e45\u5316\u5b58\u50a8\uff0c\u7ed3\u5408 GitHub Actions \u81ea\u52a8\u5316\u63a2\u9488\uff0c\u6bcf\u5929\u9759\u9ed8\u66f4\u65b0\u5168\u7403\u673a\u4f4d\u5065\u5eb7\u5ea6\u3002\n\u6781\u5ba2\u4ea4\u4e92\u7cfb\u7edf\uff1a\u914d\u5907\u6ed1\u52a8\u6536\u7eb3\u62bd\u5c49\u3001LIVE \u5728\u7ebf\u667a\u80fd\u8fc7\u6ee4\u80f6\u56ca\u3001\u4ee5\u53ca\u5168\u5c4f\u5012\u68af\u5f62\u89e6\u63a7\u8f6f\u952e\u76d8\uff08\u652f\u6301 Wi-Fi \u5bc6\u7801\u52a8\u6001\u914d\u7f6e\u4e0e NVS \u6389\u7535\u4fdd\u5b58\uff09\u3002\n\u2696\ufe0f \u6570\u636e\u6765\u6e90\u4e0e\u5408\u6cd5\u5408\u89c4\u58f0\u660e\n\u5408\u89c4\u6027\u627f\u8bfa\uff1a\u672c\u5de5\u7a0b\u6240\u6536\u5f55\u5e76\u5448\u73b0\u7684\u6240\u6709\u5b9e\u65f6\u753b\u9762\uff0c100% \u6765\u6e90\u4e8e\u5404\u56fd\u653f\u5e9c\u673a\u6784\u3001\u5b98\u65b9\u6c14\u8c61\u90e8\u95e8\u3001\u56fd\u5bb6\u516c\u56ed\u53ca\u79d1\u7814\u89c2\u6d4b\u7ad9\u516c\u5f00\u53d1\u5e03\u7684\u516c\u76ca\u6027\u5f00\u653e\u6570\u636e\u6e90\uff08\u5305\u62ec\u4f46\u4e0d\u9650\u4e8e\uff1a\u4e2d\u56fd\u9999\u6e2f\u5929\u6587\u53f0 HKO\u3001\u65e5\u672c\u56fd\u571f\u4ea4\u901a\u7701 MLIT\u3001\u6b27\u6d32\u963f\u5c14\u5351\u65af\u5168\u666f\u89c2\u6d4b\u7f51 Foto-Webcam\u3001\u7f8e\u56fd\u56fd\u5bb6\u516c\u56ed\u7ba1\u7406\u5c40 NPS\u3001\u7f8e\u56fd\u5730\u8d28\u8c03\u67e5\u5c40 USGS \u706b\u5c71\u89c2\u6d4b\u6240\u7b49\uff09\u3002\n\n\u672c\u9879\u76ee\u4e0d\u6536\u5f55\u4efb\u4f55\u79c1\u4eba\u76d1\u63a7\u3001\u5b89\u9632\u6444\u50cf\u5934\u6216\u9700\u8981\u8d8a\u6743\u9274\u6743\u7684\u975e\u516c\u5f00\u89c6\u9891\u6d41\uff0c\u6240\u6709\u673a\u4f4d\u5747\u4e3a\u9762\u5411\u516c\u4f17\u5f00\u653e\u7684\u81ea\u7136\u98ce\u666f\u3001\u5730\u6807\u5b9e\u51b5\u53ca\u6c14\u8c61\u5730\u8d28\u76d1\u6d4b\u673a\u4f4d\uff0c\u4e25\u683c\u9075\u5b88\u516c\u5171\u7f51\u7edc\u6570\u636e\u8bbf\u95ee\u89c4\u8303\u4e0e\u9690\u79c1\u4fdd\u62a4\u6cd5\u5f8b\u6cd5\u89c4\uff0c\u4ec5\u7528\u4e8e\u5f00\u6e90\u5b66\u672f\u7814\u7a76\u3001\u5d4c\u5165\u5f0f\u6280\u672f\u4ea4\u6d41\u53ca\u516c\u76ca\u5c55\u793a\u3002\n\ud83c\udf0d LiveEarth Stopwatch \u2014 Cyberpunk Global Live Viewport\nLiveEarth Stopwatch is an immersive desktop smart gadget and global live viewfinder tailored specifically for the M5Stack Stopwatch (powered by ESP32-S3 with a 466\u00d7466 AMOLED circular display).\n\nBy pairing an interactive 3D digital-twin globe with real-time public live cameras worldwide, LiveEarth lets you explore planet Earth in style. Rotate the dial or touch a marker, and the camera smoothly flies across the globe to stream real-world snapshots from iconic landmarks, alpine peaks, oceanic bays, and active volcanoes in real time.\n\nKey Highlights\nVibrant 466\u00d7466 AMOLED Graphics: Deep blacks, neon cyber-accents, dynamic day-night solar terminators, and real-time latitude/longitude matrix rendering.\n16:9 Inscribed Cinema Feed: Seamless transitions between mini-card previews and a 406\u00d7228 max-inscribed fullscreen mode, powered by ultra-low-latency streaming JPEG hardware decoding.\nOffline-First & Silent OTA: Preloaded ROM dataset with LittleFS caching, backed by automated GitHub Actions CI probe pipelines that health-check global cameras daily.\nTouch-Optimized Cyberpunk UI: Smooth slide-out directory drawer, LIVE filter toggle capsule, and an on-screen inverted-trapezoid virtual keyboard with NVS-persisted Wi-Fi credential management.\n\u2696\ufe0f Data Sources & Legal Compliance Notice\nCompliance & Privacy Statement: All live feeds and camera snapshots utilized in this project are 100% sourced from officially open, publicly accessible government meteorological agencies, national park services, and environmental scientific research networks (including, but not limited to: the Hong Kong Observatory [HKO], Japan Ministry of Land, Infrastructure, Transport and Tourism [MLIT], Foto-Webcam.eu Alpine Network, US National Park Service [NPS], and USGS Volcano Observatories).\n\nThis project strictly prohibits and excludes any private webcams, residential surveillance feeds, or credential-restricted streams. All cameras featured are outdoor scenic, meteorological, or geophysical landscape monitors intended for public interest, weather awareness, and tourism. The project strictly adheres to public internet access standards and privacy protection laws, dedicated solely to open-source experimentation, embedded graphics showcase, and educational use."
   },
   {
-    "_id": "2137155774298361857",
+    "_id": "2137155774298361857:cardputer",
+    "fid": "2137155774298361857",
+    "name": "LLM5 - Ai In Your Pocket",
+    "description": "LLM5 turns the M5Stack Cardputer Adv into a pocket AI chat device. It streams replies from the FreeAI API (OpenAI-compatible) and keeps chat history on a microSD card.\n\nFeatures:\n- Streaming chat with 3 model presets (fast, coding, reasoning)\n- Recent chats, resume, scroll back and delete on device\n- Easy setup: captive portal page from your phone (LLM5-setup) or on-device keyboard\n- English UI, dark theme, status bar with Wi-Fi and battery\n- Chat history on microSD at /llm5/\n\nRequires a FAT32 microSD card and a free FreeAI API key (freeai.com). Wi-Fi 2.4 GHz only.\n\nIndependent project. Not a FreeAI product and not affiliated with FreeAI.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/510867/2137155774298361857/2137155774298361858/cover/2137155774298361860.png",
+    "category": "cardputer",
+    "tags": [
+      "AI & Assistants"
+    ],
+    "author": "Dear Red Pixel Studio",
+    "github": "https://github.com/thedeadlypixel/LLM5",
+    "download": 10,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "version_id": "2137155774298361858",
+        "published_at": "2026-12-27",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/510867/2137155774298361857/2137155774298361858/bin/2137155774298361859.bin",
+        "Fs": 1421168,
+        "as": 1355632,
+        "ao": 65536,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1355632,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1355632,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T18:38:26Z",
+            "etag": "\"F06D34EE74ECC91DC054867E659B4037\"",
+            "last_modified": "Sun, 27 Dec 2026 11:56:58 GMT"
+          }
+        }
+      },
+      {
+        "version": "1.1.0",
+        "version_id": "2137573641468678145",
+        "published_at": "2026-12-28",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/510867/2137155774298361857/2137573641468678145/bin/2137573641468678146.bin",
+        "Fs": 1425296,
+        "as": 1359760,
+        "ao": 65536,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1359760,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1359760,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-28T18:38:26Z",
+            "etag": "\"E717B54C28DA300F2307905ACB870413\"",
+            "last_modified": "Mon, 28 Dec 2026 15:37:25 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "2137155774298361857:cardputer-adv",
     "fid": "2137155774298361857",
     "name": "LLM5 - Ai In Your Pocket",
     "description": "LLM5 turns the M5Stack Cardputer Adv into a pocket AI chat device. It streams replies from the FreeAI API (OpenAI-compatible) and keeps chat history on a microSD card.\n\nFeatures:\n- Streaming chat with 3 model presets (fast, coding, reasoning)\n- Recent chats, resume, scroll back and delete on device\n- Easy setup: captive portal page from your phone (LLM5-setup) or on-device keyboard\n- English UI, dark theme, status bar with Wi-Fi and battery\n- Chat history on microSD at /llm5/\n\nRequires a FAT32 microSD card and a free FreeAI API key (freeai.com). Wi-Fi 2.4 GHz only.\n\nIndependent project. Not a FreeAI product and not affiliated with FreeAI.",
@@ -157119,7 +157365,7 @@
     ],
     "author": "kokoT",
     "github": "https://kokomoss.github.io/muse-gadget-pixel-avatar/",
-    "download": 16,
+    "download": 17,
     "versions": [
       {
         "version": "v1.2.1-ja512fix",
@@ -158380,7 +158626,7 @@
     ],
     "author": "4x0nn",
     "github": "https://github.com/n0xa/m5stick-nemo",
-    "download": 24527,
+    "download": 24528,
     "versions": [
       {
         "version": "2.4.1-en_us",
@@ -164536,7 +164782,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 1132,
+    "download": 1133,
     "versions": [
       {
         "version": "v0.7.3",
@@ -164844,7 +165090,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 1132,
+    "download": 1133,
     "versions": [
       {
         "version": "v0.7.3",
@@ -205560,7 +205806,7 @@
     ],
     "author": "liyongjian5179",
     "github": "https://github.com/liyongjian5179/M5Stack_StickS3_Lucky_Slots",
-    "download": 1513,
+    "download": 1514,
     "versions": [
       {
         "version": "0.0.1",
@@ -207495,7 +207741,7 @@
     ],
     "author": "Akira_Yuikawa",
     "github": "https://github.com/Yuikawa-Akira/SpherePongWars",
-    "download": 15,
+    "download": 16,
     "versions": [
       {
         "version": "v0.0.1",
@@ -209039,7 +209285,7 @@
     ],
     "author": "Dylan Luo",
     "github": "https://github.com/Ocean-lhy/StackChan",
-    "download": 200,
+    "download": 202,
     "versions": [
       {
         "version": "v1.6.0",
@@ -209240,7 +209486,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 123,
+    "download": 124,
     "versions": [
       {
         "version": "v1.0.0",
@@ -211597,7 +211843,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 5916,
+    "download": 5917,
     "versions": [
       {
         "version": "V0.4",
@@ -217037,7 +217283,7 @@
     ],
     "author": "EnemyofGLaDOS",
     "github": "https://github.com/EnemyofGLaDOS/StickS3_ROM_Controller",
-    "download": 227,
+    "download": 228,
     "versions": [
       {
         "version": "1.1",
@@ -220722,7 +220968,7 @@
     ],
     "author": "ERCAN",
     "github": "https://github.com/Ta2uk/TOMRIS_Alarm",
-    "download": 2,
+    "download": 3,
     "versions": [
       {
         "version": "1.0.0",
@@ -228500,7 +228746,7 @@
     ],
     "author": "shmusica",
     "github": "",
-    "download": 966,
+    "download": 967,
     "versions": [
       {
         "version": "v0.0.3",
@@ -246573,7 +246819,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 42735,
+    "download": 42736,
     "versions": [
       {
         "version": "v2.0.3",
@@ -349863,7 +350109,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 2090,
+    "download": 2091,
     "versions": [
       {
         "version": "v2.4.4",
@@ -353789,7 +354035,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 31,
+    "download": 32,
     "versions": [
       {
         "version": "v2.4.9",
@@ -373678,7 +373924,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 6832,
+    "download": 6833,
     "versions": [
       {
         "version": "v2.2.9",
@@ -453072,7 +453318,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 10,
+    "download": 11,
     "versions": [
       {
         "version": "v0.14.0",
@@ -453149,7 +453395,7 @@
     ],
     "author": "duckeroonism",
     "github": "",
-    "download": 8,
+    "download": 9,
     "versions": [
       {
         "version": "v1",
@@ -453282,7 +453528,7 @@
     ],
     "author": "duckeroonism",
     "github": "",
-    "download": 8,
+    "download": 9,
     "versions": [
       {
         "version": "v1",
@@ -463691,7 +463937,7 @@
     ],
     "author": "maxmaxmax",
     "github": "https://Github.com",
-    "download": 50,
+    "download": 51,
     "versions": [
       {
         "version": "1.0",
@@ -471062,7 +471308,7 @@
     ],
     "author": "duckeroonism",
     "github": "",
-    "download": 30,
+    "download": 32,
     "versions": [
       {
         "version": "v1",
@@ -471253,7 +471499,7 @@
     ],
     "author": "duckeroonism",
     "github": "",
-    "download": 30,
+    "download": 32,
     "versions": [
       {
         "version": "v1",
@@ -481279,7 +481525,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18814,
+    "download": 18815,
     "versions": [
       {
         "version": "3.0.2",
@@ -481467,13 +481713,13 @@
         "published_at": "2026-12-29",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/21394/1897200000000000015/2137820407074033665/bin/2137820407074033666.bin",
         "Fs": 16777216,
+        "as": 6871632,
+        "ao": 65536,
+        "ss": 458752,
+        "so": 16318464,
         "s": 1,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 6871632,
-        "so": 16318464,
-        "ss": 458752,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -481542,7 +481788,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18814,
+    "download": 18815,
     "versions": [
       {
         "version": "3.0.2",
@@ -481730,13 +481976,13 @@
         "published_at": "2026-12-29",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/21394/1897200000000000015/2137820407074033665/bin/2137820407074033666.bin",
         "Fs": 16777216,
+        "as": 6871632,
+        "ao": 65536,
+        "ss": 458752,
+        "so": 16318464,
         "s": 1,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 6871632,
-        "so": 16318464,
-        "ss": 458752,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -481805,7 +482051,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18814,
+    "download": 18815,
     "versions": [
       {
         "version": "3.0.2",
@@ -481993,13 +482239,13 @@
         "published_at": "2026-12-29",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/21394/1897200000000000015/2137820407074033665/bin/2137820407074033666.bin",
         "Fs": 16777216,
+        "as": 6871632,
+        "ao": 65536,
+        "ss": 458752,
+        "so": 16318464,
         "s": 1,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 6871632,
-        "so": 16318464,
-        "ss": 458752,
         "install": {
           "schema": 1,
           "format": "merged",
