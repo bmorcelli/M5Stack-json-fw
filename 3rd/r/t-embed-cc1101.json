@@ -1514,6 +1514,65 @@
         "category": "t-embed-cc1101"
     },
     {
+        "name": "DansServerHost",
+        "author": "dans10677",
+        "description": "Offline Wi-Fi captive portal, microSD HTML5/TurboWarp multiplayer game server (/ws), and EaglercraftX LAN relay (/relay) with live TFT status screen and sleep controls for the LilyGO T-Embed CC1101.",
+        "cover": "",
+        "github": "https://github.com/dans10677/Dans-server-host-for-c1101",
+        "fid": "CFWAQTW2CGIK66PGFHPUK67PSVRRZWV7",
+        "versions": [
+            {
+                "version": "Firmware",
+                "published_at": "2026-12-29",
+                "file": "https://github.com/dans10677/Dans-server-host-for-c1101/releases/download/Firmware/firmware.bin",
+                "Fs": 1192992,
+                "nb": true,
+                "ao": 0,
+                "as": 1192992,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-embed-cc1101",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 1192992,
+                        "partition_size": 1192992,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 1192992,
+                            "source_offset": 0,
+                            "copy_size": 1192992,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No valid partition table found in searched offsets; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 69632,
+                        "analyzed_at": "2026-12-29T13:49:03Z",
+                        "etag": "\"0x8DF6543A68DD7CF\"",
+                        "last_modified": "Tue, 29 Dec 2026 00:35:34 GMT"
+                    }
+                }
+            }
+        ],
+        "category": "t-embed-cc1101",
+        "esp": "s3"
+    },
+    {
         "name": "ESP32-Bit-Pirate",
         "author": "geo-tp",
         "description": "ESP32 Bit Pirate is open-source firmware that turns your device into a multi-protocol development and analysis tool, inspired by the legendary Bus Pirate.\n\nIt supports sniffing, sending, scripting, and interacting with various digital protocols (I2C, UART, 1-Wire, SPI, etc.) via a serial terminal or web-based CLI. It also communicates with radio protocols like Bluetooth, Wi-Fi, Sub-GHz and RFID.",
