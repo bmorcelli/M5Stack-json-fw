@@ -42085,7 +42085,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95570,
+    "download": 95571,
     "versions": [
       {
         "version": "1.16",
@@ -42163,7 +42163,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95570,
+    "download": 95571,
     "versions": [
       {
         "version": "1.16",
@@ -49853,7 +49853,7 @@
     ],
     "author": "lxz6767",
     "github": "https://github.com/shlxz/CapLab",
-    "download": 135,
+    "download": 136,
     "versions": [
       {
         "version": "1.5.1",
@@ -113828,6 +113828,82 @@
     "esp": "s3"
   },
   {
+    "_id": "2138059166533193729",
+    "fid": "2138059166533193729",
+    "name": "LocalSend for Cardputer ADV",
+    "description": "An unofficial LocalSend client for **M5Stack Cardputer ADV**. Transfer files between your microSD card and a phone or computer on the same local network.\n\n- Discover nearby devices or enter an IP address manually.\n- Review incoming files before saving them to `/LocalSend/`.\n- HTTPS is on by default. Transfer one file at a time, under 2 GiB.\n\nRequires a writable microSD card and 2.4 GHz Wi-Fi.\n\n**M5 Launcher users** \u2014 USB flashing replaces Launcher. To keep it, [install from microSD](https://github.com/airhunter/cardputer-localsend#installation-and-setup).\n\n---\n\n\u9002\u7528\u4e8e **M5Stack Cardputer ADV** \u7684\u975e\u5b98\u65b9 LocalSend \u5ba2\u6237\u7aef\u3002\u65e0\u9700\u53d6\u51fa TF \u5361\uff0c\u5373\u53ef\u901a\u8fc7\u5c40\u57df\u7f51\u4e0e\u624b\u673a\u6216\u7535\u8111\u4e92\u4f20\u6587\u4ef6\u3002\n\n- \u81ea\u52a8\u53d1\u73b0\u9644\u8fd1\u8bbe\u5907\uff0c\u4e5f\u53ef\u624b\u52a8\u8f93\u5165 IP \u5730\u5740\u3002\n- \u63a5\u6536\u524d\u53ef\u6838\u5bf9\u6587\u4ef6\u540d\u548c\u5927\u5c0f\uff0c\u786e\u8ba4\u540e\u4fdd\u5b58\u81f3 TF \u5361\u7684 `/LocalSend/` \u76ee\u5f55\u3002\n- \u9ed8\u8ba4\u542f\u7528 HTTPS\uff0c\u6bcf\u6b21\u4f20\u8f93\u4e00\u4e2a\u5c0f\u4e8e 2 GiB \u7684\u6587\u4ef6\u3002\n\n\u9700\u8981\u4e00\u5f20\u53ef\u8bfb\u5199\u7684 TF \u5361\u548c 2.4 GHz Wi-Fi\u3002\n\n**M5 Launcher \u7528\u6237\u8bf7\u6ce8\u610f**\uff0c\u901a\u8fc7 USB \u70e7\u5f55\u5b8c\u6574\u56fa\u4ef6\u4f1a\u8986\u76d6 Launcher\u3002\u5982\u9700\u4fdd\u7559\uff0c\u8bf7\u6309[\u5b89\u88c5\u6307\u5357](https://github.com/airhunter/cardputer-localsend/blob/main/README.zh-CN.md#\u5b89\u88c5\u4e0e\u8fde\u63a5)\u4ece TF \u5361\u5b89\u88c5\u5e94\u7528\u3002",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2138057280295964673/2138059166533193729/2138059166533193730/cover/2138059166533193732.png",
+    "category": "cardputer-adv",
+    "tags": [
+      "Tools",
+      "Network & Communication"
+    ],
+    "author": "airhunter",
+    "github": "https://github.com/airhunter/cardputer-localsend",
+    "download": 0,
+    "versions": [
+      {
+        "version": "0.1.9",
+        "version_id": "2138059166533193730",
+        "published_at": "2026-12-30",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2138057280295964673/2138059166533193729/2138059166533193730/bin/2138059166533193731.bin",
+        "Fs": 1747648,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1682112,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "cardputer-adv",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1682112,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 1682112,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-29T23:54:02Z",
+            "etag": "\"4DF77989994C8C0B972BDE9103F9269D\"",
+            "last_modified": "Tue, 29 Dec 2026 23:46:43 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
     "_id": "2109842006201364482",
     "fid": "2109842006201364482",
     "name": "Lothesome Audio Analyzer",
@@ -114367,7 +114443,7 @@
     ],
     "author": "fbiego",
     "github": "https://github.com/fbiego/lumi5",
-    "download": 125,
+    "download": 126,
     "versions": [
       {
         "version": "1.2.0",
@@ -123173,7 +123249,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 110087,
+    "download": 110089,
     "versions": [
       {
         "version": "2.4.10",
@@ -123697,7 +123773,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 110087,
+    "download": 110089,
     "versions": [
       {
         "version": "2.4.10",
@@ -153777,7 +153853,7 @@
     ],
     "author": "urtubia",
     "github": "https://github.com/urtubia/miniacid",
-    "download": 3156,
+    "download": 3157,
     "versions": [
       {
         "version": "0.0.8",
@@ -167451,7 +167527,7 @@
     ],
     "author": "EvilAngel91",
     "github": "https://github.com/jaylikesbunda/Ghost_ESP",
-    "download": 1316,
+    "download": 1317,
     "versions": [
       {
         "version": "v1.9.4 (ADV)",
@@ -211876,7 +211952,7 @@
     ],
     "author": "j15marti",
     "github": "https://github.com/j15marti/StackChan-GPT",
-    "download": 389,
+    "download": 390,
     "versions": [
       {
         "version": "1.8.6",
@@ -224965,7 +225041,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 4803,
+    "download": 4804,
     "versions": [
       {
         "version": "v0.1",
@@ -292656,7 +292732,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 36919,
+    "download": 36920,
     "versions": [
       {
         "version": "Alpha-29-4MB",
@@ -319152,7 +319228,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 12180,
+    "download": 12181,
     "versions": [
       {
         "version": "Alpha-29",
@@ -356182,7 +356258,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 4930,
+    "download": 4931,
     "versions": [
       {
         "version": "Alpha-29",
@@ -372147,7 +372223,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 1132,
+    "download": 1133,
     "versions": [
       {
         "version": "v2.4.0",
