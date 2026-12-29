@@ -95705,6 +95705,63 @@
     "fid": "CFW7UKIJW436AWBCH5OTRSG3Q7CK5PNN",
     "versions": [
       {
+        "version": "beta_116",
+        "published_at": "2026-12-29",
+        "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_116/wadamesh-tdeck-merged.bin",
+        "Fs": 3974464,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 3908928,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "t-deck",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 3908928,
+            "partition_size": 4063232,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 4063232,
+              "source_offset": 65536,
+              "copy_size": 3908928,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 3538944,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-29T23:38:56Z",
+            "etag": "\"0x8DF659E230518E4\"",
+            "last_modified": "Tue, 29 Dec 2026 11:23:17 GMT"
+          }
+        }
+      },
+      {
         "version": "beta_112",
         "published_at": "2026-12-07",
         "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_112/wadamesh-tdeck-merged.bin",
@@ -96214,63 +96271,6 @@
             "analyzed_at": "2026-12-28T18:17:25Z",
             "etag": "\"0x8DEE37B942CAEAD\"",
             "last_modified": "Thu, 16 Jul 2026 20:48:23 GMT"
-          }
-        }
-      },
-      {
-        "version": "beta_45",
-        "published_at": "2026-07-15",
-        "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_45/wadamesh-tdeck-merged.bin",
-        "Fs": 3317664,
-        "s": 0,
-        "f": 0,
-        "f2": 0,
-        "ao": 65536,
-        "as": 3252128,
-        "install": {
-          "schema": 1,
-          "format": "merged",
-          "target": "t-deck",
-          "app": {
-            "source_offset": 65536,
-            "image_size": 3252128,
-            "partition_size": 4063232,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 4063232,
-              "source_offset": 65536,
-              "copy_size": 3252128,
-              "required": true,
-              "source": "firmware"
-            },
-            {
-              "type": "data",
-              "subtype": "spiffs",
-              "label": "spiffs",
-              "role": "spiffs",
-              "size": 3538944,
-              "source": null,
-              "source_offset": null,
-              "copy_size": 0,
-              "required": true
-            }
-          ],
-          "analysis": {
-            "method": "partition_table",
-            "confidence": "exact",
-            "partition_table_offset": 32768,
-            "warnings": [],
-            "bytes_downloaded_for_analysis": 69632,
-            "analyzed_at": "2026-12-28T18:17:25Z",
-            "etag": "\"0x8DEE2A325FB8823\"",
-            "last_modified": "Wed, 15 Jul 2026 18:59:07 GMT"
           }
         }
       }
@@ -105389,6 +105389,63 @@
     "fid": "CFWLMKEMWC7SOFK6H2TVQZWXY2NU362H",
     "versions": [
       {
+        "version": "beta_116",
+        "published_at": "2026-12-29",
+        "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_116/wadamesh-tdisplay-p4-merged.bin",
+        "Fs": 4230240,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 131072,
+        "as": 4099168,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "t-display-p4",
+          "app": {
+            "source_offset": 131072,
+            "image_size": 4099168,
+            "partition_size": 4194304,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 4194304,
+              "source_offset": 131072,
+              "copy_size": 4099168,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "fat",
+              "label": "storage",
+              "role": "fat",
+              "size": 8192000,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-29T23:38:56Z",
+            "etag": "\"0x8DF659E6BA277B1\"",
+            "last_modified": "Tue, 29 Dec 2026 11:25:19 GMT"
+          }
+        }
+      },
+      {
         "version": "beta_112",
         "published_at": "2026-12-07",
         "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_112/wadamesh-tdisplay-p4-merged.bin",
@@ -105900,24 +105957,36 @@
             "last_modified": "Thu, 16 Jul 2026 20:41:54 GMT"
           }
         }
-      },
+      }
+    ],
+    "esp": "p4",
+    "category": "t-display-p4"
+  },
+  {
+    "name": "WADAMESH (TFT)",
+    "author": "ALLFATHER-BV",
+    "description": "MeshCore companion radio with a full touch UI for the LilyGo T-Deck \u2014 LoRa mesh DMs, channels & room servers, contacts, offline maps, and multi-language keyboards.",
+    "cover": "https://raw.githubusercontent.com/ALLFATHER-BV/wadamesh/main/deploy/site/wadamesh-icon-512.png",
+    "github": "https://github.com/ALLFATHER-BV/wadamesh",
+    "fid": "CFW3KKKOUAHEDVNHFN45LSQOGXQ74FGG",
+    "versions": [
       {
-        "version": "beta_45",
-        "published_at": "2026-07-15",
-        "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_45/wadamesh-tdisplay-p4-merged.bin",
-        "Fs": 3080320,
+        "version": "beta_116",
+        "published_at": "2026-12-29",
+        "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_116/wadamesh-tdisplay-p4-lcd-merged.bin",
+        "Fs": 4231984,
         "s": 0,
         "f": 0,
         "f2": 0,
         "ao": 131072,
-        "as": 2949248,
+        "as": 4100912,
         "install": {
           "schema": 1,
           "format": "merged",
           "target": "t-display-p4",
           "app": {
             "source_offset": 131072,
-            "image_size": 2949248,
+            "image_size": 4100912,
             "partition_size": 4194304,
             "label_policy": "next_app",
             "subtype_policy": "next_ota"
@@ -105930,7 +105999,7 @@
               "role": "firmware",
               "size": 4194304,
               "source_offset": 131072,
-              "copy_size": 2949248,
+              "copy_size": 4100912,
               "required": true,
               "source": "firmware"
             },
@@ -105952,24 +106021,12 @@
             "partition_table_offset": 32768,
             "warnings": [],
             "bytes_downloaded_for_analysis": 69632,
-            "analyzed_at": "2026-12-28T18:18:08Z",
-            "etag": "\"0x8DEE2A22AAB8F62\"",
-            "last_modified": "Wed, 15 Jul 2026 18:52:06 GMT"
+            "analyzed_at": "2026-12-29T23:38:56Z",
+            "etag": "\"0x8DF659E589B6F3E\"",
+            "last_modified": "Tue, 29 Dec 2026 11:24:47 GMT"
           }
         }
-      }
-    ],
-    "esp": "p4",
-    "category": "t-display-p4"
-  },
-  {
-    "name": "WADAMESH (TFT)",
-    "author": "ALLFATHER-BV",
-    "description": "MeshCore companion radio with a full touch UI for the LilyGo T-Deck \u2014 LoRa mesh DMs, channels & room servers, contacts, offline maps, and multi-language keyboards.",
-    "cover": "https://raw.githubusercontent.com/ALLFATHER-BV/wadamesh/main/deploy/site/wadamesh-icon-512.png",
-    "github": "https://github.com/ALLFATHER-BV/wadamesh",
-    "fid": "CFW3KKKOUAHEDVNHFN45LSQOGXQ74FGG",
-    "versions": [
+      },
       {
         "version": "beta_112",
         "published_at": "2026-12-07",
@@ -120374,6 +120431,63 @@
     "fid": "CFWBXVMXEMELBRHQRFQTVEMGEQA3GT6R",
     "versions": [
       {
+        "version": "beta_116",
+        "published_at": "2026-12-29",
+        "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_116/wadamesh-tlora-pager-sx1262-merged.bin",
+        "Fs": 4126304,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 4060768,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "t-lora-pager",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 4060768,
+            "partition_size": 4063232,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 4063232,
+              "source_offset": 65536,
+              "copy_size": 4060768,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 3538944,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-29T23:38:57Z",
+            "etag": "\"0x8DF659E7DC73E01\"",
+            "last_modified": "Tue, 29 Dec 2026 11:25:49 GMT"
+          }
+        }
+      },
+      {
         "version": "beta_112",
         "published_at": "2026-12-07",
         "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_112/wadamesh-tlora-pager-sx1262-merged.bin",
@@ -120883,63 +120997,6 @@
             "analyzed_at": "2026-12-28T18:18:26Z",
             "etag": "\"0x8DEE37AB03740F6\"",
             "last_modified": "Thu, 16 Jul 2026 20:42:01 GMT"
-          }
-        }
-      },
-      {
-        "version": "beta_45",
-        "published_at": "2026-07-15",
-        "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_45/wadamesh-tlora-pager-sx1262-merged.bin",
-        "Fs": 3269504,
-        "s": 0,
-        "f": 0,
-        "f2": 0,
-        "ao": 65536,
-        "as": 3203968,
-        "install": {
-          "schema": 1,
-          "format": "merged",
-          "target": "t-lora-pager",
-          "app": {
-            "source_offset": 65536,
-            "image_size": 3203968,
-            "partition_size": 4063232,
-            "label_policy": "next_app",
-            "subtype_policy": "next_ota"
-          },
-          "partitions": [
-            {
-              "type": "app",
-              "subtype": "ota",
-              "label": "auto",
-              "role": "firmware",
-              "size": 4063232,
-              "source_offset": 65536,
-              "copy_size": 3203968,
-              "required": true,
-              "source": "firmware"
-            },
-            {
-              "type": "data",
-              "subtype": "spiffs",
-              "label": "spiffs",
-              "role": "spiffs",
-              "size": 3538944,
-              "source": null,
-              "source_offset": null,
-              "copy_size": 0,
-              "required": true
-            }
-          ],
-          "analysis": {
-            "method": "partition_table",
-            "confidence": "exact",
-            "partition_table_offset": 32768,
-            "warnings": [],
-            "bytes_downloaded_for_analysis": 69632,
-            "analyzed_at": "2026-12-28T18:18:26Z",
-            "etag": "\"0x8DEE2A239D46FB2\"",
-            "last_modified": "Wed, 15 Jul 2026 18:52:31 GMT"
           }
         }
       }

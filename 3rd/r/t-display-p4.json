@@ -3307,6 +3307,63 @@
         "fid": "CFWLMKEMWC7SOFK6H2TVQZWXY2NU362H",
         "versions": [
             {
+                "version": "beta_116",
+                "published_at": "2026-12-29",
+                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_116/wadamesh-tdisplay-p4-merged.bin",
+                "Fs": 4230240,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 131072,
+                "as": 4099168,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-display-p4",
+                    "app": {
+                        "source_offset": 131072,
+                        "image_size": 4099168,
+                        "partition_size": 4194304,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 4194304,
+                            "source_offset": 131072,
+                            "copy_size": 4099168,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "fat",
+                            "label": "storage",
+                            "role": "fat",
+                            "size": 8192000,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "partition_table_offset": 32768,
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 69632,
+                        "analyzed_at": "2026-12-29T23:38:56Z",
+                        "etag": "\"0x8DF659E6BA277B1\"",
+                        "last_modified": "Tue, 29 Dec 2026 11:25:19 GMT"
+                    }
+                }
+            },
+            {
                 "version": "beta_112",
                 "published_at": "2026-12-07",
                 "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_112/wadamesh-tdisplay-p4-merged.bin",
@@ -3818,24 +3875,36 @@
                         "last_modified": "Thu, 16 Jul 2026 20:41:54 GMT"
                     }
                 }
-            },
+            }
+        ],
+        "esp": "p4",
+        "category": "t-display-p4"
+    },
+    {
+        "name": "WADAMESH (TFT)",
+        "author": "ALLFATHER-BV",
+        "description": "MeshCore companion radio with a full touch UI for the LilyGo T-Deck \u2014 LoRa mesh DMs, channels & room servers, contacts, offline maps, and multi-language keyboards.",
+        "cover": "https://raw.githubusercontent.com/ALLFATHER-BV/wadamesh/main/deploy/site/wadamesh-icon-512.png",
+        "github": "https://github.com/ALLFATHER-BV/wadamesh",
+        "fid": "CFW3KKKOUAHEDVNHFN45LSQOGXQ74FGG",
+        "versions": [
             {
-                "version": "beta_45",
-                "published_at": "2026-07-15",
-                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_45/wadamesh-tdisplay-p4-merged.bin",
-                "Fs": 3080320,
+                "version": "beta_116",
+                "published_at": "2026-12-29",
+                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_116/wadamesh-tdisplay-p4-lcd-merged.bin",
+                "Fs": 4231984,
                 "s": 0,
                 "f": 0,
                 "f2": 0,
                 "ao": 131072,
-                "as": 2949248,
+                "as": 4100912,
                 "install": {
                     "schema": 1,
                     "format": "merged",
                     "target": "t-display-p4",
                     "app": {
                         "source_offset": 131072,
-                        "image_size": 2949248,
+                        "image_size": 4100912,
                         "partition_size": 4194304,
                         "label_policy": "next_app",
                         "subtype_policy": "next_ota"
@@ -3848,7 +3917,7 @@
                             "role": "firmware",
                             "size": 4194304,
                             "source_offset": 131072,
-                            "copy_size": 2949248,
+                            "copy_size": 4100912,
                             "required": true,
                             "source": "firmware"
                         },
@@ -3870,24 +3939,12 @@
                         "partition_table_offset": 32768,
                         "warnings": [],
                         "bytes_downloaded_for_analysis": 69632,
-                        "analyzed_at": "2026-12-28T18:18:08Z",
-                        "etag": "\"0x8DEE2A22AAB8F62\"",
-                        "last_modified": "Wed, 15 Jul 2026 18:52:06 GMT"
+                        "analyzed_at": "2026-12-29T23:38:56Z",
+                        "etag": "\"0x8DF659E589B6F3E\"",
+                        "last_modified": "Tue, 29 Dec 2026 11:24:47 GMT"
                     }
                 }
-            }
-        ],
-        "esp": "p4",
-        "category": "t-display-p4"
-    },
-    {
-        "name": "WADAMESH (TFT)",
-        "author": "ALLFATHER-BV",
-        "description": "MeshCore companion radio with a full touch UI for the LilyGo T-Deck \u2014 LoRa mesh DMs, channels & room servers, contacts, offline maps, and multi-language keyboards.",
-        "cover": "https://raw.githubusercontent.com/ALLFATHER-BV/wadamesh/main/deploy/site/wadamesh-icon-512.png",
-        "github": "https://github.com/ALLFATHER-BV/wadamesh",
-        "fid": "CFW3KKKOUAHEDVNHFN45LSQOGXQ74FGG",
-        "versions": [
+            },
             {
                 "version": "beta_112",
                 "published_at": "2026-12-07",
