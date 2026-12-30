@@ -11566,7 +11566,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/Isonimus/adversary",
-    "download": 350,
+    "download": 351,
     "versions": [
       {
         "version": "v0.3.0",
@@ -12969,6 +12969,85 @@
             "analyzed_at": "2026-12-28T18:36:22Z",
             "etag": "\"7251228ED1802067B9F9B8E40A617E2F\"",
             "last_modified": "Tue, 01 Dec 2026 07:15:46 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "2138093486471811073",
+    "fid": "2138093486471811073",
+    "name": "AirMouse",
+    "description": "BLE HID air mouse firmware for the M5Stack Chain Captain (C160).\n\nThe pointer is driven by the onboard BMI270 gyroscope. The accelerometer is used for stillness detection, gravity reference, and wrist-roll compensation. A computer recognizes the device as a standard Bluetooth mouse. No custom driver is required.\n\nTarget device: M5Stack Chain Captain (C160), ESP32-S3, 1.54-inch 240\u00d7240 LCD, BMI270 IMU.\n\nControls:\n- OK: left click; hold to drag\n- NEXT: right click; hold and tilt to scroll\n- PREV: click to freeze pointer and scroll; double-click for middle click\n- Hold OK+NEXT to recalibrate\n- Hold PREV+NEXT to change sensitivity, levels 1 to 8\n- Double-click PWR to power off\n\nThe 240\u00d7240 screen shows BLE status, battery, sensitivity, and live button state.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2137375957034110977/2138093486471811073/2138093486476005377/cover/2138093486476005379.png",
+    "category": "chain-captain",
+    "tags": [
+      "Tools"
+    ],
+    "author": "analex",
+    "github": "https://github.com/Alexlqwertyu/ChainCaptainAirMouse",
+    "download": 0,
+    "versions": [
+      {
+        "version": "1.0.0",
+        "version_id": "2138093486476005377",
+        "published_at": "2026-12-30",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2137375957034110977/2138093486471811073/2138093486476005377/bin/2138093486476005378.bin",
+        "Fs": 16777216,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 910224,
+        "so": 6750208,
+        "ss": 1572864,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "chain-captain",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 910224,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 910224,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": "firmware",
+              "source_offset": 6750208,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 16846848,
+            "analyzed_at": "2026-12-30T02:08:58Z",
+            "etag": "\"DEB567A0AFF5708813FF1FE5606DE0F8\"",
+            "last_modified": "Wed, 30 Dec 2026 02:03:06 GMT"
           }
         }
       }
@@ -15262,7 +15341,7 @@
     ],
     "author": "kawacci",
     "github": "",
-    "download": 84,
+    "download": 85,
     "versions": [
       {
         "version": "Factory code",
@@ -29409,7 +29488,7 @@
     ],
     "author": "aliense44",
     "github": "https://github.com/aliense44/firmware/tree/fix/protopirate-keeloq-dtm-neo",
-    "download": 1977,
+    "download": 1978,
     "versions": [
       {
         "version": "V2 (based on newest Bruce 1.14)",
@@ -42085,7 +42164,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95572,
+    "download": 95573,
     "versions": [
       {
         "version": "1.16",
@@ -42163,7 +42242,7 @@
     ],
     "author": "owner",
     "github": "https://github.com/BruceDevices/firmware",
-    "download": 95572,
+    "download": 95573,
     "versions": [
       {
         "version": "1.16",
@@ -46148,7 +46227,7 @@
     ],
     "author": "jiaxian97",
     "github": "",
-    "download": 113,
+    "download": 114,
     "versions": [
       {
         "version": "V01.1",
@@ -47938,7 +48017,7 @@
     ],
     "author": "Pierre747",
     "github": "https://github.com/Pierre747/Core5",
-    "download": 35,
+    "download": 36,
     "versions": [
       {
         "version": "0.9.43",
@@ -52159,7 +52238,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-CardRadar",
-    "download": 54,
+    "download": 55,
     "versions": [
       {
         "version": "1.0.0",
@@ -53287,7 +53366,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-CardUI",
-    "download": 331,
+    "download": 332,
     "versions": [
       {
         "version": "v2.2",
@@ -53398,7 +53477,7 @@
     ],
     "author": "INLEI",
     "github": "https://github.com/INLEI12138/Cardputer-ADV-CardUI",
-    "download": 331,
+    "download": 332,
     "versions": [
       {
         "version": "v2.2",
@@ -56916,7 +56995,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 6793,
+    "download": 6794,
     "versions": [
       {
         "version": "v2.7.22",
@@ -59025,7 +59104,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 19678,
+    "download": 19679,
     "versions": [
       {
         "version": "v0.1",
@@ -68659,7 +68738,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/CoreS3-UserDemo",
-    "download": 8063,
+    "download": 8064,
     "versions": [
       {
         "version": "v0.4",
@@ -70731,7 +70810,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1649,
+    "download": 1650,
     "versions": [
       {
         "version": "1.0.1",
@@ -71098,7 +71177,7 @@
     ],
     "author": "Dlazder",
     "github": "https://github.com/Dlazder/m5_crystal_firmware",
-    "download": 1649,
+    "download": 1650,
     "versions": [
       {
         "version": "1.0.1",
@@ -72254,7 +72333,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 12,
+    "download": 13,
     "versions": [
       {
         "version": "1.4.0",
@@ -73991,7 +74070,7 @@
     ],
     "author": "markrsteiner",
     "github": "https://github.com/markrsteiner/DeckOS",
-    "download": 0,
+    "download": 1,
     "versions": [
       {
         "version": "1.0-beta.1",
@@ -73999,13 +74078,13 @@
         "published_at": "2026-12-30",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2138076434461790209/2138076659679137794/2138076659679137795/bin/2138076659679137796.bin",
         "Fs": 8388608,
+        "as": 2713888,
+        "ao": 65536,
+        "ss": 1572864,
+        "so": 6750208,
         "s": 1,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 2713888,
-        "so": 6750208,
-        "ss": 1572864,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -74070,7 +74149,7 @@
     ],
     "author": "markrsteiner",
     "github": "https://github.com/markrsteiner/DeckOS",
-    "download": 0,
+    "download": 1,
     "versions": [
       {
         "version": "1.0-beta.1",
@@ -74078,13 +74157,13 @@
         "published_at": "2026-12-30",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2138076434461790209/2138076659679137794/2138076659679137795/bin/2138076659679137796.bin",
         "Fs": 8388608,
+        "as": 2713888,
+        "ao": 65536,
+        "ss": 1572864,
+        "so": 6750208,
         "s": 1,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 2713888,
-        "so": 6750208,
-        "ss": 1572864,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -75935,7 +76014,7 @@
     ],
     "author": "gaomt",
     "github": "https://github.com/gmingtian/Doudou-OS",
-    "download": 39,
+    "download": 40,
     "versions": [
       {
         "version": "0.2.33",
@@ -81649,7 +81728,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 79168,
+    "download": 79171,
     "versions": [
       {
         "version": "v1.5.2",
@@ -82029,7 +82108,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project/",
-    "download": 79168,
+    "download": 79171,
     "versions": [
       {
         "version": "v1.5.2",
@@ -82408,7 +82487,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 157,
+    "download": 158,
     "versions": [
       {
         "version": "v1.5.9",
@@ -82682,7 +82761,7 @@
     ],
     "author": "7h30th3r0n3",
     "github": "https://github.com/7h30th3r0n3/Evil-M5Project",
-    "download": 499,
+    "download": 500,
     "versions": [
       {
         "version": "v1.3.9",
@@ -88641,7 +88720,7 @@
     ],
     "author": "sekibi",
     "github": "",
-    "download": 1187,
+    "download": 1188,
     "versions": [
       {
         "version": "1.0.0",
@@ -89035,7 +89114,7 @@
     ],
     "author": "gkfarmer",
     "github": "",
-    "download": 45,
+    "download": 46,
     "versions": [
       {
         "version": "1.0",
@@ -89115,7 +89194,7 @@
     ],
     "author": "Richard6655",
     "github": "",
-    "download": 121,
+    "download": 122,
     "versions": [
       {
         "version": "v1.0",
@@ -89253,7 +89332,7 @@
     ],
     "author": "Richard6655",
     "github": "",
-    "download": 121,
+    "download": 122,
     "versions": [
       {
         "version": "v1.0",
@@ -90351,7 +90430,7 @@
     ],
     "author": "Zeloksa",
     "github": "https://github.com/Zeloksa/Piano-Tiles-ADV",
-    "download": 7775,
+    "download": 7776,
     "versions": [
       {
         "version": "1.2 (24.03.2026)",
@@ -95751,7 +95830,7 @@
     ],
     "author": "pinoyunknown",
     "github": "https://github.com/PinoyUnknown/ghost-firmware",
-    "download": 188,
+    "download": 189,
     "versions": [
       {
         "version": "2.0",
@@ -103159,7 +103238,7 @@
     ],
     "author": "heliodsn",
     "github": "https://github.com/heliodsn/IC_Weather",
-    "download": 0,
+    "download": 1,
     "versions": [
       {
         "version": "1.0.0",
@@ -109308,7 +109387,7 @@
     ],
     "author": "Tr2eSama",
     "github": "",
-    "download": 16,
+    "download": 17,
     "versions": [
       {
         "version": "0.5.0",
@@ -110872,7 +110951,7 @@
     ],
     "author": "raptyk",
     "github": "https://cardputer.ip9.pl/",
-    "download": 47,
+    "download": 48,
     "versions": [
       {
         "version": "1.5.0",
@@ -111007,7 +111086,7 @@
     ],
     "author": "raptyk",
     "github": "https://cardputer.ip9.pl/",
-    "download": 47,
+    "download": 48,
     "versions": [
       {
         "version": "1.5.0",
@@ -111280,7 +111359,7 @@
     ],
     "author": "Dear Red Pixel Studio",
     "github": "https://github.com/thedeadlypixel/LLM5",
-    "download": 16,
+    "download": 17,
     "versions": [
       {
         "version": "1.0.0",
@@ -111413,7 +111492,7 @@
     ],
     "author": "Dear Red Pixel Studio",
     "github": "https://github.com/thedeadlypixel/LLM5",
-    "download": 16,
+    "download": 17,
     "versions": [
       {
         "version": "1.0.0",
@@ -123483,7 +123562,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 110091,
+    "download": 110096,
     "versions": [
       {
         "version": "2.4.10",
@@ -124007,7 +124086,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 110091,
+    "download": 110096,
     "versions": [
       {
         "version": "2.4.10",
@@ -131396,7 +131475,7 @@
     ],
     "author": "st3fwz",
     "github": "https://github.com/StefCoders/m5puter-phone/tree/modern-rewrite",
-    "download": 6,
+    "download": 8,
     "versions": [
       {
         "version": "2.0.0",
@@ -139059,7 +139138,7 @@
     ],
     "author": "Metamovidas",
     "github": "https://github.com/Katiuxa/Meta-TV-IR",
-    "download": 139,
+    "download": 140,
     "versions": [
       {
         "version": "1.0.5",
@@ -140588,7 +140667,7 @@
     ],
     "author": "hebian",
     "github": "",
-    "download": 27,
+    "download": 28,
     "versions": [
       {
         "version": "1.0.1",
@@ -151140,7 +151219,7 @@
     ],
     "author": "ozbk",
     "github": "",
-    "download": 19293,
+    "download": 19294,
     "versions": [
       {
         "version": "v2.7.4",
@@ -151441,7 +151520,7 @@
     ],
     "author": "Gt4kill3r",
     "github": "",
-    "download": 11714,
+    "download": 11715,
     "versions": [
       {
         "version": "2.7.20 (16/02/2026)",
@@ -157646,7 +157725,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 198,
+    "download": 199,
     "versions": [
       {
         "version": "v999.0.0",
@@ -165396,7 +165475,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 1142,
+    "download": 1143,
     "versions": [
       {
         "version": "v0.7.3",
@@ -165704,7 +165783,7 @@
     ],
     "author": "indecentix",
     "github": "https://github.com/indecenti/NucleoOs",
-    "download": 1142,
+    "download": 1143,
     "versions": [
       {
         "version": "v0.7.3",
@@ -167255,7 +167334,7 @@
     ],
     "author": "EvilAngel91",
     "github": "https://github.com/BruceDevices/firmware/releases",
-    "download": 1518,
+    "download": 1519,
     "versions": [
       {
         "version": "1.14",
@@ -168755,7 +168834,7 @@
     ],
     "author": "nszy007",
     "github": "",
-    "download": 80,
+    "download": 81,
     "versions": [
       {
         "version": "1.0",
@@ -172973,7 +173052,7 @@
     ],
     "author": "0ct0x0",
     "github": "https://github.com/0ct0sec/M5PORKCHOP/tree/core2-port-complete",
-    "download": 442,
+    "download": 443,
     "versions": [
       {
         "version": "v0.1.8c-CORE2",
@@ -173865,7 +173944,7 @@
     ],
     "author": "PandaDev",
     "github": "https://pandadevhub.com/app-catalogue/pandaos",
-    "download": 100,
+    "download": 101,
     "versions": [
       {
         "version": "0.5.0",
@@ -184217,7 +184296,7 @@
     ],
     "author": "drw41823",
     "github": "https://github.com/drw41823/pocket-studio-cardputer-adv/",
-    "download": 32,
+    "download": 33,
     "versions": [
       {
         "version": "v0.25",
@@ -195215,7 +195294,7 @@
     ],
     "author": "M5Shark",
     "github": "",
-    "download": 2,
+    "download": 3,
     "versions": [
       {
         "version": "1.0.0",
@@ -196576,7 +196655,7 @@
     ],
     "author": "Aert33133",
     "github": "",
-    "download": 21,
+    "download": 22,
     "versions": [
       {
         "version": "0.0.2",
@@ -209744,7 +209823,7 @@
     ],
     "author": "NiceNico117",
     "github": "https://github.com/NicolasChicunque/StackChan",
-    "download": 158,
+    "download": 159,
     "versions": [
       {
         "version": "1.4.0",
@@ -210317,7 +210396,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 125,
+    "download": 126,
     "versions": [
       {
         "version": "v1.0.0",
@@ -212674,7 +212753,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 5927,
+    "download": 5930,
     "versions": [
       {
         "version": "V0.4",
@@ -218797,7 +218876,7 @@
     ],
     "author": "Badwordz",
     "github": "https://github.com/Badwordz/StickWatch",
-    "download": 65,
+    "download": 66,
     "versions": [
       {
         "version": "1.0.1",
@@ -223536,7 +223615,7 @@
     ],
     "author": "UNICAT",
     "github": "https://github.com/UNIZERSION/tab5-launcher.git",
-    "download": 231,
+    "download": 232,
     "versions": [
       {
         "version": "0.1.0",
@@ -225082,7 +225161,7 @@
     ],
     "author": "nullbeing",
     "github": "https://github.com/nullbeing/tab5sa",
-    "download": 27,
+    "download": 28,
     "versions": [
       {
         "version": "1.0.1",
@@ -225275,7 +225354,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 4804,
+    "download": 4805,
     "versions": [
       {
         "version": "v0.1",
@@ -235289,7 +235368,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 80472,
+    "download": 80473,
     "versions": [
       {
         "version": "v1.7.5-en",
@@ -289484,7 +289563,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 889,
+    "download": 890,
     "versions": [
       {
         "version": "v2.3.5",
@@ -350940,7 +351019,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 2094,
+    "download": 2095,
     "versions": [
       {
         "version": "v2.4.4",
@@ -372457,7 +372536,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 1136,
+    "download": 1137,
     "versions": [
       {
         "version": "v2.4.0",
@@ -374755,7 +374834,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 6843,
+    "download": 6844,
     "versions": [
       {
         "version": "v2.2.9",
@@ -392564,7 +392643,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 63111,
+    "download": 63112,
     "versions": [
       {
         "version": "v1.9.0-core2",
@@ -400700,7 +400779,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 22889,
+    "download": 22890,
     "versions": [
       {
         "version": "v1.7.5",
@@ -430176,7 +430255,7 @@
     ],
     "author": "geo_tp",
     "github": "https://github.com/geo-tp/Ultimate-Remote",
-    "download": 36972,
+    "download": 36973,
     "versions": [
       {
         "version": "1.0",
@@ -436591,7 +436670,7 @@
     ],
     "author": "pinoyunknown",
     "github": "https://github.com/PinoyUnknown/WebRadio-Firmware",
-    "download": 196,
+    "download": 197,
     "versions": [
       {
         "version": "1.0.2",
@@ -436669,7 +436748,7 @@
     ],
     "author": "pinoyunknown",
     "github": "https://github.com/PinoyUnknown/WebRadio-Firmware",
-    "download": 196,
+    "download": 197,
     "versions": [
       {
         "version": "1.0.2",
@@ -436747,7 +436826,7 @@
     ],
     "author": "pinoyunknown",
     "github": "https://github.com/PinoyUnknown/WebRadio-Firmware",
-    "download": 196,
+    "download": 197,
     "versions": [
       {
         "version": "1.0.2",
@@ -436825,7 +436904,7 @@
     ],
     "author": "pinoyunknown",
     "github": "https://github.com/PinoyUnknown/WebRadio-Firmware",
-    "download": 196,
+    "download": 197,
     "versions": [
       {
         "version": "1.0.2",
@@ -436903,7 +436982,7 @@
     ],
     "author": "pinoyunknown",
     "github": "https://github.com/PinoyUnknown/WebRadio-Firmware",
-    "download": 196,
+    "download": 197,
     "versions": [
       {
         "version": "1.0.2",
@@ -436980,7 +437059,7 @@
     ],
     "author": "WuSiU",
     "github": "https://github.com/wusiu/WebRadio_WuSiU_Cardputer_Adv",
-    "download": 1908,
+    "download": 1909,
     "versions": [
       {
         "version": "2.0.0",
@@ -463075,7 +463154,7 @@
     ],
     "author": "hagalaz",
     "github": "https://github.com/hagalaz27/hamsterm",
-    "download": 148,
+    "download": 149,
     "versions": [
       {
         "version": "1.0.124",
@@ -469854,7 +469933,7 @@
     ],
     "author": "duckeroonism",
     "github": "",
-    "download": 32,
+    "download": 33,
     "versions": [
       {
         "version": "v1",
@@ -469929,7 +470008,7 @@
     ],
     "author": "duckeroonism",
     "github": "",
-    "download": 32,
+    "download": 33,
     "versions": [
       {
         "version": "v1",
@@ -474123,7 +474202,7 @@
     ],
     "author": "DaoDaMiao",
     "github": "",
-    "download": 108,
+    "download": 109,
     "versions": [
       {
         "version": "v0.4.0",
@@ -479583,7 +479662,7 @@
     ],
     "author": "ALPHA_FPV",
     "github": "",
-    "download": 81,
+    "download": 82,
     "versions": [
       {
         "version": "1.0.1",
@@ -482408,7 +482487,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18824,
+    "download": 18832,
     "versions": [
       {
         "version": "3.0.2",
@@ -482671,7 +482750,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18824,
+    "download": 18832,
     "versions": [
       {
         "version": "3.0.2",
@@ -482934,7 +483013,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18824,
+    "download": 18832,
     "versions": [
       {
         "version": "3.0.2",
