@@ -7514,7 +7514,7 @@
     ],
     "author": "u-tanick",
     "github": "https://github.com/u-tanick/AI_StackChan2_for_DEBUG",
-    "download": 284,
+    "download": 285,
     "versions": [
       {
         "version": "0.0.1",
@@ -10789,7 +10789,7 @@
     ],
     "author": "Isonimus",
     "github": "https://github.com/isonimus/adversary",
-    "download": 434,
+    "download": 435,
     "versions": [
       {
         "version": "v0.2.0",
@@ -58128,7 +58128,7 @@
     ],
     "author": "GenryEden",
     "github": "https://github.com/GenryEden/Cardputer-USB-Audio",
-    "download": 10,
+    "download": 11,
     "versions": [
       {
         "version": "v0.1.0",
@@ -63642,7 +63642,7 @@
     ],
     "author": "beatsforthemind",
     "github": "https://github.com/kaini-industries/cardputer-chess",
-    "download": 763,
+    "download": 764,
     "versions": [
       {
         "version": "0.19.1",
@@ -66898,7 +66898,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 14996,
+    "download": 14997,
     "versions": [
       {
         "version": "v1.3.2",
@@ -83611,6 +83611,86 @@
     "description_src": "<p>\u56fa\u4ef6\u8be6\u60c5\u53c2\u8003\u6e90\u9879\u76ee\uff0cEvil-Cardputer v1.5.9<br>\u672c\u56fa\u4ef6\u4ec5\u505a\u754c\u9762\u6c49\u5316</p>"
   },
   {
+    "_id": "2138297362904465409",
+    "fid": "2138297362904465409",
+    "name": "Evil-CoreP4X",
+    "description": "**The all-in-one offensive and defensive security firmware. WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. 117 modules. One device.**\n\nEvil-M5Project 2.0.0 is a full rewrite on a brand new modular foundation. One firmware, every board, every radio. Scan, capture, crack, spoof, sniff and own, from a tool that fits in your pocket.\n\n### \u26a1 What it does\n- **WiFi**: Evil Twin, Karma, captive portals, deauth/CSA, on-device WEP/WPA/WPA3 cracking, wardriving with offline maps\n- **Network**: MITM proxy, Responder + NTLMv2 capture & crack, SMB explorer, rogue DHCP, fast scanners\n- **BLE**: GATT explorer, spam, LED-B-GONE, BitChat mesh, skimmer detect\n- **NFC / RFID**: read, clone and emulate, Chameleon Ultra, amiibo, DESFire\n- **Sub-GHz & RF**: capture/replay, decoders, nRF24, LoRa mesh tooling\n- **USB / HID**: BadUSB, NTLM-over-USB, plus a full web + serial admin\n\n### \ud83d\udd25 New in 2.0.0\n- One modular codebase for **every device**, no more a separate fork per board\n- **5 GHz** on the C5 boards, and **full headless control over serial** (scriptable, AI-drivable)\n- Rebuilt UI, more free RAM, 19 device targets\n\n\u26a0\ufe0f SD files must sit in a folder named **evil** at the root of the card. Grab the latest SD-Card-File from GitHub first.\n\n**Flash in your browser:** https://7h30th3r0n3.github.io/Evil-Flasher/\nGithub: https://github.com/7h30th3r0n3/Evil-M5Project \u00b7 Wiki: https://github.com/7h30th3r0n3/Evil-M5Project/wiki \u00b7 Discord: https://discord.gg/Xfr23xAm\n\nAuthorized use only, on your own gear and networks.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/87590/2138297362904465409/2138297362904465410/cover/2138297362904465412.png",
+    "category": "core-p4x",
+    "tags": [
+      "Security Research",
+      "Network & Communication"
+    ],
+    "author": "7h30th3r0n3",
+    "github": "https://github.com/7h30th3r0n3/Evil-M5Project",
+    "download": 1,
+    "versions": [
+      {
+        "version": "2.0.0",
+        "version_id": "2138297362904465410",
+        "published_at": "2026-12-31",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/87590/2138297362904465409/2138297362904465410/bin/2138297362904465411.bin",
+        "Fs": 16777216,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 5179264,
+        "so": 6356992,
+        "ss": 10354688,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "core-p4x",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 5179264,
+            "partition_size": 6291456,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6291456,
+              "source_offset": 65536,
+              "copy_size": 5179264,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 10354688,
+              "source": "firmware",
+              "source_offset": 6356992,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 16846848,
+            "analyzed_at": "2026-12-31T02:24:00Z",
+            "etag": "\"21D87F7FD58C74FA5B140C585597C9AE\"",
+            "last_modified": "Wed, 30 Dec 2026 15:33:13 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "p4"
+  },
+  {
     "_id": "2135692536314499074",
     "fid": "2135692536314499074",
     "name": "Evil-CoreS3",
@@ -84120,6 +84200,86 @@
             "analyzed_at": "2026-12-28T18:37:49Z",
             "etag": "\"6C8F0BF5497750FC102D4AE564E01122\"",
             "last_modified": "Sat, 09 Mar 2024 14:13:55 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "2138297546950524930",
+    "fid": "2138297546950524930",
+    "name": "Evil-M5PaperMono",
+    "description": "**The all-in-one offensive and defensive security firmware. WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. 117 modules. One device.**\n\nEvil-M5Project 2.0.0 is a full rewrite on a brand new modular foundation. One firmware, every board, every radio. Scan, capture, crack, spoof, sniff and own, from a tool that fits in your pocket.\n\n### \u26a1 What it does\n- **WiFi**: Evil Twin, Karma, captive portals, deauth/CSA, on-device WEP/WPA/WPA3 cracking, wardriving with offline maps\n- **Network**: MITM proxy, Responder + NTLMv2 capture & crack, SMB explorer, rogue DHCP, fast scanners\n- **BLE**: GATT explorer, spam, LED-B-GONE, BitChat mesh, skimmer detect\n- **NFC / RFID**: read, clone and emulate, Chameleon Ultra, amiibo, DESFire\n- **Sub-GHz & RF**: capture/replay, decoders, nRF24, LoRa mesh tooling\n- **USB / HID**: BadUSB, NTLM-over-USB, plus a full web + serial admin\n\n### \ud83d\udd25 New in 2.0.0\n- One modular codebase for **every device**, no more a separate fork per board\n- **5 GHz** on the C5 boards, and **full headless control over serial** (scriptable, AI-drivable)\n- Rebuilt UI, more free RAM, 19 device targets\n\n\u26a0\ufe0f SD files must sit in a folder named **evil** at the root of the card. Grab the latest SD-Card-File from GitHub first.\n\n**Flash in your browser:** https://7h30th3r0n3.github.io/Evil-Flasher/\nGithub: https://github.com/7h30th3r0n3/Evil-M5Project \u00b7 Wiki: https://github.com/7h30th3r0n3/Evil-M5Project/wiki \u00b7 Discord: https://discord.gg/Xfr23xAm\n\nAuthorized use only, on your own gear and networks.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/87590/2138297546950524930/2138297546954719233/cover/2138297546954719235.png",
+    "category": "paper-mono",
+    "tags": [
+      "Security Research",
+      "Network & Communication"
+    ],
+    "author": "7h30th3r0n3",
+    "github": "https://github.com/7h30th3r0n3/Evil-M5Project",
+    "download": 0,
+    "versions": [
+      {
+        "version": "2.0.0",
+        "version_id": "2138297546954719233",
+        "published_at": "2026-12-31",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/87590/2138297546950524930/2138297546954719233/bin/2138297546954719234.bin",
+        "Fs": 16777216,
+        "s": 1,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 4042288,
+        "so": 6356992,
+        "ss": 10354688,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "paper-mono",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 4042288,
+            "partition_size": 6291456,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 6291456,
+              "source_offset": 65536,
+              "copy_size": 4042288,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 10354688,
+              "source": "firmware",
+              "source_offset": 6356992,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [
+              "Data partition 'spiffs' (spiffs) has no content; copy_size set to 0."
+            ],
+            "bytes_downloaded_for_analysis": 16846848,
+            "analyzed_at": "2026-12-31T02:24:00Z",
+            "etag": "\"66FE56288BFEE0C26EB257DE50DC3C7D\"",
+            "last_modified": "Wed, 30 Dec 2026 15:33:57 GMT"
           }
         }
       }
@@ -97040,7 +97200,7 @@
     ],
     "author": "SmonSE",
     "github": "https://github.com/SmonSE/GhostBLE",
-    "download": 1029,
+    "download": 1030,
     "versions": [
       {
         "version": "v1.4.2",
@@ -97349,7 +97509,7 @@
     ],
     "author": "SmonSE",
     "github": "https://github.com/SmonSE/GhostBLE",
-    "download": 1029,
+    "download": 1030,
     "versions": [
       {
         "version": "v1.4.2",
@@ -97946,6 +98106,73 @@
             "analyzed_at": "2026-12-29T09:38:54Z",
             "etag": "\"500EA43E675597E060B70FA54403DD8C\"",
             "last_modified": "Mon, 28 Dec 2026 14:57:38 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
+  },
+  {
+    "_id": "2138311152299622401",
+    "fid": "2138311152299622401",
+    "name": "GhostESP for M5Stack StickS3",
+    "description": "Unofficial community port of GhostESP, the open-source wireless research firmware, for the M5Stack StickS3.\n\nTESTED ON THE STICKS3\n- Display, menus, on-screen keyboard, PIN lock\n- Wi-Fi scan and Bluetooth LE scan\n- Web interface\n- Infrared transmit and receive\n- BadUSB as a USB keyboard\n- Battery level and accelerometer\n\nNOT TESTED: external SD card, GPS, ENV III sensor. Audio is not configured.\n\nKEYS\n- KEY1 (front): short press = Select, hold = Up\n- KEY2 (side): short press = Down, hold = Back\n\nFIRST START\n1. Flashing erases the current firmware and its settings. Back up first if you need them.\n2. After flashing, press the power button once and follow the setup wizard.\n3. For the web interface, join the Wi-Fi network GhostNet (password: GhostNet), open http://192.168.4.1 and change the password.\n\nINFRARED: hold the remote about 1 m from the top edge. Wi-Fi stops while the Infrared menu is open.\n\nWARNING: do not power the board from the Grove connector while this firmware is running.\n\nUse it only on networks and devices you own or are authorised to test.\n\nStickS3 port by Antonino Albanese (chinderdelis). GhostESP is developed by the GhostESP-Revival team. License: GPL-3.0. Not affiliated with GhostESP-Revival or M5Stack.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2111804819045175297/2138311152299622401/2138311152303816705/cover/2138311152303816707.png",
+    "category": "sticks3",
+    "tags": [
+      "Tools",
+      "Security Research",
+      "Network & Communication",
+      "Development & Learning"
+    ],
+    "author": "chinderdelis",
+    "github": "https://github.com/chinderdelis/ghostesp-m5stack-sticks3",
+    "download": 1,
+    "versions": [
+      {
+        "version": "2.2.3",
+        "version_id": "2138311152303816705",
+        "published_at": "2026-12-31",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2111804819045175297/2138311152299622401/2138311152303816705/bin/2138311152303816706.bin",
+        "Fs": 3869936,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 131072,
+        "as": 3738864,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "sticks3",
+          "app": {
+            "source_offset": 131072,
+            "image_size": 3738864,
+            "partition_size": 4063232,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 4063232,
+              "source_offset": 131072,
+              "copy_size": 3738864,
+              "required": true,
+              "source": "firmware"
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-31T02:23:58Z",
+            "etag": "\"B1910E4782BC43E7689365793C424024\"",
+            "last_modified": "Wed, 30 Dec 2026 16:28:01 GMT"
           }
         }
       }
@@ -105608,7 +105835,7 @@
     ],
     "author": "Whippedflunky",
     "github": "https://github.com/WhippedFlunky/IRcito",
-    "download": 221,
+    "download": 222,
     "versions": [
       {
         "version": "1.5",
@@ -109976,11 +110203,11 @@
         "published_at": "2026-12-31",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2138448585670475777/2138449841549950978/2138449841554145282/bin/2138449841554145283.bin",
         "Fs": 1839584,
+        "as": 1774048,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1774048,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -124763,7 +124990,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 110223,
+    "download": 110225,
     "versions": [
       {
         "version": "2.4.10",
@@ -125287,7 +125514,7 @@
     ],
     "author": "bmorcelli",
     "github": "https://github.com/bmorcelli/M5Stick-Launcher/",
-    "download": 110223,
+    "download": 110225,
     "versions": [
       {
         "version": "2.4.10",
@@ -132676,7 +132903,7 @@
     ],
     "author": "st3fwz",
     "github": "https://github.com/StefCoders/m5puter-phone/tree/modern-rewrite",
-    "download": 16,
+    "download": 17,
     "versions": [
       {
         "version": "2.0.0",
@@ -142097,7 +142324,7 @@
     ],
     "author": "sanchitminda",
     "github": "https://github.com/sanchitminda/MP3PlayerForM5Cardputer",
-    "download": 14006,
+    "download": 14007,
     "versions": [
       {
         "version": "1.1",
@@ -142720,7 +142947,7 @@
     ],
     "author": "sanchitminda",
     "github": "https://github.com/sanchitminda/MP3PlayerForM5Cardputer",
-    "download": 14006,
+    "download": 14007,
     "versions": [
       {
         "version": "1.1",
@@ -184784,7 +185011,7 @@
     "fid": "2137941859387478018",
     "name": "PocketBottle Interactive Sand and Water",
     "description": "A pocket-sized physics toy for the M5StickS3 with fluid water simulation and a falling-sand mode. Tilt your device to slosh the water around, or switch to sand and watch individual grains fall, slide down slopes, and form realistic piles. Press the A button to change between water and sand. Inspired by FloatingBottle (beta) by \u94f2\u5c4e\u5927\u5b98\u4eba.",
-    "cover": "https://m5burner-cdn.m5stack.com/community/2137920909367480321/2137941859387478018/2138079043172077569/cover/2138079043172077571.png",
+    "cover": "https://m5burner-cdn.m5stack.com/community/2137920909367480321/2137941859387478018/2138274600710258690/cover/2138275192765628418.png",
     "category": "sticks3",
     "tags": [
       "Tools",
@@ -184794,7 +185021,7 @@
     ],
     "author": "jamesisawesome",
     "github": "https://github.com/james986wq/FloatingBottle",
-    "download": 24,
+    "download": 25,
     "versions": [
       {
         "version": "1.0.0",
@@ -184909,6 +185136,64 @@
             "analyzed_at": "2026-12-30T02:47:58Z",
             "etag": "\"14B0CF8B3E36913B97289BCF7E85973A\"",
             "last_modified": "Wed, 30 Dec 2026 01:05:42 GMT"
+          }
+        }
+      },
+      {
+        "version": "1.1.5",
+        "version_id": "2138274600710258690",
+        "published_at": "2026-12-31",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/2137920909367480321/2137941859387478018/2138274600710258690/bin/2138274600710258691.bin",
+        "Fs": 651008,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 585472,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "sticks3",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 585472,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 585472,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-31T02:23:58Z",
+            "etag": "\"A358FB8E4DCAEF2DE85C72FBC7EA7855\"",
+            "last_modified": "Wed, 30 Dec 2026 14:02:47 GMT"
           }
         }
       }
@@ -209509,7 +209794,7 @@
     ],
     "author": "pavelprosto",
     "github": "https://github.com/pavelprosto94/space_clock",
-    "download": 2084,
+    "download": 2085,
     "versions": [
       {
         "version": "1.4.0",
@@ -214507,7 +214792,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 5944,
+    "download": 5945,
     "versions": [
       {
         "version": "V0.4",
@@ -225026,7 +225311,7 @@
     ],
     "author": "m5stack",
     "github": "",
-    "download": 741,
+    "download": 742,
     "versions": [
       {
         "version": "v1.0.0",
@@ -225103,7 +225388,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/espressif/esp-hosted-mcu",
-    "download": 1664,
+    "download": 1665,
     "versions": [
       {
         "version": "v1.4.1",
@@ -363897,7 +364182,7 @@
     ],
     "author": "m5stack",
     "github": "https://github.com/m5stack/uiflow-micropython",
-    "download": 8283,
+    "download": 8284,
     "versions": [
       {
         "version": "v2.0.3",
@@ -440858,11 +441143,11 @@
         "published_at": "2026-12-31",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/416877/2116156419243347969/2138310515981762561/bin/2138310515981762562.bin",
         "Fs": 1474608,
+        "as": 1409072,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1409072,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -441228,11 +441513,11 @@
         "published_at": "2026-12-31",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/416877/2116156419243347969/2138310515981762561/bin/2138310515981762562.bin",
         "Fs": 1474608,
+        "as": 1409072,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
-        "ao": 65536,
-        "as": 1409072,
         "install": {
           "schema": 1,
           "format": "merged",
@@ -441531,6 +441816,64 @@
             "analyzed_at": "2026-12-28T18:47:31Z",
             "etag": "\"FDCEB3A99804B0E532A63D9B18DF038A\"",
             "last_modified": "Mon, 21 Dec 2026 11:35:31 GMT"
+          }
+        }
+      },
+      {
+        "version": "0.6.0",
+        "version_id": "2138310342543097858",
+        "published_at": "2026-12-31",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/416877/2119405079717650434/2138310342543097858/bin/2138310342543097859.bin",
+        "Fs": 1410256,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1344720,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "atom-series",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1344720,
+            "partition_size": 3145728,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3145728,
+              "source_offset": 65536,
+              "copy_size": 1344720,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 917504,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-31T02:23:58Z",
+            "etag": "\"788E0C151197A0F9C9F3872AE7A3EC48\"",
+            "last_modified": "Wed, 30 Dec 2026 16:24:48 GMT"
           }
         }
       }
@@ -441845,9 +442188,147 @@
             "last_modified": "Mon, 21 Dec 2026 11:34:06 GMT"
           }
         }
+      },
+      {
+        "version": "0.6.0",
+        "version_id": "2138310759150731266",
+        "published_at": "2026-12-31",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/416877/2116157079330328578/2138310759150731266/bin/2138310759150731267.bin",
+        "Fs": 1494416,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1428880,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "stickc-plus2",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1428880,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 1428880,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-31T02:23:58Z",
+            "etag": "\"D08D38EC6067184BDDDB7837C6041CE9\"",
+            "last_modified": "Wed, 30 Dec 2026 16:26:27 GMT"
+          }
+        }
       }
     ],
     "esp": "32"
+  },
+  {
+    "_id": "2138310126658076674",
+    "fid": "2138310126658076674",
+    "name": "WiFi Sapper (StickS3)",
+    "description": "An **autonomous**, **headless-first** WPA/WPA2 handshake-hunting ESP-32 appliance. It hunts handshakes endlessly, auto-uploads each capture to **wpa-sec.stanev.org**, and once an hour fetches cracked results back and announces any newly recovered passwords. The capture, upload, and sync engine has **no UI dependency**, so the same binary runs on a board with or without a screen.",
+    "cover": "https://m5burner-cdn.m5stack.com/community/416877/2138310126658076674/2138310126662270978/cover/2138310126662270980.png",
+    "category": "sticks3",
+    "tags": [
+      "Tools",
+      "Security Research",
+      "Network & Communication",
+      "Sensors & Monitoring",
+      "Development & Learning",
+      "Utilities"
+    ],
+    "author": "Isonimus",
+    "github": "https://github.com/Isonimus/wifi-sapper",
+    "download": 1,
+    "versions": [
+      {
+        "version": "0.6.0",
+        "version_id": "2138310126662270978",
+        "published_at": "2026-12-31",
+        "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/416877/2138310126658076674/2138310126662270978/bin/2138310126662270979.bin",
+        "Fs": 1468400,
+        "s": 0,
+        "f": 0,
+        "f2": 0,
+        "ao": 65536,
+        "as": 1402864,
+        "install": {
+          "schema": 1,
+          "format": "merged",
+          "target": "sticks3",
+          "app": {
+            "source_offset": 65536,
+            "image_size": 1402864,
+            "partition_size": 3342336,
+            "label_policy": "next_app",
+            "subtype_policy": "next_ota"
+          },
+          "partitions": [
+            {
+              "type": "app",
+              "subtype": "ota",
+              "label": "auto",
+              "role": "firmware",
+              "size": 3342336,
+              "source_offset": 65536,
+              "copy_size": 1402864,
+              "required": true,
+              "source": "firmware"
+            },
+            {
+              "type": "data",
+              "subtype": "spiffs",
+              "label": "spiffs",
+              "role": "spiffs",
+              "size": 1572864,
+              "source": null,
+              "source_offset": null,
+              "copy_size": 0,
+              "required": true
+            }
+          ],
+          "analysis": {
+            "method": "partition_table",
+            "confidence": "exact",
+            "partition_table_offset": 32768,
+            "warnings": [],
+            "bytes_downloaded_for_analysis": 69632,
+            "analyzed_at": "2026-12-31T02:23:58Z",
+            "etag": "\"DB64B7627AB85A1C4C0326EA32274D24\"",
+            "last_modified": "Wed, 30 Dec 2026 16:23:57 GMT"
+          }
+        }
+      }
+    ],
+    "esp": "s3"
   },
   {
     "_id": "1897200000000000663",
@@ -459310,8 +459791,8 @@
         "published_at": "2026-12-31",
         "file": "https://m5burner.oss-cn-shenzhen.aliyuncs.com/community/160320/2135748295316377602/2138280305982914561/bin/2138280305982914562.bin",
         "Fs": 16777216,
-        "ao": 65536,
         "as": 16711680,
+        "ao": 65536,
         "s": 0,
         "f": 0,
         "f2": 0,
@@ -484920,7 +485401,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18874,
+    "download": 18876,
     "versions": [
       {
         "version": "3.0.2",
@@ -485183,7 +485664,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18874,
+    "download": 18876,
     "versions": [
       {
         "version": "3.0.2",
@@ -485446,7 +485927,7 @@
     ],
     "author": "mengxiyou",
     "github": "",
-    "download": 18874,
+    "download": 18876,
     "versions": [
       {
         "version": "3.0.2",

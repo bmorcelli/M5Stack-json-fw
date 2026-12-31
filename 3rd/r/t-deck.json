@@ -10809,6 +10809,53 @@
         "fid": "CFWWNZKT3HPV55HB4YQ3AVZJJEWS4RLE",
         "versions": [
             {
+                "version": "v4.2.0",
+                "published_at": "2026-12-31",
+                "file": "https://github.com/oumike/scheff-echolink/releases/download/v4.2.0/scheff-echolink-tdeck-plus-v4.2.0-app.bin",
+                "Fs": 1780672,
+                "nb": true,
+                "ao": 0,
+                "as": 1780672,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-deck",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 1780672,
+                        "partition_size": 1780672,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 1780672,
+                            "source_offset": 0,
+                            "copy_size": 1780672,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No valid partition table found in searched offsets; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 69632,
+                        "analyzed_at": "2026-12-31T02:23:27Z",
+                        "etag": "\"0x8DF66E4FF9D0172\"",
+                        "last_modified": "Thu, 31 Dec 2026 02:23:03 GMT"
+                    }
+                }
+            },
+            {
                 "version": "v4.1.0",
                 "published_at": "2026-12-08",
                 "file": "https://github.com/oumike/scheff-echolink/releases/download/v4.1.0/scheff-echolink-tdeck-plus-v4.1.0-app.bin",
@@ -11230,53 +11277,6 @@
                         "last_modified": "Mon, 23 Nov 2026 00:50:39 GMT"
                     }
                 }
-            },
-            {
-                "version": "v0.1.0",
-                "published_at": "2026-11-20",
-                "file": "https://github.com/oumike/scheff-echolink/releases/download/v0.1.0/scheff-echolink-tdeck-plus-v0.1.0-app.bin",
-                "Fs": 1553072,
-                "nb": true,
-                "ao": 0,
-                "as": 1553072,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "install": {
-                    "schema": 1,
-                    "format": "app",
-                    "target": "t-deck",
-                    "app": {
-                        "source_offset": 0,
-                        "image_size": 1553072,
-                        "partition_size": 1553072,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 1553072,
-                            "source_offset": 0,
-                            "copy_size": 1553072,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "file_size",
-                        "confidence": "partial",
-                        "warnings": [
-                            "No valid partition table found in searched offsets; manifest generated from file size and detected app offset."
-                        ],
-                        "bytes_downloaded_for_analysis": 69632,
-                        "analyzed_at": "2026-12-28T18:17:23Z",
-                        "etag": "\"0x8DF475F877E94F5\"",
-                        "last_modified": "Fri, 20 Nov 2026 23:39:33 GMT"
-                    }
-                }
             }
         ],
         "esp": "s3",
@@ -11290,6 +11290,63 @@
         "github": "https://github.com/oumike/scheff-zello",
         "fid": "CFWCKAXCWUN6YTH324X35Y2TDVWJMADB",
         "versions": [
+            {
+                "version": "v5.1.0",
+                "published_at": "2026-12-31",
+                "file": "https://github.com/oumike/scheff-zello/releases/download/v5.1.0/scheff-zello-tdeck.bin",
+                "Fs": 2122384,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 131072,
+                "as": 1991312,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-deck",
+                    "app": {
+                        "source_offset": 131072,
+                        "image_size": 1991312,
+                        "partition_size": 6225920,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 6225920,
+                            "source_offset": 131072,
+                            "copy_size": 1991312,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "fat",
+                            "label": "storage",
+                            "role": "fat",
+                            "size": 4194304,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "partition_table_offset": 32768,
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 69632,
+                        "analyzed_at": "2026-12-31T02:23:27Z",
+                        "etag": "\"0x8DF66E4E172B7D4\"",
+                        "last_modified": "Thu, 31 Dec 2026 02:22:13 GMT"
+                    }
+                }
+            },
             {
                 "version": "v5.0.1",
                 "published_at": "2026-12-27",
@@ -11800,63 +11857,6 @@
                         "analyzed_at": "2026-12-28T18:17:23Z",
                         "etag": "\"0x8DF48FB0422D22A\"",
                         "last_modified": "Mon, 23 Nov 2026 00:45:05 GMT"
-                    }
-                }
-            },
-            {
-                "version": "v2.1.1",
-                "published_at": "2026-11-22",
-                "file": "https://github.com/oumike/scheff-zello/releases/download/v2.1.1/scheff-zello-tdeck.bin",
-                "Fs": 1999488,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 1933952,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "t-deck",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 1933952,
-                        "partition_size": 6291456,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 6291456,
-                            "source_offset": 65536,
-                            "copy_size": 1933952,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "fat",
-                            "label": "storage",
-                            "role": "fat",
-                            "size": 4194304,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "partition_table_offset": 32768,
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 69632,
-                        "analyzed_at": "2026-12-28T18:17:23Z",
-                        "etag": "\"0x8DF48D1789F5851\"",
-                        "last_modified": "Sun, 22 Nov 2026 19:47:41 GMT"
                     }
                 }
             }

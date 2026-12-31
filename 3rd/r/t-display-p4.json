@@ -2243,6 +2243,53 @@
         "fid": "CFWII7N3DNI34LS3WEEYLXB3BX72HOWT",
         "versions": [
             {
+                "version": "v4.2.0",
+                "published_at": "2026-12-31",
+                "file": "https://github.com/oumike/scheff-echolink/releases/download/v4.2.0/scheff-echolink-tdisplay-p4-v4.2.0-app.bin",
+                "Fs": 1952096,
+                "nb": true,
+                "ao": 0,
+                "as": 1952096,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "t-display-p4",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 1952096,
+                        "partition_size": 1952096,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 1952096,
+                            "source_offset": 0,
+                            "copy_size": 1952096,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No valid partition table found in searched offsets; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 69632,
+                        "analyzed_at": "2026-12-31T02:23:27Z",
+                        "etag": "\"0x8DF66E5013ED132\"",
+                        "last_modified": "Thu, 31 Dec 2026 02:23:06 GMT"
+                    }
+                }
+            },
+            {
                 "version": "v4.1.0",
                 "published_at": "2026-12-08",
                 "file": "https://github.com/oumike/scheff-echolink/releases/download/v4.1.0/scheff-echolink-tdisplay-p4-v4.1.0-app.bin",
@@ -2664,53 +2711,6 @@
                         "last_modified": "Mon, 23 Nov 2026 00:50:39 GMT"
                     }
                 }
-            },
-            {
-                "version": "v0.1.0",
-                "published_at": "2026-11-20",
-                "file": "https://github.com/oumike/scheff-echolink/releases/download/v0.1.0/scheff-echolink-tdisplay-p4-v0.1.0-app.bin",
-                "Fs": 1607920,
-                "nb": true,
-                "ao": 0,
-                "as": 1607920,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "install": {
-                    "schema": 1,
-                    "format": "app",
-                    "target": "t-display-p4",
-                    "app": {
-                        "source_offset": 0,
-                        "image_size": 1607920,
-                        "partition_size": 1607920,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 1607920,
-                            "source_offset": 0,
-                            "copy_size": 1607920,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "file_size",
-                        "confidence": "partial",
-                        "warnings": [
-                            "No valid partition table found in searched offsets; manifest generated from file size and detected app offset."
-                        ],
-                        "bytes_downloaded_for_analysis": 69632,
-                        "analyzed_at": "2026-12-28T18:18:07Z",
-                        "etag": "\"0x8DF475F878F98D4\"",
-                        "last_modified": "Fri, 20 Nov 2026 23:39:33 GMT"
-                    }
-                }
             }
         ],
         "esp": "p4",
@@ -2724,6 +2724,63 @@
         "github": "https://github.com/oumike/scheff-zello",
         "fid": "CFWMJWIEULHWAORU4IAWUE7Q4TG4DXOP",
         "versions": [
+            {
+                "version": "v5.1.0",
+                "published_at": "2026-12-31",
+                "file": "https://github.com/oumike/scheff-zello/releases/download/v5.1.0/scheff-zello-tdisplay-p4.bin",
+                "Fs": 2442624,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 131072,
+                "as": 2311552,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-display-p4",
+                    "app": {
+                        "source_offset": 131072,
+                        "image_size": 2311552,
+                        "partition_size": 6225920,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 6225920,
+                            "source_offset": 131072,
+                            "copy_size": 2311552,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "fat",
+                            "label": "storage",
+                            "role": "fat",
+                            "size": 4194304,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "partition_table_offset": 32768,
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 69632,
+                        "analyzed_at": "2026-12-31T02:23:27Z",
+                        "etag": "\"0x8DF66E4E1FEBB52\"",
+                        "last_modified": "Thu, 31 Dec 2026 02:22:14 GMT"
+                    }
+                }
+            },
             {
                 "version": "v5.0.1",
                 "published_at": "2026-12-27",
@@ -3234,63 +3291,6 @@
                         "analyzed_at": "2026-12-28T18:18:08Z",
                         "etag": "\"0x8DF48FB0418A46E\"",
                         "last_modified": "Mon, 23 Nov 2026 00:45:05 GMT"
-                    }
-                }
-            },
-            {
-                "version": "v2.1.1",
-                "published_at": "2026-11-22",
-                "file": "https://github.com/oumike/scheff-zello/releases/download/v2.1.1/scheff-zello-tdisplay-p4.bin",
-                "Fs": 2141424,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 2075888,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "t-display-p4",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 2075888,
-                        "partition_size": 6291456,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 6291456,
-                            "source_offset": 65536,
-                            "copy_size": 2075888,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "fat",
-                            "label": "storage",
-                            "role": "fat",
-                            "size": 4194304,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "partition_table_offset": 32768,
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 69632,
-                        "analyzed_at": "2026-12-28T18:18:08Z",
-                        "etag": "\"0x8DF48D1789798E4\"",
-                        "last_modified": "Sun, 22 Nov 2026 19:47:41 GMT"
                     }
                 }
             }
