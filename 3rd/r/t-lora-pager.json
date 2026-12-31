@@ -6356,6 +6356,63 @@
         "fid": "CFWFRWQO44EP2U6OJKWSSULNOMOSJA44",
         "versions": [
             {
+                "version": "beta_118",
+                "published_at": "2026-12-31",
+                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_118/wadamesh-tlora-pager-lr1121-merged.bin",
+                "Fs": 4125168,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 4059632,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-lora-pager",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 4059632,
+                        "partition_size": 4063232,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 4063232,
+                            "source_offset": 65536,
+                            "copy_size": 4059632,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 3538944,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "partition_table_offset": 32768,
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 69632,
+                        "analyzed_at": "2026-12-31T13:08:33Z",
+                        "etag": "\"0x8DF673C3C307645\"",
+                        "last_modified": "Thu, 31 Dec 2026 12:47:31 GMT"
+                    }
+                }
+            },
+            {
                 "version": "beta_116",
                 "published_at": "2026-12-29",
                 "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_116/wadamesh-tlora-pager-lr1121-merged.bin",
@@ -6867,24 +6924,36 @@
                         "last_modified": "Fri, 27 Nov 2026 20:44:45 GMT"
                     }
                 }
-            },
+            }
+        ],
+        "esp": "s3",
+        "category": "t-lora-pager"
+    },
+    {
+        "name": "WADAMESH BETA (SX1262)",
+        "author": "ALLFATHER-BV",
+        "description": "Test builds of WADAMESH \u2014 the newest features before they reach the stable channel, less tested. For everyday use install the stable WADAMESH entry instead. MeshCore companion radio with a full touch UI for the LilyGo T-Deck.",
+        "cover": "https://raw.githubusercontent.com/ALLFATHER-BV/wadamesh/main/deploy/site/wadamesh-icon-512.png",
+        "github": "https://github.com/ALLFATHER-BV/wadamesh",
+        "fid": "CFWXK2SEBQC3RH6MDX2UAIUG4HACEN2C",
+        "versions": [
             {
-                "version": "beta_108",
-                "published_at": "2026-11-25",
-                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_108/wadamesh-tlora-pager-lr1121-merged.bin",
-                "Fs": 4107936,
+                "version": "beta_118",
+                "published_at": "2026-12-31",
+                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_118/wadamesh-tlora-pager-sx1262-merged.bin",
+                "Fs": 4128320,
                 "s": 0,
                 "f": 0,
                 "f2": 0,
                 "ao": 65536,
-                "as": 4042400,
+                "as": 4062784,
                 "install": {
                     "schema": 1,
                     "format": "merged",
                     "target": "t-lora-pager",
                     "app": {
                         "source_offset": 65536,
-                        "image_size": 4042400,
+                        "image_size": 4062784,
                         "partition_size": 4063232,
                         "label_policy": "next_app",
                         "subtype_policy": "next_ota"
@@ -6897,7 +6966,7 @@
                             "role": "firmware",
                             "size": 4063232,
                             "source_offset": 65536,
-                            "copy_size": 4042400,
+                            "copy_size": 4062784,
                             "required": true,
                             "source": "firmware"
                         },
@@ -6919,24 +6988,12 @@
                         "partition_table_offset": 32768,
                         "warnings": [],
                         "bytes_downloaded_for_analysis": 69632,
-                        "analyzed_at": "2026-12-28T18:18:26Z",
-                        "etag": "\"0x8DF4B157D4ABE13\"",
-                        "last_modified": "Wed, 25 Nov 2026 16:59:37 GMT"
+                        "analyzed_at": "2026-12-31T13:08:33Z",
+                        "etag": "\"0x8DF673C40D90A7F\"",
+                        "last_modified": "Thu, 31 Dec 2026 12:47:39 GMT"
                     }
                 }
-            }
-        ],
-        "esp": "s3",
-        "category": "t-lora-pager"
-    },
-    {
-        "name": "WADAMESH BETA (SX1262)",
-        "author": "ALLFATHER-BV",
-        "description": "Test builds of WADAMESH \u2014 the newest features before they reach the stable channel, less tested. For everyday use install the stable WADAMESH entry instead. MeshCore companion radio with a full touch UI for the LilyGo T-Deck.",
-        "cover": "https://raw.githubusercontent.com/ALLFATHER-BV/wadamesh/main/deploy/site/wadamesh-icon-512.png",
-        "github": "https://github.com/ALLFATHER-BV/wadamesh",
-        "fid": "CFWXK2SEBQC3RH6MDX2UAIUG4HACEN2C",
-        "versions": [
+            },
             {
                 "version": "beta_116",
                 "published_at": "2026-12-29",
@@ -7447,63 +7504,6 @@
                         "analyzed_at": "2026-12-28T18:18:26Z",
                         "etag": "\"0x8DF4CC749DFEDBE\"",
                         "last_modified": "Fri, 27 Nov 2026 20:44:53 GMT"
-                    }
-                }
-            },
-            {
-                "version": "beta_108",
-                "published_at": "2026-11-25",
-                "file": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_108/wadamesh-tlora-pager-sx1262-merged.bin",
-                "Fs": 4109264,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 4043728,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "t-lora-pager",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 4043728,
-                        "partition_size": 4063232,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 4063232,
-                            "source_offset": 65536,
-                            "copy_size": 4043728,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "spiffs",
-                            "label": "spiffs",
-                            "role": "spiffs",
-                            "size": 3538944,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "partition_table_offset": 32768,
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 69632,
-                        "analyzed_at": "2026-12-28T18:18:26Z",
-                        "etag": "\"0x8DF4B158195143A\"",
-                        "last_modified": "Wed, 25 Nov 2026 16:59:45 GMT"
                     }
                 }
             }
