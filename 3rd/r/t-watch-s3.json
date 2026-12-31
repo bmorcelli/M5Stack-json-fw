@@ -1359,6 +1359,62 @@
         "name": "Meshtastic",
         "versions": [
             {
+                "version": "2.8.4.f14ced3",
+                "published_at": "2026-12-31",
+                "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/3939e18e23d1c490e9108ca24d6ccef140ccd014/firmware-2.8.4.f14ced3/firmware-t-watch-s3-2.8.4.f14ced3.factory.bin",
+                "Fs": 2572432,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 2506896,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "t-watch-s3",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 2506896,
+                        "partition_size": 6553600,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 6553600,
+                            "source_offset": 65536,
+                            "copy_size": 2506896,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 3538944,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "partition_table_offset": 32768,
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 69632,
+                        "analyzed_at": "2026-12-31T15:53:30Z",
+                        "etag": "W/\"bebac65774827e18e7d1b1dcc4df821a5a4a10c9c31ccc98b52c4fd7b24c252e\""
+                    }
+                }
+            },
+            {
                 "version": "2.8.4.518d1da",
                 "published_at": "2026-12-27",
                 "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/3939e18e23d1c490e9108ca24d6ccef140ccd014/firmware-2.8.4.518d1da/firmware-t-watch-s3-2.8.4.518d1da.factory.bin",
@@ -1859,62 +1915,6 @@
                         "bytes_downloaded_for_analysis": 69632,
                         "analyzed_at": "2026-12-31T07:08:32Z",
                         "etag": "W/\"94219c68514abf83b63f450f52f38441b8348dfbf992e3b7cb529bab131e35e6\""
-                    }
-                }
-            },
-            {
-                "version": "2.7.23.b246bcd",
-                "published_at": "2026-05-08",
-                "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/3939e18e23d1c490e9108ca24d6ccef140ccd014/firmware-2.7.23.b246bcd/firmware-t-watch-s3-2.7.23.b246bcd.factory.bin",
-                "Fs": 2303600,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 2238064,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "t-watch-s3",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 2238064,
-                        "partition_size": 6553600,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 6553600,
-                            "source_offset": 65536,
-                            "copy_size": 2238064,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "spiffs",
-                            "label": "spiffs",
-                            "role": "spiffs",
-                            "size": 3538944,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "partition_table_offset": 32768,
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 69632,
-                        "analyzed_at": "2026-12-31T07:08:32Z",
-                        "etag": "W/\"f7f8802c6f2ac9a4a2d8b06fe4a61429023f0645b12a36db71a8068342061e36\""
                     }
                 }
             }

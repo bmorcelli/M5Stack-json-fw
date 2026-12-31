@@ -423,6 +423,62 @@
         "name": "Meshtastic",
         "versions": [
             {
+                "version": "2.8.4.f14ced3",
+                "published_at": "2026-12-31",
+                "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/3939e18e23d1c490e9108ca24d6ccef140ccd014/firmware-2.8.4.f14ced3/firmware-seeed-sensecap-indicator-2.8.4.f14ced3.factory.bin",
+                "Fs": 2456160,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "ao": 65536,
+                "as": 2390624,
+                "install": {
+                    "schema": 1,
+                    "format": "merged",
+                    "target": "seeedstudio-sensecap",
+                    "app": {
+                        "source_offset": 65536,
+                        "image_size": 2390624,
+                        "partition_size": 6029312,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 6029312,
+                            "source_offset": 65536,
+                            "copy_size": 2390624,
+                            "required": true,
+                            "source": "firmware"
+                        },
+                        {
+                            "type": "data",
+                            "subtype": "spiffs",
+                            "label": "spiffs",
+                            "role": "spiffs",
+                            "size": 1572864,
+                            "source": null,
+                            "source_offset": null,
+                            "copy_size": 0,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "partition_table",
+                        "confidence": "exact",
+                        "partition_table_offset": 32768,
+                        "warnings": [],
+                        "bytes_downloaded_for_analysis": 69632,
+                        "analyzed_at": "2026-12-31T15:53:29Z",
+                        "etag": "W/\"bacd3f7619af91cbf2c75b8e9a733d75d06ae41093e3e77bd3ac0c994a572da1\""
+                    }
+                }
+            },
+            {
                 "version": "2.8.4.518d1da",
                 "published_at": "2026-12-27",
                 "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/3939e18e23d1c490e9108ca24d6ccef140ccd014/firmware-2.8.4.518d1da/firmware-seeed-sensecap-indicator-2.8.4.518d1da.factory.bin",
@@ -925,24 +981,37 @@
                         "etag": "W/\"da13fac418237e74d3dfbc1c5872b2ab53474e1329489e1d2872c9b5cb8f92f2\""
                     }
                 }
-            },
+            }
+        ],
+        "fid": "CFW79WYH9HVYG69ZYJJ64Z758V6UC20T",
+        "esp": "s3",
+        "category": "seeedstudio-sensecap"
+    },
+    {
+        "author": "Meshtastic",
+        "cover": "https://meshtastic.org/img/logo.svg",
+        "logic": "meshtastic",
+        "github": "https://meshtastic.org/",
+        "description": "An open source, off-grid, decentralized mesh network built to run on affordable, low-power devices. No cell towers. No internet. Just pure peer-to-peer connectivity.",
+        "name": "Meshtastic Fancy UI",
+        "versions": [
             {
-                "version": "2.7.23.b246bcd",
-                "published_at": "2026-05-08",
-                "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/3939e18e23d1c490e9108ca24d6ccef140ccd014/firmware-2.7.23.b246bcd/firmware-seeed-sensecap-indicator-2.7.23.b246bcd.factory.bin",
-                "Fs": 2215376,
+                "version": "2.8.4.f14ced3",
+                "published_at": "2026-12-31",
+                "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/3939e18e23d1c490e9108ca24d6ccef140ccd014/firmware-2.8.4.f14ced3/firmware-seeed-sensecap-indicator-tft-2.8.4.f14ced3.factory.bin",
+                "Fs": 4047040,
                 "s": 0,
                 "f": 0,
                 "f2": 0,
                 "ao": 65536,
-                "as": 2149840,
+                "as": 3981504,
                 "install": {
                     "schema": 1,
                     "format": "merged",
                     "target": "seeedstudio-sensecap",
                     "app": {
                         "source_offset": 65536,
-                        "image_size": 2149840,
+                        "image_size": 3981504,
                         "partition_size": 6029312,
                         "label_policy": "next_app",
                         "subtype_policy": "next_ota"
@@ -955,7 +1024,7 @@
                             "role": "firmware",
                             "size": 6029312,
                             "source_offset": 65536,
-                            "copy_size": 2149840,
+                            "copy_size": 3981504,
                             "required": true,
                             "source": "firmware"
                         },
@@ -977,24 +1046,11 @@
                         "partition_table_offset": 32768,
                         "warnings": [],
                         "bytes_downloaded_for_analysis": 69632,
-                        "analyzed_at": "2026-12-31T07:08:35Z",
-                        "etag": "W/\"3636b359c64b57f183643a2db66d85acaa5e09f1ed6d0f01b725ce7c82befe36\""
+                        "analyzed_at": "2026-12-31T15:53:29Z",
+                        "etag": "W/\"7d950a5e9d4e3352c678dd16077e2159f3df970afae586077c8f6a9360a8de73\""
                     }
                 }
-            }
-        ],
-        "fid": "CFW79WYH9HVYG69ZYJJ64Z758V6UC20T",
-        "esp": "s3",
-        "category": "seeedstudio-sensecap"
-    },
-    {
-        "author": "Meshtastic",
-        "cover": "https://meshtastic.org/img/logo.svg",
-        "logic": "meshtastic",
-        "github": "https://meshtastic.org/",
-        "description": "An open source, off-grid, decentralized mesh network built to run on affordable, low-power devices. No cell towers. No internet. Just pure peer-to-peer connectivity.",
-        "name": "Meshtastic Fancy UI",
-        "versions": [
+            },
             {
                 "version": "2.8.4.518d1da",
                 "published_at": "2026-12-27",
@@ -1496,62 +1552,6 @@
                         "bytes_downloaded_for_analysis": 69632,
                         "analyzed_at": "2026-12-31T07:08:35Z",
                         "etag": "W/\"5ecf33a652cb2d4083c1b97fde70b9eeef2482642f82b9fc953fd92860af8a23\""
-                    }
-                }
-            },
-            {
-                "version": "2.7.23.b246bcd",
-                "published_at": "2026-05-08",
-                "file": "https://raw.githubusercontent.com/meshtastic/meshtastic.github.io/3939e18e23d1c490e9108ca24d6ccef140ccd014/firmware-2.7.23.b246bcd/firmware-seeed-sensecap-indicator-tft-2.7.23.b246bcd.factory.bin",
-                "Fs": 3540912,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "ao": 65536,
-                "as": 3475376,
-                "install": {
-                    "schema": 1,
-                    "format": "merged",
-                    "target": "seeedstudio-sensecap",
-                    "app": {
-                        "source_offset": 65536,
-                        "image_size": 3475376,
-                        "partition_size": 6029312,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 6029312,
-                            "source_offset": 65536,
-                            "copy_size": 3475376,
-                            "required": true,
-                            "source": "firmware"
-                        },
-                        {
-                            "type": "data",
-                            "subtype": "spiffs",
-                            "label": "spiffs",
-                            "role": "spiffs",
-                            "size": 1572864,
-                            "source": null,
-                            "source_offset": null,
-                            "copy_size": 0,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "partition_table",
-                        "confidence": "exact",
-                        "partition_table_offset": 32768,
-                        "warnings": [],
-                        "bytes_downloaded_for_analysis": 69632,
-                        "analyzed_at": "2026-12-31T07:08:35Z",
-                        "etag": "W/\"7083bba005ecb7182765eb895b8c0f9fe07b7a574ac311847e859a1b6b279bce\""
                     }
                 }
             }
