@@ -8,6 +8,53 @@
         "fid": "CFWGNVOMYK6ZNLEIIOFGBTOXQM4GZMCW",
         "versions": [
             {
+                "version": "v8.4.0",
+                "published_at": "2026-12-31",
+                "file": "https://github.com/oumike/camillia-mt/releases/download/v8.4.0/camillia-mt-crowpanel-50-v8.4.0-ota.bin",
+                "Fs": 6052528,
+                "nb": true,
+                "ao": 0,
+                "as": 6052528,
+                "s": 0,
+                "f": 0,
+                "f2": 0,
+                "install": {
+                    "schema": 1,
+                    "format": "app",
+                    "target": "elecrow-esp32s3-5in",
+                    "app": {
+                        "source_offset": 0,
+                        "image_size": 6052528,
+                        "partition_size": 6052528,
+                        "label_policy": "next_app",
+                        "subtype_policy": "next_ota"
+                    },
+                    "partitions": [
+                        {
+                            "type": "app",
+                            "subtype": "ota",
+                            "label": "auto",
+                            "role": "firmware",
+                            "size": 6052528,
+                            "source_offset": 0,
+                            "copy_size": 6052528,
+                            "required": true
+                        }
+                    ],
+                    "analysis": {
+                        "method": "file_size",
+                        "confidence": "partial",
+                        "warnings": [
+                            "No valid partition table found in searched offsets; manifest generated from file size and detected app offset."
+                        ],
+                        "bytes_downloaded_for_analysis": 69632,
+                        "analyzed_at": "2026-12-31T03:37:15Z",
+                        "etag": "\"0x8DF66EF0AB2770A\"",
+                        "last_modified": "Thu, 31 Dec 2026 03:34:57 GMT"
+                    }
+                }
+            },
+            {
                 "version": "v8.3.0",
                 "published_at": "2026-12-26",
                 "file": "https://github.com/oumike/camillia-mt/releases/download/v8.3.0/camillia-mt-crowpanel-50-v8.3.0-ota.bin",
@@ -427,53 +474,6 @@
                         "analyzed_at": "2026-12-28T18:17:41Z",
                         "etag": "\"0x8DF5BE724E5AAFC\"",
                         "last_modified": "Thu, 17 Dec 2026 02:40:42 GMT"
-                    }
-                }
-            },
-            {
-                "version": "v7.0.3",
-                "published_at": "2026-12-15",
-                "file": "https://github.com/oumike/camillia-mt/releases/download/v7.0.3/camillia-mt-crowpanel-50-v7.0.3-ota.bin",
-                "Fs": 4869296,
-                "nb": true,
-                "ao": 0,
-                "as": 4869296,
-                "s": 0,
-                "f": 0,
-                "f2": 0,
-                "install": {
-                    "schema": 1,
-                    "format": "app",
-                    "target": "elecrow-esp32s3-5in",
-                    "app": {
-                        "source_offset": 0,
-                        "image_size": 4869296,
-                        "partition_size": 4869296,
-                        "label_policy": "next_app",
-                        "subtype_policy": "next_ota"
-                    },
-                    "partitions": [
-                        {
-                            "type": "app",
-                            "subtype": "ota",
-                            "label": "auto",
-                            "role": "firmware",
-                            "size": 4869296,
-                            "source_offset": 0,
-                            "copy_size": 4869296,
-                            "required": true
-                        }
-                    ],
-                    "analysis": {
-                        "method": "file_size",
-                        "confidence": "partial",
-                        "warnings": [
-                            "No valid partition table found in searched offsets; manifest generated from file size and detected app offset."
-                        ],
-                        "bytes_downloaded_for_analysis": 69632,
-                        "analyzed_at": "2026-12-28T18:17:41Z",
-                        "etag": "\"0x8DF5A5609AD4896\"",
-                        "last_modified": "Tue, 15 Dec 2026 02:49:28 GMT"
                     }
                 }
             }
